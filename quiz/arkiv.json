@@ -4968,7 +4968,96 @@
      "svar": "27. Storbritannia forlot unionen i 2020."
     }
    ]
+  },
+  {
+   "dato": "2026-11-29",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 29. november 1947 stemte FNs generalforsamling for å dele et britisk mandatområde i en jødisk og en arabisk stat. Hvilket område var det?",
+     "fasit": "Palestina",
+     "svar": "Palestina. Avstemningen endte 33 mot 13. Planen ble godtatt av jødiske ledere, men avvist av arabiske."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 29. november 1990 godkjente FNs sikkerhetsråd bruk av makt mot et land som hadde invadert Kuwait. Hvilket land?",
+     "fasit": "Irak",
+     "svar": "Irak. Fristen var 15. januar 1991. Dagen etter startet Operasjon Ørkenstorm."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 29. november 1972 lanserte Atari et av de første kommersielle dataspillene, med to streker og en firkantet ball. Hva het spillet?",
+     "fasit": "Pong",
+     "svar": "Pong. Spillet var en enkel variant av bordtennis og startet arkadebransjen."
+    },
+    {
+     "tema": "Psykologi",
+     "sporsmal": "Hva het den østerrikske legen som grunnla psykoanalysen og skrev «Drømmetydning»?",
+     "fasit": "Sigmund Freud",
+     "svar": "Sigmund Freud. Boken kom ut i 1899, men er datert 1900."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hvilken strøm av varmt vann i Atlanterhavet fører mildt vær til Vest-Europa og Norge?",
+     "fasit": "Golfstrømmen",
+     "svar": "Golfstrømmen. Den starter i Mexicogulfen."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hva kalles løpsøvelsen i friidrett der utøverne hopper over hindre og en vanngrav, over 3000 meter?",
+     "fasit": "Hinderløp",
+     "svar": "Hinderløp. Utøverne må over 28 hindre og sju vanngraver."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hvilken kaffedrikk lages av espresso med en liten klatt melkeskum, og har navn som betyr «flekket»?",
+     "fasit": "Macchiato",
+     "svar": "Macchiato. Ordet er italiensk."
+    },
+    {
+     "tema": "Fysikk",
+     "sporsmal": "Hva kalles enheten for elektrisk motstand, oppkalt etter en tysk fysiker?",
+     "fasit": "Ohm",
+     "svar": "Ohm. Enheten er oppkalt etter Georg Simon Ohm."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken britisk artist skapte alteregoet Ziggy Stardust og ga ut «Starman» i 1972?",
+     "fasit": "David Bowie",
+     "svar": "David Bowie. Ziggy var en androgyn rockestjerne fra en annen planet."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvilken vesttysk kansler satt ved makten da Berlinmuren falt i 1989?",
+     "fasit": "Helmut Kohl",
+     "svar": "Helmut Kohl. Han ble kansler for et forent Tyskland i 1990."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken japansk regissør står bak «De sju samurai» fra 1954?",
+     "fasit": "Akira Kurosawa",
+     "svar": "Akira Kurosawa. Filmen inspirerte den amerikanske westernfilmen «De sju vidunderlige»."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hvilket eggleggende pattedyr i Australia og Ny-Guinea har pigger og kalles «maur-» noe, ved siden av nebbdyret?",
+     "fasit": "Maurpiggsvin",
+     "svar": "Maurpiggsvin. Det er de to gruppene av kloakkdyr som finnes."
+    },
+    {
+     "tema": "Reise",
+     "sporsmal": "I hvilket land ligger tempelkomplekset Angkor Wat?",
+     "fasit": "Kambodsja",
+     "svar": "Kambodsja. Det er avbildet på landets flagg."
+    },
+    {
+     "tema": "Geologi",
+     "sporsmal": "Hva kalles det store, skålformede krateret som dannes når en vulkan kollapser etter et kraftig utbrudd?",
+     "fasit": "Caldera",
+     "svar": "Caldera. Yellowstone og Santorini ligger i slike kratere."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 784
+ "antall_sporsmal": 798
 }
