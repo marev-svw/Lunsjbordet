@@ -5057,7 +5057,96 @@
      "svar": "Caldera. Yellowstone og Santorini ligger i slike kratere."
     }
    ]
+  },
+  {
+   "dato": "2026-11-30",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 30. november 1872 ble den første offisielle fotballandskampen spilt i Glasgow, og endte 0–0. Hvilket land stilte Skottland mot?",
+     "fasit": "England",
+     "svar": "England. Kampen ble spilt på en cricketbane og er regnet som den første offisielle landskampen."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 30. november 1835 ble mannen født som senere skrev «Tom Sawyers eventyr» under et pseudonym. Hvem var det?",
+     "fasit": "Mark Twain",
+     "svar": "Mark Twain. Egentlig navn var Samuel Clemens. Navnet er hentet fra et utrop brukt på Mississippi-elvebåter."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 30. november 1999 ble et møte i Verdens handelsorganisasjon (WTO) rammet av massive demonstrasjoner i en amerikansk storby. Hvilken?",
+     "fasit": "Seattle",
+     "svar": "Seattle. Protestene gikk under navnet «Slaget om Seattle»."
+    },
+    {
+     "tema": "Matematikk",
+     "sporsmal": "Hva er summen av alle hele tall fra 1 til 10?",
+     "fasit": "55",
+     "svar": "55. Formelen er 10 ganger 11 delt på 2."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "På hvilken middelhavsøy ble Napoleon Bonaparte født?",
+     "fasit": "Korsika",
+     "svar": "Korsika. Han ble født i Ajaccio i 1769."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva heter den italienske osten med blå årer som er oppkalt etter en by utenfor Milano?",
+     "fasit": "Gorgonzola",
+     "svar": "Gorgonzola. Osten er oppkalt etter en by utenfor Milano."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hva kaller man den høyest mulige poengsummen, 147, i én omgang snooker?",
+     "fasit": "Maksimumsbreak",
+     "svar": "Maksimumsbreak. Spilleren pottar da 15 røde med svart etter hver, og deretter alle farger."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvem var USAs president da Berlinmuren falt i 1989?",
+     "fasit": "George H.W. Bush",
+     "svar": "George H.W. Bush. Han var president fra 1989 til 1993."
+    },
+    {
+     "tema": "Kjemi",
+     "sporsmal": "Hva kalles det når en væske går over til fast form?",
+     "fasit": "Størkning",
+     "svar": "Størkning. Vann størkner til is ved null grader."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilket britisk band med Thom Yorke som vokalist ga ut «OK Computer» i 1997?",
+     "fasit": "Radiohead",
+     "svar": "Radiohead. Albumet har sporet «Karma Police»."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilket animasjonsstudio laget «Shrek» i 2001?",
+     "fasit": "DreamWorks",
+     "svar": "DreamWorks. Filmen vant den første Oscar-statuetten for beste animasjonsfilm."
+    },
+    {
+     "tema": "Språk",
+     "sporsmal": "Hva heter hovedspråket i Iran?",
+     "fasit": "Persisk",
+     "svar": "Persisk. Språket kalles også farsi."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hva kalles hannbien i en bikube?",
+     "fasit": "Drone",
+     "svar": "Drone. Dronene parer seg med dronninga og har ikke brodd."
+    },
+    {
+     "tema": "Økonomi",
+     "sporsmal": "Hva kalles en økonomisk nedgangsperiode der verdiskapingen i et land faller to kvartaler på rad?",
+     "fasit": "Resesjon",
+     "svar": "Resesjon. Er nedgangen svært dyp og langvarig, snakker man om depresjon."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 798
+ "antall_sporsmal": 812
 }
