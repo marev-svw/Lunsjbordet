@@ -5146,7 +5146,96 @@
      "svar": "Resesjon. Er nedgangen svært dyp og langvarig, snakker man om depresjon."
     }
    ]
+  },
+  {
+   "dato": "2026-12-01",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 1. desember 1955 nektet Rosa Parks å gi fra seg setet sitt på en buss. I hvilken amerikansk by skjedde det?",
+     "fasit": "Montgomery",
+     "svar": "Montgomery. Hun ble arrestert, og det utløste en bussboikott som varte i over et år."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 1. desember 1913 tok en amerikansk bilprodusent i bruk det første kjente samlebåndet for bilproduksjon. Hvilket merke var det?",
+     "fasit": "Ford",
+     "svar": "Ford. Samlebåndet kuttet byggetiden for Model T fra over tolv timer til under to."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 1. desember 1990 møttes arbeidere fra England og Frankrike midt under et havområde, i en tunnel som senere åpnet for tog. Hvilket farvann?",
+     "fasit": "Den engelske kanal",
+     "svar": "Den engelske kanal. Kanaltunnelen åpnet for trafikk i 1994 og er rundt 50 kilometer lang."
+    },
+    {
+     "tema": "Fysikk",
+     "sporsmal": "Hva kalles den negativt ladde partikkelen som kretser rundt atomkjernen?",
+     "fasit": "Elektron",
+     "svar": "Elektron. Partikkelen ble oppdaget av J.J. Thomson i 1897."
+    },
+    {
+     "tema": "Natur",
+     "sporsmal": "Hvilken stor ørken ligger mellom Kina og Mongolia?",
+     "fasit": "Gobi",
+     "svar": "Gobi. Ørkenen er kjent for kalde vintrer og dinosaurfunn."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvilken nigeriansk forfatter skrev romanen «Alt faller fra hverandre» fra 1958?",
+     "fasit": "Chinua Achebe",
+     "svar": "Chinua Achebe. Boken er en av de mest leste afrikanske romanene."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken amerikansk jazztrompetist ga ut albumet «Kind of Blue» i 1959?",
+     "fasit": "Miles Davis",
+     "svar": "Miles Davis. Albumet regnes som et av de bestselgende jazzalbumene noensinne."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hva heter den japanske bryteformen der to store utøvere forsøker å presse hverandre ut av en sirkel?",
+     "fasit": "Sumo",
+     "svar": "Sumo. Sporten har sterke tradisjoner fra shintoismen."
+    },
+    {
+     "tema": "Geologi",
+     "sporsmal": "Hva kalles bergarter som marmor og gneis, som er omdannet av høy temperatur og trykk?",
+     "fasit": "Metamorfe bergarter",
+     "svar": "Metamorfe bergarter. Marmor dannes av kalkstein, og gneis av granitt."
+    },
+    {
+     "tema": "Teknologi",
+     "sporsmal": "Hva heter OpenAIs chatbot som ble lansert i november 2022 og ble raskt verdenskjent?",
+     "fasit": "ChatGPT",
+     "svar": "ChatGPT. Tjenesten fikk over en million brukere på under en uke."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hvilket gnagerdyr bygger demninger av kvister og gjørme i elver og bekker?",
+     "fasit": "Bever",
+     "svar": "Bever. Dyret har store fortenner som stadig vokser."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Hvilken spansk hoffmaler skapte «Las Meninas» i 1656?",
+     "fasit": "Diego Velázquez",
+     "svar": "Diego Velázquez. Maleriet henger på Pradomuseet i Madrid."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hvilken urt er hovedingrediensen i den italienske pestoen fra Genova?",
+     "fasit": "Basilikum",
+     "svar": "Basilikum. Pestoen lages også med pinjekjerner, parmesan og olivenolje."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvilket år ble den norske grunnloven vedtatt på Eidsvoll?",
+     "fasit": "1814",
+     "svar": "1814. Den ble undertegnet 17. mai, og er en av verdens eldste skrevne grunnlover som fortsatt gjelder."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 812
+ "antall_sporsmal": 826
 }
