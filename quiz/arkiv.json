@@ -5235,7 +5235,96 @@
      "svar": "1814. Den ble undertegnet 17. mai, og er en av verdens eldste skrevne grunnlover som fortsatt gjelder."
     }
    ]
+  },
+  {
+   "dato": "2026-12-02",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 2. desember 1804 krones en fransk general til keiser i en katedral i Paris. Hvilken katedral?",
+     "fasit": "Notre-Dame",
+     "svar": "Notre-Dame. Napoleon tok selv kronen fra paven og satte den på sitt eget hode."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 2. desember 1942 startet en italiensk-amerikansk fysiker den første kontrollerte kjedereaksjonen i en kjernereaktor under en fotballstadion i Chicago. Hvem?",
+     "fasit": "Enrico Fermi",
+     "svar": "Enrico Fermi. Reaktoren het Chicago Pile-1 og lå under tribunene på Stagg Field."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 2. desember 1993 ble verdens mest beryktede kokainbaron skutt på et tak i Medellín. Hva het han?",
+     "fasit": "Pablo Escobar",
+     "svar": "Pablo Escobar. Han ble drept dagen etter sin 44-årsdag."
+    },
+    {
+     "tema": "Arkitektur",
+     "sporsmal": "Hvilken tyskfødt arkitekt er kjent for uttrykket «less is more» og tegnet Barcelona-paviljongen i 1929?",
+     "fasit": "Ludwig Mies van der Rohe",
+     "svar": "Ludwig Mies van der Rohe. Han ledet også Bauhaus-skolen en periode."
+    },
+    {
+     "tema": "Kjemi",
+     "sporsmal": "Hvilken sterk syre produseres i magesekken og bidrar til å bryte ned maten?",
+     "fasit": "Saltsyre",
+     "svar": "Saltsyre. Magesekken har en pH på rundt 1,5 til 3,5, og slimhinnen beskytter veggen mot syren."
+    },
+    {
+     "tema": "Mytologi",
+     "sporsmal": "Hvilken gresk helt halshogde Medusa ved hjelp av et blankpolert skjold?",
+     "fasit": "Perseus",
+     "svar": "Perseus. Fra blodet hennes sprang den bevingede hesten Pegasus."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hvor mange spillere har hvert lag på banen samtidig i volleyball?",
+     "fasit": "Seks",
+     "svar": "Seks. Spillerne roterer ett skritt hver gang laget vinner serven tilbake."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvem skrev romanen «Fru Dalloway» fra 1925?",
+     "fasit": "Virginia Woolf",
+     "svar": "Virginia Woolf. Romanen følger én dag i London i en enkelt kvinnes liv."
+    },
+    {
+     "tema": "Astronomi",
+     "sporsmal": "Hva heter Neptuns største måne?",
+     "fasit": "Triton",
+     "svar": "Triton. Den går i bane motsatt vei av Neptuns rotasjon, og er trolig en innfanget dvergplanet."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hvilket land stammer de fylte deigtaskene pierogi fra?",
+     "fasit": "Polen",
+     "svar": "Polen. De fylles gjerne med potet og ost, kål eller kjøtt."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilket band ga ut albumet «Rumours» i 1977?",
+     "fasit": "Fleetwood Mac",
+     "svar": "Fleetwood Mac. Albumet er blant de mest solgte gjennom tidene."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Som skuespiller vant Anthony Hopkins en Oscar for rollen som Hannibal Lecter. Hva heter filmen?",
+     "fasit": "Ondskapens øyne (The Silence of the Lambs)",
+     "svar": "Ondskapens øyne (The Silence of the Lambs). Hopkins er på lerretet i under 25 minutter, men vant likevel prisen for beste mannlige hovedrolle i 1992."
+    },
+    {
+     "tema": "Matte",
+     "sporsmal": "Hva er det neste tallet i rekken 1, 1, 2, 3, 5, 8, 13?",
+     "fasit": "21",
+     "svar": "21. Rekken kalles Fibonacci-tallene, der hvert tall er summen av de to foregående."
+    },
+    {
+     "tema": "Språk",
+     "sporsmal": "Hvilket språk har ordet «hygge» sitt opphav i?",
+     "fasit": "Dansk",
+     "svar": "Dansk. Ordet kommer opprinnelig fra norrønt og ble utbredt via dansk."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 826
+ "antall_sporsmal": 840
 }
