@@ -5324,7 +5324,96 @@
      "svar": "Dansk. Ordet kommer opprinnelig fra norrønt og ble utbredt via dansk."
     }
    ]
+  },
+  {
+   "dato": "2026-12-03",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 3. desember 1967 utførte en sørafrikansk kirurg verdens første hjertetransplantasjon på et menneske, i Cape Town. Hva het kirurgen?",
+     "fasit": "Christiaan Barnard",
+     "svar": "Christiaan Barnard. Pasienten levde i 18 dager etter operasjonen."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Natten til 3. desember 1984 førte en giftgasslekkasje fra en pesticidfabrikk til en av verdens verste industriulykker. I hvilken indisk by skjedde det?",
+     "fasit": "Bhopal",
+     "svar": "Bhopal. Fabrikken var eid av det amerikanske selskapet Union Carbide."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 3. desember 1992 ble verdens første tekstmelding sendt fra en datamaskin til en mobiltelefon. Hva sto det i meldingen?",
+     "fasit": "Merry Christmas",
+     "svar": "Merry Christmas. Meldingen ble sendt til en direktør på en julefest i Storbritannia."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hva heter hovedstaden i Bhutan?",
+     "fasit": "Thimphu",
+     "svar": "Thimphu. Landet måler fremgang i «brutto nasjonallykke»."
+    },
+    {
+     "tema": "Biologi",
+     "sporsmal": "Hva kalles de bittesmå åpningene på undersiden av bladene som planter bruker til gassutveksling?",
+     "fasit": "Spalteåpninger (stomata)",
+     "svar": "Spalteåpninger (stomata). En plante kan åpne og lukke dem for å styre vanntapet."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvilken baskisk sjøfarer overtok ledelsen og fullførte den første jordomseilingen etter at Magellan døde i 1521?",
+     "fasit": "Juan Sebastián Elcano",
+     "svar": "Juan Sebastián Elcano. Bare én av fem skip og under tjue mann kom hjem til Spania."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Hvilken anonym britisk gatekunstner er kjent for verket «Girl with Balloon»?",
+     "fasit": "Banksy",
+     "svar": "Banksy. En ferdig innrammet utgave av verket destruerte seg selv på auksjon i 2018."
+    },
+    {
+     "tema": "Teknologi",
+     "sporsmal": "Hvilket japansk selskap lagde spillkonsollen Dreamcast, som kom i 1998?",
+     "fasit": "Sega",
+     "svar": "Sega. Dreamcast var selskapets siste konsoll før de ga opp maskinvare."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hvilket dyr har verdens største hjerne, og veier rundt åtte kilo?",
+     "fasit": "Spermhval",
+     "svar": "Spermhval. Den er også verdens største tannhval."
+    },
+    {
+     "tema": "Økonomi",
+     "sporsmal": "Hva kalles et børsmarked med lang nedgang i kursene, motsatt av «bull market»?",
+     "fasit": "Bjørnemarked (bear market)",
+     "svar": "Bjørnemarked (bear market). Navnet kommer av at en bjørn slår nedover med labben."
+    },
+    {
+     "tema": "Fysikk",
+     "sporsmal": "Hvilket fenomen gjør at en ambulansesirene høres høyere ut når bilen kommer mot deg?",
+     "fasit": "Dopplereffekten",
+     "svar": "Dopplereffekten. Lydbølgene presses sammen foran bilen og strekkes ut bak den."
+    },
+    {
+     "tema": "Næringsliv",
+     "sporsmal": "Hvilket dansk leketøysselskap har hovedkontor i Billund og er kjent for byggeklosser?",
+     "fasit": "Lego",
+     "svar": "Lego. Navnet kommer fra de danske ordene «leg godt»."
+    },
+    {
+     "tema": "Religion",
+     "sporsmal": "Hva heter den muslimske fastemåneden?",
+     "fasit": "Ramadan",
+     "svar": "Ramadan. Man faster fra soloppgang til solnedgang."
+    },
+    {
+     "tema": "Anatomi",
+     "sporsmal": "Hvilken kroppsdel har fått navn etter den greske helten Akilles?",
+     "fasit": "Hælsenen",
+     "svar": "Hælsenen. Ifølge myten var hælen det eneste stedet Akilles kunne såres."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 840
+ "antall_sporsmal": 854
 }
