@@ -5413,7 +5413,96 @@
      "svar": "Hælsenen. Ifølge myten var hælen det eneste stedet Akilles kunne såres."
     }
    ]
+  },
+  {
+   "dato": "2026-12-04",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 4. desember 1991 la et amerikansk flyselskap, kjent for sine Boeing 747 og sin globusformede logo, ned etter 64 år i luften. Hva het selskapet?",
+     "fasit": "Pan Am",
+     "svar": "Pan Am. Selskapet fløy blant annet det første jumbojetruteflyet i 1970."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 4. desember 1977 satte en selvutnevnt keiser kronen på eget hode i en overdådig seremoni, i et land som ellers er blant verdens fattigste. Hvilket land ble gjort til keiserdømme, med Jean-Bédel Bokassa på tronen?",
+     "fasit": "Den sentralafrikanske republikk",
+     "svar": "Den sentralafrikanske republikk. Kroningen skal ha kostet rundt en fjerdedel av landets årlige inntekter."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 4. desember 1996 ble romsonden Mars Pathfinder skutt opp. Hva het det lille kjøretøyet på hjul som den satte ned på planeten?",
+     "fasit": "Sojourner",
+     "svar": "Sojourner. Roveren var på størrelse med en mikrobølgeovn og kjørte rundt i knapt tre måneder."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hvilken fjellkjede danner grensen mellom Frankrike og Spania?",
+     "fasit": "Pyreneene",
+     "svar": "Pyreneene. Den høyeste toppen, Aneto, ligger på spansk side og er 3404 meter."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvem skrev romanene «Prosessen» og «Slottet», og novellen om mannen som våkner som et digert insekt?",
+     "fasit": "Franz Kafka",
+     "svar": "Franz Kafka. Han ba vennen sin brenne manuskriptene etter sin død. Vennen lot være."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilket amerikansk grungeband, med Kurt Cobain i spissen, ga ut albumet «Nevermind» i 1991?",
+     "fasit": "Nirvana",
+     "svar": "Nirvana. Albumomslaget viser en baby som svømmer etter en dollarseddel."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "I hvilken by ble de første moderne olympiske leker arrangert i 1896?",
+     "fasit": "Athen",
+     "svar": "Athen. Det var 14 nasjoner og rundt 240 utøvere som deltok."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva kalles den italienske retten av tynt skåret rått kjøtt, oppkalt etter en venetiansk maler?",
+     "fasit": "Carpaccio",
+     "svar": "Carpaccio. Retten ble funnet opp på Harry's Bar i Venezia i 1950 og fikk navn etter maleren Vittore Carpaccio."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hvilken fargerik fugl, som også kan holdes som kjæledyr, er kjent for å etterligne menneskelig tale?",
+     "fasit": "Papegøye",
+     "svar": "Papegøye. Noen arter, som grå papegøye, kan lære flere hundre ord."
+    },
+    {
+     "tema": "Kroppen",
+     "sporsmal": "Hva kalles det vanlige norske navnet på knokkelen patella, foran i kneleddet?",
+     "fasit": "Kneskjell",
+     "svar": "Kneskjell. Det er kroppens største sesamben, altså en knokkel som ligger inne i en sene."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvilken fransk konge, kalt «Solkongen», lot bygge slottet i Versailles og regjerte i over 72 år?",
+     "fasit": "Ludvig XIV",
+     "svar": "Ludvig XIV. Han er den monarken i Europa som har sittet lengst på tronen."
+    },
+    {
+     "tema": "Teknologi",
+     "sporsmal": "Hva står forkortelsen URL for, altså det vi kaller en nettadresse?",
+     "fasit": "Uniform Resource Locator",
+     "svar": "Uniform Resource Locator. Begrepet ble definert av Tim Berners-Lee og kollegaer tidlig på 1990-tallet."
+    },
+    {
+     "tema": "Astronomi",
+     "sporsmal": "Hva kalles det når en stor stjerne avslutter livet i en voldsom eksplosjon og for en kort stund lyser sterkere enn en hel galakse?",
+     "fasit": "Supernova",
+     "svar": "Supernova. Resten kan bli en nøytronstjerne eller et svart hull."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken britisk skuespillerinne spilte Rose i James Camerons «Titanic» fra 1997?",
+     "fasit": "Kate Winslet",
+     "svar": "Kate Winslet. Hun var bare 21 år gammel under innspillingen."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 854
+ "antall_sporsmal": 868
 }
