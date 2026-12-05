@@ -5502,7 +5502,96 @@
      "svar": "Kate Winslet. Hun var bare 21 år gammel under innspillingen."
     }
    ]
+  },
+  {
+   "dato": "2026-12-05",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 5. desember 1945 forsvant fem amerikanske torpedobombere under en øvelse utenfor Florida, og saken ble starten på en seiglivet myte. Hvilket havområde ble fra da av oppkalt etter forsvinningen?",
+     "fasit": "Bermudatriangelet",
+     "svar": "Bermudatriangelet. Flyet som skulle lete etter dem forsvant også, med tretten mann om bord."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 5. desember 1791 døde en østerriksk komponist i Wien, midt i arbeidet med en messe for de døde som han aldri fikk fullført. Hva het verket?",
+     "fasit": "Requiem",
+     "svar": "Requiem. Mozart var bare 35 år gammel, og eleven Süssmayr fullførte verket."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Walt Disney ble født 5. desember 1901. Hva het den tegnefilmfiguren, med de runde ørene, som fikk sin lydfilmdebut i «Steamboat Willie» i 1928?",
+     "fasit": "Mikke Mus",
+     "svar": "Mikke Mus. Walt Disney leverte i starten selv stemmen til Mikke."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hvilken by, ved elven Kongo rett overfor Brazzaville, er hovedstad i DR Kongo?",
+     "fasit": "Kinshasa",
+     "svar": "Kinshasa. Byen har over 15 millioner innbyggere og er verdens største fransktalende by etter Paris."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvem skrev romanen «Stormfulle høyder», om Heathcliff og Catherine på heiene i Yorkshire?",
+     "fasit": "Emily Brontë",
+     "svar": "Emily Brontë. Hun ga ut boka i 1847 under mannsnavnet Ellis Bell."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken britisk komponist skrev orkestersuiten «Planetene», der hvert av satsene er oppkalt etter en planet?",
+     "fasit": "Gustav Holst",
+     "svar": "Gustav Holst. Jorden er ikke med, og Pluto ble først oppdaget etter at suiten var ferdig."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hvilken gresk saus av yoghurt, agurk og hvitløk serveres vanligvis til gyros?",
+     "fasit": "Tzatziki",
+     "svar": "Tzatziki. Navnet er tyrkisk i opphavet."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken film fra 2000, med Russell Crowe som romersk general, vant Oscar for beste film?",
+     "fasit": "Gladiator",
+     "svar": "Gladiator. Filmen ble regissert av Ridley Scott."
+    },
+    {
+     "tema": "Kroppen",
+     "sporsmal": "Hvilken kjertel i halsen, formet som en sommerfugl, regulerer stoffskiftet?",
+     "fasit": "Skjoldbruskkjertelen",
+     "svar": "Skjoldbruskkjertelen. Den lager hormonene tyroksin og trijodtyronin."
+    },
+    {
+     "tema": "Språk",
+     "sporsmal": "Hva heter «takk» på japansk, i den vanlige, høflige formen med to ord?",
+     "fasit": "Arigatō gozaimasu",
+     "svar": "Arigatō gozaimasu. Den korte formen, «arigatō», brukes til venner og familie."
+    },
+    {
+     "tema": "Oppfinnelser",
+     "sporsmal": "Hvilken ungarsk arkitekt og professor oppfant en fargerik terning-puslespill i 1974?",
+     "fasit": "Ernő Rubik",
+     "svar": "Ernő Rubik. Opprinnelig var den ment som et verktøy for å lære studenter om tredimensjonale former."
+    },
+    {
+     "tema": "Natur",
+     "sporsmal": "Hvilken ørken i Chile regnes som den tørreste ørkenen i verden utenfor polområdene?",
+     "fasit": "Atacama",
+     "svar": "Atacama. Noen steder har det ikke regnet på flere hundre år."
+    },
+    {
+     "tema": "Elver",
+     "sporsmal": "Hva heter Kinas lengste elv, og Asias lengste?",
+     "fasit": "Yangtze",
+     "svar": "Yangtze. Elven renner gjennom Tre-kløfter-demningen."
+    },
+    {
+     "tema": "Teknologi",
+     "sporsmal": "Hvilket nettbasert leksikon, startet i 2001, kan alle redigere?",
+     "fasit": "Wikipedia",
+     "svar": "Wikipedia. Det finnes på over 300 språk."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 868
+ "antall_sporsmal": 882
 }
