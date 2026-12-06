@@ -5591,7 +5591,96 @@
      "svar": "Wikipedia. Det finnes på over 300 språk."
     }
    ]
+  },
+  {
+   "dato": "2026-12-06",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Hva het USAs rakett som eksploderte på utskytningsrampen 6. desember 1957, og som pressen kalte «Kaputnik»?",
+     "fasit": "Vanguard",
+     "svar": "Vanguard. Raketten skulle sende opp USAs første satellitt, men løftet seg bare omtrent en meter."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 6. desember 1865 ble det 13. tillegget til USAs grunnlov ratifisert. Hva ble forbudt over hele landet?",
+     "fasit": "Slaveri",
+     "svar": "Slaveri. Tillegget kom få måneder etter at borgerkrigen tok slutt."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 6. desember feires en biskop fra Myra i dagens Tyrkia, som ligger bak mye av figuren vi kjenner som julenissen. Hva het han?",
+     "fasit": "Sankt Nikolas",
+     "svar": "Sankt Nikolas. I Nederland og Belgia gis det gaver til barna denne dagen."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hvilket søramerikansk land har Quito som hovedstad?",
+     "fasit": "Ecuador",
+     "svar": "Ecuador. Landet er oppkalt etter ekvator, som går rett nord for hovedstaden."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvem skrev barneboken «Charlie og sjokoladefabrikken»?",
+     "fasit": "Roald Dahl",
+     "svar": "Roald Dahl. Dahl var av norske foreldre og oppkalt etter Roald Amundsen."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken jamaicansk artist sang «No Woman, No Cry» og «Redemption Song»?",
+     "fasit": "Bob Marley",
+     "svar": "Bob Marley. Han døde i 1981, 36 år gammel."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hvilken ost fra Kypros tåler steking og grilling uten å smelte?",
+     "fasit": "Halloumi",
+     "svar": "Halloumi. Osten er tradisjonelt laget av blanding av geite- og sauemelk."
+    },
+    {
+     "tema": "Kjemi",
+     "sporsmal": "Hvilket grunnstoff har symbolet K og finnes i store mengder i bananer?",
+     "fasit": "Kalium",
+     "svar": "Kalium. Symbolet kommer fra det latinske «kalium», og ordet stammer fra arabisk «al-qali»."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hvilken vinteridrett kombinerer langrenn og skyting med rifle?",
+     "fasit": "Skiskyting",
+     "svar": "Skiskyting. Bomskudd gir strafferunder eller ekstra tid."
+    },
+    {
+     "tema": "Politikk",
+     "sporsmal": "Hvilken amerikansk president ble i 1974 den første som trakk seg fra embetet?",
+     "fasit": "Richard Nixon",
+     "svar": "Richard Nixon. Han gikk av som følge av Watergate-skandalen."
+    },
+    {
+     "tema": "Helse",
+     "sporsmal": "Hva kalles de små blodcellene som får blodet til å størkne når vi blør?",
+     "fasit": "Blodplater",
+     "svar": "Blodplater. De lever bare i omtrent en uke før nye tar over."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hvilken fugl er den eneste som kan fly baklengs?",
+     "fasit": "Kolibri",
+     "svar": "Kolibri. Vingene slår opptil 80 ganger i sekundet."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvem regisserte «Taxi Driver» fra 1976, med Robert De Niro i hovedrollen?",
+     "fasit": "Martin Scorsese",
+     "svar": "Martin Scorsese. De to har samarbeidet om ni spillefilmer."
+    },
+    {
+     "tema": "Kultur",
+     "sporsmal": "Hva kalles den japanske kunsten å brette papir til figurer, som tranen er et klassisk motiv i?",
+     "fasit": "Origami",
+     "svar": "Origami. Ordet betyr «brette papir» på japansk."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 882
+ "antall_sporsmal": 896
 }
