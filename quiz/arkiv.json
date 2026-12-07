@@ -5680,7 +5680,96 @@
      "svar": "Origami. Ordet betyr «brette papir» på japansk."
     }
    ]
+  },
+  {
+   "dato": "2026-12-07",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Hvilken amerikansk marinebase på Hawaii ble angrepet av japanske fly 7. desember 1941?",
+     "fasit": "Pearl Harbor",
+     "svar": "Pearl Harbor. Angrepet trakk USA inn i andre verdenskrig dagen etter."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Det siste bemannede månelandingsoppdraget startet 7. desember 1972. Hva het oppdraget?",
+     "fasit": "Apollo 17",
+     "svar": "Apollo 17. Mannskapet tok bildet «Blue Marble» av Jorda på vei ut."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 7. desember 1787 ble en liten delstat den første til å ratifisere USAs grunnlov. Hvilken?",
+     "fasit": "Delaware",
+     "svar": "Delaware. Delstaten kaller seg selv «The First State»."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hva heter den store halvørkenen som dekker store deler av Botswana?",
+     "fasit": "Kalahari",
+     "svar": "Kalahari. Her bor blant andre sanfolket, som har levd i regionen i tusenvis av år."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvilket svensk krigsskip sank på jomfruturen i Stockholms havn i 1628?",
+     "fasit": "Vasa",
+     "svar": "Vasa. Skipet ble hevet i 1961 og er i dag museum."
+    },
+    {
+     "tema": "Biologi",
+     "sporsmal": "Hva kalles det når levende organismer, som ildfluer, selv lager lys?",
+     "fasit": "Bioluminescens",
+     "svar": "Bioluminescens. Fenomenet er vanlig i dyphavet, der mange fisker lyser selv."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvem skrev romanen «Lolita» fra 1955?",
+     "fasit": "Vladimir Nabokov",
+     "svar": "Vladimir Nabokov. Nabokov var russisk-amerikansk og skrev boken på engelsk."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken svensk DJ sto bak hiten «Wake Me Up» fra 2013?",
+     "fasit": "Avicii",
+     "svar": "Avicii. Han het egentlig Tim Bergling og døde i 2018."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hva kalles en score på tre slag under par på ett hull i golf?",
+     "fasit": "Albatross",
+     "svar": "Albatross. Det er sjeldnere enn et hole-in-one på et par fire-hull."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva er hovedingrediensen i den tyske retten sauerkraut?",
+     "fasit": "Kål",
+     "svar": "Kål. Kålen er syrnet ved melkesyregjæring."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Hvilken tysk romantiker malte «Vandreren over tåkehavet»?",
+     "fasit": "Caspar David Friedrich",
+     "svar": "Caspar David Friedrich. Maleriet fra rundt 1818 er et ikon for romantikken."
+    },
+    {
+     "tema": "Dyreliv",
+     "sporsmal": "Hvilken fugl er Norges nasjonalfugl?",
+     "fasit": "Fossekall",
+     "svar": "Fossekall. Fuglen kan gå under vann for å lete etter mat."
+    },
+    {
+     "tema": "Matematikk",
+     "sporsmal": "Hva er det største primtallet som er mindre enn 100?",
+     "fasit": "97",
+     "svar": "97. Tallet 99 er delelig med 3 og 11, og 98 er et partall."
+    },
+    {
+     "tema": "Teknologi",
+     "sporsmal": "Hvilken organisasjon står bak nettleseren Firefox?",
+     "fasit": "Mozilla",
+     "svar": "Mozilla. Navnet kommer fra «Mosaic killer», der Mosaic var en av de første store nettleserne."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 896
+ "antall_sporsmal": 910
 }
