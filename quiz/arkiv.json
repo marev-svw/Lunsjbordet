@@ -5769,7 +5769,96 @@
      "svar": "Mozilla. Navnet kommer fra «Mosaic killer», der Mosaic var en av de første store nettleserne."
     }
    ]
+  },
+  {
+   "dato": "2026-12-08",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "John Lennon ble skutt utenfor leiligheten sin i New York 8. desember 1980. Hva het bygningen?",
+     "fasit": "Dakota",
+     "svar": "Dakota. Bygningen ved Central Park er også kjent som åstedet for filmen «Rosemary's Baby»."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "I skogene i hvilket land ble avtalen som oppløste Sovjetunionen undertegnet 8. desember 1991?",
+     "fasit": "Hviterussland",
+     "svar": "Hviterussland. Avtalen ble signert i Belavezja-skogen av lederne for tre sovjetrepublikker."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Hvilken finsk komponist, født 8. desember 1865, skrev «Finlandia»?",
+     "fasit": "Jean Sibelius",
+     "svar": "Jean Sibelius. Stykket ble en nasjonalsymbol i Finlands kamp for selvstendighet."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hvilken elv renner gjennom Laos, Kambodsja og Vietnam før den munner ut i Sør-Kinahavet?",
+     "fasit": "Mekong",
+     "svar": "Mekong. Elva er rundt 4350 kilometer lang og kalles ofte «moder av vannene» i Sørøst-Asia."
+    },
+    {
+     "tema": "Kjemi",
+     "sporsmal": "Hvilket grunnstoff med symbolet W ble lenge brukt som glødetråd i lyspærer?",
+     "fasit": "Wolfram",
+     "svar": "Wolfram. Det har det høyeste smeltepunktet av alle metaller."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken amerikansk skuespillerinne har flest Oscar-nominasjoner gjennom tidene?",
+     "fasit": "Meryl Streep",
+     "svar": "Meryl Streep. Hun har over 20 nominasjoner og tre statuetter."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken islandsk artist ga ut albumet «Homogenic» i 1997?",
+     "fasit": "Björk",
+     "svar": "Björk. Albumet åpner med låten «Hunter»."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "I hvilken sport kjemper utøverne med floret, kårde og sabel?",
+     "fasit": "Fekting",
+     "svar": "Fekting. Sporten har vært med på alle moderne sommer-OL."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hvilken japansk gjæret sojabønnepasta er grunnlaget for en klassisk suppe til frokost?",
+     "fasit": "Miso",
+     "svar": "Miso. Pastaen kan gjære i alt fra noen uker til flere år."
+    },
+    {
+     "tema": "Kroppen",
+     "sporsmal": "Hva kalles det mellomste av de tre øreknoklene, mellom hammeren og stigbøylen?",
+     "fasit": "Ambolten",
+     "svar": "Ambolten. De tre øreknoklene er blant de minste i kroppen."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvem skrev skuespillet «Frøken Julie» fra 1888?",
+     "fasit": "August Strindberg",
+     "svar": "August Strindberg. Stykket regnes som et hovedverk i naturalistisk teater."
+    },
+    {
+     "tema": "Oppdagelser",
+     "sporsmal": "Hvilken norsk eventyrer ledet Kon-Tiki-ekspedisjonen over Stillehavet i 1947?",
+     "fasit": "Thor Heyerdahl",
+     "svar": "Thor Heyerdahl. Han ville vise at polynesisk bosetning kunne skjedd fra Sør-Amerika."
+    },
+    {
+     "tema": "Astronomi",
+     "sporsmal": "Hvilken komet er oppkalt etter en britisk astronom og vender tilbake omtrent hvert 76. år?",
+     "fasit": "Halleys komet",
+     "svar": "Halleys komet. Neste gang den kommer tilbake er i 2061."
+    },
+    {
+     "tema": "Arkitektur",
+     "sporsmal": "Hvilken by har tårnet Burj Khalifa, som er verdens høyeste bygning?",
+     "fasit": "Dubai",
+     "svar": "Dubai. Tårnet er på rundt 828 meter."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 910
+ "antall_sporsmal": 924
 }
