@@ -5858,7 +5858,96 @@
      "svar": "Dubai. Tårnet er på rundt 828 meter."
     }
    ]
+  },
+  {
+   "dato": "2026-12-09",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den britiske såpeserien «Coronation Street» hadde premiere 9. desember 1960. I hvilken by foregår handlingen?",
+     "fasit": "Manchester",
+     "svar": "Manchester. Serien har gått nesten sammenhengende siden premieren, og er en av verdens lengstlevende såpeserier."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "9. desember 1979 erklærte Verdens helseorganisasjon at én sykdom var utryddet fra jorden. Hvilken?",
+     "fasit": "Kopper",
+     "svar": "Kopper. Det er den eneste sykdommen hos mennesker som så langt er helt utryddet."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Tegnefilmen «A Charlie Brown Christmas» ble vist første gang 9. desember 1965. Hva het jazzpianisten som skrev musikken?",
+     "fasit": "Vince Guaraldi",
+     "svar": "Vince Guaraldi. Melodien «Christmas Time Is Here» er fortsatt en julefavoritt."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hva er hovedstaden i Slovenia?",
+     "fasit": "Ljubljana",
+     "svar": "Ljubljana. Byen ligger ved elva Ljubljanica og har rundt 300 000 innbyggere."
+    },
+    {
+     "tema": "Biologi",
+     "sporsmal": "Hvilket pigment gir gulrøtter den oransje fargen?",
+     "fasit": "Betakaroten",
+     "svar": "Betakaroten. Kroppen omdanner stoffet til A-vitamin."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvem skrev romanen «Madame Bovary», utgitt i 1857?",
+     "fasit": "Gustave Flaubert",
+     "svar": "Gustave Flaubert. Boka ble stilt for retten for å være umoralsk, men forfatteren ble frifunnet."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hva kalles en mannlig sangstemme som ligger mellom tenor og bass?",
+     "fasit": "Baryton",
+     "svar": "Baryton. Stemmetypen er vanlig i opera, og både Don Giovanni og Figaro synges ofte av baryton."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hva kalles en poengsum på null i tennis?",
+     "fasit": "Love",
+     "svar": "Love. Ordet kommer trolig fra det franske «l'œuf», som betyr egg."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva heter den koreanske risretten som serveres med grønnsaker og egg i en varm stenskål?",
+     "fasit": "Bibimbap",
+     "svar": "Bibimbap. Navnet betyr omtrent «blandet ris»."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvilken vulkan begravde Pompeii i år 79?",
+     "fasit": "Vesuv",
+     "svar": "Vesuv. Utbruddet begravde også nabobyen Herculaneum."
+    },
+    {
+     "tema": "Kjemi",
+     "sporsmal": "Hvilken enhet brukes for å måle lydstyrke?",
+     "fasit": "Desibel",
+     "svar": "Desibel. Enheten er en tiendedel av en bel, oppkalt etter Alexander Graham Bell."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Hvilken britisk regissør står bak science fiction-filmen «Alien» fra 1979?",
+     "fasit": "Ridley Scott",
+     "svar": "Ridley Scott. Han regisserte senere også «Blade Runner»."
+    },
+    {
+     "tema": "Astronomi",
+     "sporsmal": "Hva heter bergarten som dannes når smeltet stein størkner?",
+     "fasit": "Magmatisk bergart",
+     "svar": "Magmatisk bergart. Basalt og granitt er eksempler på slike bergarter."
+    },
+    {
+     "tema": "Mytologi",
+     "sporsmal": "Hva het hammeren til Tor i norrøn mytologi?",
+     "fasit": "Mjølner",
+     "svar": "Mjølner. Hammeren skulle alltid vende tilbake til hånden hans etter at han kastet den."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 924
+ "antall_sporsmal": 938
 }
