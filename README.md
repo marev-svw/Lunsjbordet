@@ -7,6 +7,7 @@ Lokale nyheter fra kaffemaskinen. Intern satire- og kulturavis.
 | Fil | Innhold |
 | --- | --- |
 | `index.html` | Forsiden |
+| `ballongene.html` | Hilde tok imot konkurrentens ballonger: «Alle sammen, Markus», med ballongbuketten på kjøkkenet der leseren sprekker én ballong om gangen og Hilde klipper opp vektballongen over vasken |
 | `pasient-null.html` | Halve firmaet sykt etter julebordet: «Fyllesyke varer ikke til torsdag», med granskingsgruppens tavle der leseren følger den røde tråden spor for spor mot pasient null |
 | `dansk-mor.html` | Delvis medhold i innleiesaken: «Det hjelper å ha en dansk mor», med resultattavla fra Borgarting der leseren bytter mellom domsslutningen og LinkedIn-versjonen |
 | `mandarin.html` | Partner på EU/konkurranse mistenkt for mandarintyveri: «Kurven var full», med markedsavgrensningen der leseren velger relevant marked og ser partnerens markedsandel |
