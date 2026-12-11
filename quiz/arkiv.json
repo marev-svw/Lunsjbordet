@@ -6036,7 +6036,96 @@
      "svar": "Esperanto. Målet var et felles språk som ikke tilhørte noe land."
     }
    ]
+  },
+  {
+   "dato": "2026-12-11",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Kyoto-protokollen om reduserte klimagassutslipp ble vedtatt 11. desember 1997. Hva het byen i Japan som protokollen er oppkalt etter, og som var landets hovedstad fram til 1868?",
+     "fasit": "Kyoto",
+     "svar": "Kyoto. Protokollen trådte i kraft i 2005 og ble avløst av Paris-avtalen."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "11. desember 1936 abdiserte den britiske kongen Edward VIII for å kunne gifte seg. Hva het kvinnen han giftet seg med?",
+     "fasit": "Wallis Simpson",
+     "svar": "Wallis Simpson. Hun var amerikansk og hadde vært skilt to ganger, noe som gjorde ekteskapet uforenlig med kongetittelen."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Hvilken tysk lege, født 11. desember 1843, påviste i 1882 bakterien som forårsaker tuberkulose?",
+     "fasit": "Robert Koch",
+     "svar": "Robert Koch. Han fikk nobelprisen i medisin i 1905 for sitt arbeid med tuberkulose."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hvilken by er hovedstad i Laos, og ligger ved elven Mekong?",
+     "fasit": "Vientiane",
+     "svar": "Vientiane. Byen ligger ved elven Mekong, på grensen mot Thailand."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvem skrev skuespillet «Kirsebærhagen» fra 1904?",
+     "fasit": "Anton Tsjekhov",
+     "svar": "Anton Tsjekhov. Stykket var hans siste, og han døde av tuberkulose samme år."
+    },
+    {
+     "tema": "Jazz",
+     "sporsmal": "Hvilken amerikansk saksofonist ga ut albumet «A Love Supreme» i 1965?",
+     "fasit": "John Coltrane",
+     "svar": "John Coltrane. Albumet er en fire-delt suite og regnes som et hovedverk i jazzen."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvem ble kronet til keiser i Roma første juledag år 800, og regnes som «Europas far»?",
+     "fasit": "Karl den store",
+     "svar": "Karl den store. Kroningen ble foretatt av pave Leo III."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hvor mange minutter varer en ordinær kamp i håndball for seniorlag, uten pauser?",
+     "fasit": "60 minutter",
+     "svar": "60 minutter. Kampen spilles som to omganger på 30 minutter."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva lages couscous tradisjonelt av?",
+     "fasit": "Durumhvete",
+     "svar": "Durumhvete. Det er små kuler av semulegryn, og retten er særlig vanlig i Nord-Afrika."
+    },
+    {
+     "tema": "Fysikk",
+     "sporsmal": "Hva er SI-enheten for energi?",
+     "fasit": "Joule",
+     "svar": "Joule. Enheten er oppkalt etter den britiske fysikeren James Prescott Joule."
+    },
+    {
+     "tema": "Polarforskning",
+     "sporsmal": "Hvilken norsk polarforsker ledet den første ekspedisjonen over Grønlandsisen i 1888?",
+     "fasit": "Fridtjof Nansen",
+     "svar": "Fridtjof Nansen. Senere seilte han med «Fram» mot Nordpolen og fikk nobels fredspris i 1922."
+    },
+    {
+     "tema": "Astronomi",
+     "sporsmal": "Hva heter stjernen som i dag står nesten rett over jordaksen i nord, ofte kalt nordstjernen?",
+     "fasit": "Polaris",
+     "svar": "Polaris. Den ligger i stjernebildet Lille Bjørn."
+    },
+    {
+     "tema": "Dyreliv",
+     "sporsmal": "Hvilket mexicansk amfibium, kjent for å beholde larvestadiet hele livet, kan gjenskape tapte lemmer?",
+     "fasit": "Axolotl",
+     "svar": "Axolotl. Den kalles også «mexicansk gangfisk», og er sterkt truet i naturen."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvem regisserte den sørkoreanske filmen «Parasitt» fra 2019, som vant Oscar for beste film?",
+     "fasit": "Bong Joon-ho",
+     "svar": "Bong Joon-ho. Det var første gang en ikke-engelskspråklig film vant prisen."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 952
+ "antall_sporsmal": 966
 }
