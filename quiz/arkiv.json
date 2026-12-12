@@ -6125,7 +6125,96 @@
      "svar": "Bong Joon-ho. Det var første gang en ikke-engelskspråklig film vant prisen."
     }
    ]
+  },
+  {
+   "dato": "2026-12-12",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den 12. desember 1901 mottok Guglielmo Marconi det første trådløse signalet over Atlanterhavet, fra Cornwall til Newfoundland. Signalet besto av tre korte prikker i morsekode. Hvilken bokstav tilsvarer det?",
+     "fasit": "Bokstaven S",
+     "svar": "Bokstaven S. Signalet ble sendt fra Poldhu i Cornwall og fanget opp på Signal Hill ved St. John's."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Kenya ble selvstendig 12. desember 1963. Hva het landets første statsleder, som senere ble president?",
+     "fasit": "Jomo Kenyatta",
+     "svar": "Jomo Kenyatta. Han ledet landet til sin død i 1978. Landet var tidligere en britisk koloni."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Hvilken amerikansk sanger, født 12. desember 1915 i Hoboken i New Jersey, ble kalt «The Voice» og «Ol' Blue Eyes»?",
+     "fasit": "Frank Sinatra",
+     "svar": "Frank Sinatra. Han ga ut «My Way» i 1969 og døde i 1998."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hvilket lille fjellland er helt omsluttet av Sør-Afrika?",
+     "fasit": "Lesotho",
+     "svar": "Lesotho. Hovedstaden heter Maseru, og hele landet ligger over 1000 meter over havet."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvilken japansk forfatter skrev romanene «Kafka på stranden» og «Norwegian Wood»?",
+     "fasit": "Haruki Murakami",
+     "svar": "Haruki Murakami. «Norwegian Wood» er oppkalt etter en Beatles-låt."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hva kalles en musikalsk anvisning om at lyden gradvis skal bli sterkere?",
+     "fasit": "Crescendo",
+     "svar": "Crescendo. Det motsatte er diminuendo eller decrescendo."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hva kalles den svarte gummiskiven som spilles med i ishockey?",
+     "fasit": "Pucken",
+     "svar": "Pucken. Den veier omtrent 170 gram og fryses ofte ned før kamp."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hvilken alkoholholdig drikk lages av gjæret honning?",
+     "fasit": "Mjød",
+     "svar": "Mjød. Drikken er kjent fra norrøn tid."
+    },
+    {
+     "tema": "Geologi",
+     "sporsmal": "Hva kalles den skalaen fra 1 til 10 som måler hvor harde mineraler er, med talkum nederst og diamant øverst?",
+     "fasit": "Mohs skala",
+     "svar": "Mohs skala. Den er oppkalt etter den tyske geologen Friedrich Mohs."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvilken sivilisasjon i Andesfjellene bygde fjellbyen Machu Picchu på 1400-tallet?",
+     "fasit": "Inkaene",
+     "svar": "Inkaene. Byen ligger i dagens Peru, over 2400 meter over havet."
+    },
+    {
+     "tema": "Biologi",
+     "sporsmal": "Hvilken fugl er kjent for å legge eggene sine i andre fuglers reir?",
+     "fasit": "Gjøk",
+     "svar": "Gjøk. Gjøkungen dytter ofte de andre eggene ut av reiret."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken britisk skuespiller har spilt tittelrollen i «Mr. Bean»?",
+     "fasit": "Rowan Atkinson",
+     "svar": "Rowan Atkinson. Serien startet i 1990."
+    },
+    {
+     "tema": "Teknologi",
+     "sporsmal": "Hva kalles skadelig programvare som krypterer filene dine og krever penger for å låse dem opp igjen?",
+     "fasit": "Løsepengevirus",
+     "svar": "Løsepengevirus. På engelsk heter det ransomware."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Hvilken kunststrømning, utviklet av Picasso og Braque rundt 1907, brøt opp motivet i geometriske former?",
+     "fasit": "Kubisme",
+     "svar": "Kubisme. Navnet kommer fra kritikernes omtale av «kuber»."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 966
+ "antall_sporsmal": 980
 }
