@@ -106,7 +106,7 @@ python3 -I quiz/sjekk.py arkiver   # legger dagens spørsmål til i arkivet (com
 
 ## Nyhetsbrevet «Ukas rester»
 
-Påmeldingsskjemaet ligger nederst i hovedspalten på forsiden (`<section class="nyb" id="nyhetsbrev">` i `index.html`), over arkivet. Skjemaet poster adressen til Buttondown (`https://buttondown.com/api/emails/embed-subscribe/lunsjbordet`) i en ny fane, og forsiden viser en takk i stedet for skjemaet. Buttondown lagrer abonnentlisten, sender bekreftelse på e-post (dobbel opt-in) og legger en avmeldingslenke i hvert brev. Byttes brukernavnet hos Buttondown, må adressen i `action` endres.
+Påmeldingsskjemaet ligger i høyrespalten på forsiden (`<section class="nyb" id="nyhetsbrev">` i `<div class="sidespalte">` i `index.html`), over Nytraktet og ved siden av quizen. På mindre skjermer ligger det under Nytraktet-banneret, mellom quizen og sakene. Skjemaet poster adressen til Buttondown (`https://buttondown.com/api/emails/embed-subscribe/lunsjbordet`) i en ny fane, og forsiden viser en takk i stedet for skjemaet. Buttondown lagrer abonnentlisten, sender bekreftelse på e-post (dobbel opt-in) og legger en avmeldingslenke i hvert brev. Byttes brukernavnet hos Buttondown, må adressen i `action` endres.
 
 En planlagt oppgave skriver og sender brevet hver fredag morgen gjennom Buttondowns API: ukas saker, quizvinnerne fra ledertavla i Firestore, ukas dikt og ukas stripe. API-nøkkelen ligger aldri i repoet.
 

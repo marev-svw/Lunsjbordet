@@ -333,7 +333,7 @@
   .br-body .lb-dag { display: inline-block; margin: .35rem 0 .75rem; padding: .25rem .55rem; border-radius: 5px; background: var(--surface); font: 800 .75rem/1.2 var(--sans); letter-spacing: .02em; }
   .br-body .lb-slutt { margin: 0; padding-top: .75rem; border-top: 1px solid var(--line); font: 700 .8125rem/1.4 var(--sans); color: var(--muted); }
   @media (min-width: 70rem) {
-    .breaking { position: sticky; top: 1rem; grid-column: 2; grid-row: 2 / span 2; max-height: calc(100vh - 2rem); overflow: auto; padding: 1.2rem 1.25rem 1.4rem; }
+    .breaking { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow: auto; padding: 1.2rem 1.25rem 1.4rem; }
     .br-toggle { display: none; }
     .br-title { display: flex; align-items: center; gap: .6rem; margin: 0 0 1.1rem; font: 800 1.125rem/1.2 var(--sans); letter-spacing: -0.01em; }
     .br-feed { display: block; padding: 0; }
@@ -1124,29 +1124,47 @@
     .bunn-rad .tl-tekst { flex: 0 1 auto; }
   }
 
-  /* Nyhetsbrevet «Ukas rester»: påmelding nederst i hovedspalten, over arkivet.
-     Skjemaet sender adressen til Buttondown i en ny fane; Buttondown sender bekreftelse (dobbel opt-in) og avmeldingslenker. */
-  .nyb { display: grid; gap: 1rem 1.75rem; align-items: center; padding: clamp(1.1rem, 3cqi, 1.6rem); border-radius: 8px; background: var(--card); border: 1px solid var(--line); font-family: var(--sans); }
-  @container (min-width: 41.5rem) { .nyb { grid-template-columns: minmax(0, 1fr) 13.5rem; } }
-  .nyb-kicker { margin: 0 0 .3rem; font-size: .8125rem; font-weight: 700; color: var(--link); }
-  .nyb-title { margin: 0; font-size: clamp(1.5rem, 1.1rem + 1.6cqi, 2.1rem); font-weight: 800; line-height: 1.08; letter-spacing: -0.025em; }
-  .nyb-tekst { max-width: 38rem; margin: .55rem 0 0; font: 400 1.0625rem/1.5 var(--serif); }
-  .nyb-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .6rem; margin-top: 1rem; }
+  /* Nyhetsbrevet «Ukas rester»: påmelding i høyrespalten over Nytraktet, ved siden av quizen (under quizen på mindre skjermer).
+     Skjemaet sender adressen til Buttondown i en ny fane; Buttondown sender bekreftelse (dobbel opt-in) og avmeldingslenker.
+     Kompakt i smal spalte, tekst og matboks side om side når kortet er bredt. */
+  .nyb { container-type: inline-size; padding: 1rem 1.2rem 1.05rem; border-radius: 8px; background: var(--card); font-family: var(--sans); }
+  .nyb-grid { display: grid; grid-template-columns: minmax(0, 1fr) 6.25rem; grid-template-areas: "hode fig" "tekst tekst" "form form" "smatt smatt"; column-gap: .9rem; align-items: start; }
+  .nyb-hode { grid-area: hode; align-self: center; }
+  .nyb-tekst, .nyb-form, .nyb-takk, .nyb-smatt { grid-column: 1 / -1; }
+  .nyb-kicker { margin: 0 0 .25rem; font-size: .8125rem; font-weight: 700; color: var(--link); }
+  .nyb-title { margin: 0; font-size: 1.6rem; font-weight: 800; line-height: 1.08; letter-spacing: -0.025em; }
+  .nyb-tekst { margin: .55rem 0 0; font: 400 .9375rem/1.45 var(--serif); }
+  .nyb-form { margin-top: .75rem; }
   .nyb-form[hidden] { display: none; }
-  .nyb-felt { display: grid; gap: .3rem; flex: 1 1 15rem; min-width: 0; }
-  .nyb-felt label { font-size: .8125rem; font-weight: 700; }
-  .nyb-felt input { width: 100%; min-height: 48px; padding: .6rem .8rem; border: 1px solid var(--muted); border-radius: 8px; background: var(--bg); color: var(--ink); font: 400 1rem/1.3 var(--sans); }
+  /* Smal spalte: feltet har plassholder, så etiketten er bare for skjermlesere */
+  .nyb-label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+  .nyb-felt { display: grid; gap: .5rem; }
+  .nyb-felt input { width: 100%; min-width: 0; min-height: 46px; padding: .55rem .75rem; border: 1px solid var(--muted); border-radius: 8px; background: var(--bg); color: var(--ink); font: 400 1rem/1.3 var(--sans); }
   .nyb-felt input::placeholder { color: var(--muted); opacity: 1; }
   .nyb-felt input:focus-visible { outline: 3px solid var(--link); outline-offset: 1px; }
-  .nyb-send { min-height: 48px; padding: .65rem 1.25rem; border: 0; border-radius: 8px; background: var(--ink); color: var(--bg); font: 800 .9375rem/1.2 var(--sans); cursor: pointer; white-space: nowrap; -webkit-tap-highlight-color: transparent; }
+  .nyb-send { min-height: 46px; padding: .6rem 1.1rem; border: 0; border-radius: 8px; background: var(--ink); color: var(--bg); font: 800 .9375rem/1.2 var(--sans); cursor: pointer; white-space: nowrap; -webkit-tap-highlight-color: transparent; }
   @media (hover: hover) { .nyb-send:hover { opacity: .88; } }
   .nyb-send:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
-  .nyb-smatt { max-width: 38rem; margin: .7rem 0 0; font-size: .8125rem; line-height: 1.45; color: var(--muted); }
-  .nyb-takk { margin: 1rem 0 0; padding: .85rem 1rem; border-radius: 8px; background: var(--update); font: 400 .9375rem/1.5 var(--sans); }
+  .nyb-smatt { margin: .55rem 0 0; font-size: .75rem; line-height: 1.45; color: var(--muted); }
+  .nyb-takk { margin: .85rem 0 0; padding: .75rem .9rem; border-radius: 8px; background: var(--update); font: 400 .875rem/1.5 var(--sans); }
   .nyb-takk strong { font-weight: 800; }
   .nyb-takk:focus { outline: none; }
+  /* Bredt kort (nettbrett): tekst og skjema til venstre, matboksen med Hildes lapp til høyre */
+  @container (min-width: 36rem) {
+    .nyb-grid { grid-template-columns: minmax(0, 1fr) 13rem; grid-template-areas: "hode fig" "tekst fig" "form fig" "takk fig" "smatt fig"; column-gap: 1.75rem; }
+    .nyb-hode { align-self: start; }
+    .nyb-title { font-size: 2rem; }
+    .nyb-tekst { grid-area: tekst; max-width: 34rem; font-size: 1.0625rem; }
+    .nyb-form { grid-area: form; }
+    .nyb-takk { grid-area: takk; }
+    .nyb-smatt { grid-area: smatt; max-width: 34rem; font-size: .8125rem; }
+    .nyb-felt { grid-template-columns: minmax(0, 1fr) auto; }
+    .nyb-label { position: static; width: auto; height: auto; margin: 0 0 .3rem; overflow: visible; clip: auto; white-space: normal; display: block; font-size: .8125rem; font-weight: 700; }
+    .nyb-fig { align-self: center; }
+    .nyb .nyb-lapp { display: block; }
+  }
   /* Matboksen: lokk i lenkefargen, rester inni, maskeringstape med dato og en lapp fra kjøkkenansvarlig */
-  .nyb-fig { position: relative; justify-self: center; width: min(100%, 13.5rem); margin: 0; }
+  .nyb-fig { grid-area: fig; position: relative; width: 100%; margin: 0; }
   .nyb-fig svg { display: block; width: 100%; height: auto; overflow: visible; }
   .nyb-skygge { fill: var(--drop); opacity: .5; }
   .nyb-boks { fill: var(--surface); stroke: var(--frame); stroke-width: 2; }
@@ -1160,7 +1178,15 @@
   .nyb-spiral { fill: none; stroke: #8a5a2b; stroke-width: 2; stroke-linecap: round; }
   .nyb-tape { fill: var(--paper-hi); }
   .nyb-tape-tekst { fill: var(--poster-ink); font: 400 12.5px var(--marker); }
-  .nyb-lapp { position: absolute; right: -.35em; top: -.9em; width: 7.4em; padding: .45em .5em .5em; background: var(--postit); color: #1c2226; font: 400 .8125rem/1.15 var(--marker); transform: rotate(4deg); box-shadow: 0 2px 4px -2px var(--drop), 0 10px 14px -10px var(--drop); }
+  .nyb-lapp { display: none; position: absolute; right: -.35em; top: -.9em; width: 7.4em; padding: .45em .5em .5em; background: var(--postit); color: #1c2226; font: 400 .8125rem/1.15 var(--marker); transform: rotate(4deg); box-shadow: 0 2px 4px -2px var(--drop), 0 10px 14px -10px var(--drop); }
+
+  /* Høyrespalten: påmeldingen øverst ved siden av quizen, Nytraktet under (og fast i spalten når man blar).
+     På mindre skjermer ligger Nytraktet-banneret først og påmeldingen under, begge mellom quizen og sakene. */
+  .sidespalte { display: grid; gap: 1.25rem; min-width: 0; }
+  @media (min-width: 70rem) {
+    .sidespalte { grid-column: 2; grid-row: 2 / span 2; align-self: stretch; display: flex; flex-direction: column; }
+    .sidespalte .nyb { order: -1; }
+  }
 
   /* Arkivredaksjonen: arkivskuffen nederst med saker som ikke står på forsiden */
   .arkiv { padding: clamp(1.1rem, 3cqi, 1.6rem); border-radius: 8px; background: var(--surface); font-family: var(--sans); }
@@ -1651,6 +1677,8 @@
   </div>
 </section>
 
+<div class="sidespalte">
+
 <aside class="breaking" id="breaking" aria-labelledby="br-title">
   <button type="button" class="br-toggle" id="br-toggle" aria-expanded="false" aria-controls="br-feed">
     <span class="live" aria-hidden="true"></span>
@@ -1969,6 +1997,45 @@
     </article>
   </div>
 </aside>
+
+<section class="nyb" id="nyhetsbrev" aria-labelledby="nyb-title">
+  <div class="nyb-grid">
+    <div class="nyb-hode">
+      <p class="nyb-kicker">Nyhetsbrev hver fredag</p>
+      <h2 class="nyb-title" id="nyb-title">Ukas rester</h2>
+    </div>
+    <p class="nyb-tekst">Det beste fra uka, varmet opp og levert i innboksen fredag morgen. Gratis, uten bindingstid og uten kanelbolle.</p>
+    <form class="nyb-form" id="nyb-form" action="https://buttondown.com/api/emails/embed-subscribe/lunsjbordet" method="post" target="_blank">
+      <label class="nyb-label" for="nyb-epost">E-postadresse</label>
+      <div class="nyb-felt">
+        <input type="email" id="nyb-epost" name="email" required autocomplete="email" inputmode="email" placeholder="navn@firma.no">
+        <button type="submit" class="nyb-send">Meld meg på</button>
+      </div>
+      <input type="hidden" name="embed" value="1">
+    </form>
+    <p class="nyb-takk" id="nyb-takk" tabindex="-1" hidden><strong>Nesten ferdig.</strong> Sjekk innboksen og trykk på lenken i e-posten for å bekrefte. Finner du den ikke, kan den ligge i søppelposten.</p>
+    <p class="nyb-smatt">Du bekrefter på e-post og kan melde deg av i hvert brev. Adressen lagres hos Buttondown og brukes bare til brevet.</p>
+    <figure class="nyb-fig" aria-hidden="true">
+      <svg viewBox="0 0 220 150">
+        <ellipse class="nyb-skygge" cx="110" cy="138" rx="92" ry="7"/>
+        <rect class="nyb-boks" x="22" y="42" width="176" height="94" rx="12"/>
+        <rect class="nyb-avis" x="40" y="52" width="86" height="64" rx="2" transform="rotate(-6 83 84)"/>
+        <rect class="nyb-avis-hode" x="46" y="58" width="44" height="7" rx="1" transform="rotate(-6 83 84)"/>
+        <path class="nyb-avis-tekst" d="M47 74h66M47 83h66M47 92h52M47 101h60" transform="rotate(-6 83 84)"/>
+        <circle class="nyb-bolle" cx="150" cy="88" r="27"/>
+        <path class="nyb-spiral" d="M150 88c4 0 6 -4 3 -7c-4 -4 -11 -1 -11 6c0 9 12 13 19 6c9 -9 3 -24 -10 -24c-15 0 -23 15 -16 28"/>
+        <rect class="nyb-glass" x="24" y="44" width="172" height="90" rx="11"/>
+        <rect class="nyb-lokk" x="16" y="30" width="188" height="18" rx="8"/>
+        <rect class="nyb-lokk-kant" x="16" y="42" width="188" height="6" rx="3"/>
+        <rect class="nyb-tape" x="40" y="104" width="140" height="22" transform="rotate(-2 110 115)"/>
+        <text class="nyb-tape-tekst" x="110" y="120" text-anchor="middle" transform="rotate(-2 110 115)">UKAS RESTER · FRE</text>
+      </svg>
+      <figcaption class="nyb-lapp">Merket og datert.<br>–&nbsp;Hilde</figcaption>
+    </figure>
+  </div>
+</section>
+
+</div>
 
 <main class="front">
 
@@ -2360,41 +2427,6 @@
       <a class="tl-cta" href="kontakt.html">Skriv en lapp</a>
     </aside>
   </div>
-
-  <section class="nyb" id="nyhetsbrev" aria-labelledby="nyb-title">
-    <div class="nyb-innhold">
-      <p class="nyb-kicker">Nyhetsbrev hver fredag</p>
-      <h2 class="nyb-title" id="nyb-title">Ukas rester</h2>
-      <p class="nyb-tekst">Det beste fra uka, varmet opp og levert i innboksen fredag morgen: ukas saker, quizvinnerne, diktet og stripen. Gratis, uten bindingstid og uten kanelbolle.</p>
-      <form class="nyb-form" id="nyb-form" action="https://buttondown.com/api/emails/embed-subscribe/lunsjbordet" method="post" target="_blank">
-        <div class="nyb-felt">
-          <label for="nyb-epost">E-postadresse</label>
-          <input type="email" id="nyb-epost" name="email" required autocomplete="email" inputmode="email" placeholder="navn@firma.no">
-        </div>
-        <input type="hidden" name="embed" value="1">
-        <button type="submit" class="nyb-send">Meld meg på</button>
-      </form>
-      <p class="nyb-takk" id="nyb-takk" tabindex="-1" hidden><strong>Nesten ferdig.</strong> Sjekk innboksen og trykk på lenken i e-posten for å bekrefte. Finner du den ikke, kan den ligge i søppelposten.</p>
-      <p class="nyb-smatt">Du får en e-post for å bekrefte påmeldingen. Hvert brev har en avmeldingslenke nederst. Adressen lagres hos nyhetsbrevtjenesten Buttondown og brukes bare til dette brevet.</p>
-    </div>
-    <figure class="nyb-fig" aria-hidden="true">
-      <svg viewBox="0 0 220 150">
-        <ellipse class="nyb-skygge" cx="110" cy="138" rx="92" ry="7"/>
-        <rect class="nyb-boks" x="22" y="42" width="176" height="94" rx="12"/>
-        <rect class="nyb-avis" x="40" y="52" width="86" height="64" rx="2" transform="rotate(-6 83 84)"/>
-        <rect class="nyb-avis-hode" x="46" y="58" width="44" height="7" rx="1" transform="rotate(-6 83 84)"/>
-        <path class="nyb-avis-tekst" d="M47 74h66M47 83h66M47 92h52M47 101h60" transform="rotate(-6 83 84)"/>
-        <circle class="nyb-bolle" cx="150" cy="88" r="27"/>
-        <path class="nyb-spiral" d="M150 88c4 0 6 -4 3 -7c-4 -4 -11 -1 -11 6c0 9 12 13 19 6c9 -9 3 -24 -10 -24c-15 0 -23 15 -16 28"/>
-        <rect class="nyb-glass" x="24" y="44" width="172" height="90" rx="11"/>
-        <rect class="nyb-lokk" x="16" y="30" width="188" height="18" rx="8"/>
-        <rect class="nyb-lokk-kant" x="16" y="42" width="188" height="6" rx="3"/>
-        <rect class="nyb-tape" x="40" y="104" width="140" height="22" transform="rotate(-2 110 115)"/>
-        <text class="nyb-tape-tekst" x="110" y="120" text-anchor="middle" transform="rotate(-2 110 115)">UKAS RESTER · FRE</text>
-      </svg>
-      <figcaption class="nyb-lapp">Merket og datert.<br>–&nbsp;Hilde</figcaption>
-    </figure>
-  </section>
 
   <section class="arkiv" id="arkiv" aria-labelledby="ark-title">
     <p class="ark-kicker">Lunsjbordets arkivredaksjon</p>
