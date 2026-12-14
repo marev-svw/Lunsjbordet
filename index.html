@@ -1182,18 +1182,18 @@
   .op-tittel { margin: .25rem 0 .4rem; font-size: 1.25rem; font-weight: 800; line-height: 1.15; letter-spacing: -0.015em; text-wrap: balance; }
   .op-tekst { margin: 0; font-size: .9375rem; line-height: 1.45; }
   .op-slagord { margin: .65rem 0 0; font-size: .9375rem; font-weight: 700; }
-  .alibi { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1rem 1.25rem; align-items: center; padding: 1.25rem 1.4rem; background: radial-gradient(circle at 92% 12%, rgba(242, 193, 78, .22), transparent 38%), linear-gradient(150deg, #5a1a36, #2e0c1c); color: #f8eef2; }
-  .alibi .op-ikon { width: 3.5rem; height: 3.5rem; }
-  .alibi .op-firma { color: #f2c14e; letter-spacing: .04em; }
-  .alibi .op-tittel { font-size: clamp(1.25rem, 1rem + 1cqi, 1.6rem); }
+  .autosvar { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1rem 1.25rem; align-items: center; padding: 1.25rem 1.4rem; background: radial-gradient(circle at 90% 15%, rgba(255, 200, 87, .2), transparent 40%), repeating-linear-gradient(0deg, rgba(255, 255, 255, .035) 0 1px, transparent 1px 22px), linear-gradient(150deg, #0e4f5c, #062a31); color: #eaf6f7; }
+  .autosvar .op-ikon { width: 3.5rem; height: 3.5rem; }
+  .autosvar .op-firma { color: #ffc857; letter-spacing: .04em; }
+  .autosvar .op-tittel { font-size: clamp(1.25rem, 1rem + 1cqi, 1.6rem); }
   .op-smaa { margin: .45rem 0 0; font-size: .8125rem; opacity: .8; }
   .op-handling { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
   .op-knapp { -webkit-appearance: none; appearance: none; min-height: 44px; padding: .6rem 1.1rem; border: 0; border-radius: 8px; background: #f4d547; color: #1c2226; font: 800 .9375rem/1.2 var(--sans); cursor: pointer; touch-action: manipulation; }
   .op-knapp[aria-disabled="true"] { opacity: .75; cursor: default; }
-  .op-knapp:focus-visible { outline: 3px solid #f8eef2; outline-offset: 2px; }
+  .op-knapp:focus-visible { outline: 3px solid #eaf6f7; outline-offset: 2px; }
   .mappe-svar { margin: 0; min-height: 1.4em; font-size: .875rem; }
   @container (min-width: 45.5rem) {
-    .alibi { grid-template-columns: auto minmax(0, 1fr) minmax(11rem, auto); }
+    .autosvar { grid-template-columns: auto minmax(0, 1fr) minmax(11rem, 14rem); }
     .op-handling { grid-column: auto; flex-direction: column; align-items: stretch; text-align: center; }
   }
   .oppslag-rad { display: grid; gap: 1.25rem; }
@@ -1201,19 +1201,19 @@
   .oppslag-rad .oppslag { display: flex; flex-direction: column; }
   .oppslag-rad .op-flate { flex: 1; padding: 1.1rem 1.2rem 1.2rem; }
   .op-stempel { position: absolute; top: .85rem; right: .8rem; padding: .2rem .45rem; border-radius: 4px; font: 800 .8rem/1 var(--sans); letter-spacing: .08em; }
-  .kjol { background: linear-gradient(to right, #c9d6dc 0 .55rem, #f4f8f9 .55rem); box-shadow: inset 0 0 0 2px #c9d6dc; color: #1b2a33; }
-  .kjol.op-flate { padding-left: 1.6rem; }
-  .kjol .op-firma { padding-right: 6.75rem; color: #1f6f8b; font-size: .875rem; }
-  .kjol .op-stempel { padding: .3rem .55rem; border-radius: 2px; background: #fbfaf5; color: #1c2226; font: 400 1rem/1 var(--marker); letter-spacing: 0; transform: rotate(4deg); box-shadow: 0 4px 6px -4px rgba(0, 0, 0, .35); }
-  .kjol .op-stempel::before { content: ""; position: absolute; top: -.4rem; left: 50%; width: 1.8rem; height: .7rem; transform: translateX(-50%) rotate(-4deg); background: rgba(160, 205, 225, .75); }
-  .svar { background: #b3261e; background-image: repeating-linear-gradient(-45deg, rgba(255, 255, 255, .05) 0 10px, transparent 10px 20px); color: #fff5f3; }
-  .svar .op-firma { padding-right: 5rem; color: #ffd8d2; }
-  .svar .op-stempel { border: 2px solid #fff5f3; color: #fff5f3; font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; transform: rotate(-5deg); }
-  .svar .op-slagord { color: #fff; }
-  .lys { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 1rem; background: radial-gradient(circle at 18% 22%, rgba(255, 214, 102, .35), transparent 42%), linear-gradient(170deg, #1b2440, #0b1022); color: #e9ecf6; }
-  .lys .op-firma { color: #ffd666; }
-  .lys .op-tittel, .lys .op-slagord { color: #fff; }
-  .lys-ikon { width: 3rem; height: auto; }
+  .pepper { background: radial-gradient(circle at 50% 0, #fffaf2 .42rem, transparent .45rem) 0 -.1rem / 1.1rem .9rem repeat-x, linear-gradient(to bottom, #fffaf2 0 .25rem, #e8c79a .25rem); color: #4a2a12; }
+  .pepper.op-flate { padding-top: 1.5rem; }
+  .pepper .op-firma { color: #9c3d1e; }
+  .pepper .op-stempel { position: static; display: inline-block; margin: 0 0 .55rem; border: 2px solid #b3261e; color: #b3261e; transform: rotate(-4deg); opacity: .85; }
+  .pepper .op-slagord { color: #7a2f14; }
+  .mote { background: linear-gradient(to right, #2f62b5 0 .4rem, transparent .4rem), repeating-linear-gradient(to bottom, transparent 0 1.6rem, rgba(47, 98, 181, .12) 1.6rem calc(1.6rem + 1px)), #f2f6fd; box-shadow: inset 0 0 0 1px #c9d7ef; color: #13284d; }
+  .mote.op-flate { padding-left: 1.4rem; }
+  .mote .op-firma { padding-right: 6rem; color: #2f62b5; }
+  .mote .op-stempel { border-radius: 999px; background: #2f62b5; color: #fff; font-size: .72rem; }
+  .julekort { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 1rem; background: radial-gradient(circle at 15% 20%, rgba(233, 185, 73, .22), transparent 45%), radial-gradient(circle, rgba(255, 255, 255, .12) 1px, transparent 1.5px) 0 0 / 18px 18px, linear-gradient(170deg, #1b5a3c, #0d2f20); color: #eef6f0; }
+  .julekort .op-firma { color: #e9b949; }
+  .julekort .op-tittel, .julekort .op-slagord { color: #fff; }
+  .jk-ikon { width: 3rem; height: auto; }
 
   /* Lunsjquizen: utfoldbar quiz rett under Ukas stripe, fasit bak én knapp og selvrapportert poengsum.
      Kortet ligger utenfor hovedspalten, så det er sin egen container for bredderegler og cqi-mål. */
@@ -2048,24 +2048,24 @@
         <svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="2.5" width="3.2" height="11" rx="1" fill="currentColor"/><rect x="9.3" y="2.5" width="3.2" height="11" rx="1" fill="currentColor"/></svg>
       </button>
       <div class="pod-now">
-        <p class="pod-ep"><span class="eq" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span id="pod-ep-title">Episode 19: Elleve centimeter på trappa</span></p>
-        <p class="pod-guest" id="pod-guest">Med Hilde og en bøtte strøsand</p>
+        <p class="pod-ep"><span class="eq" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span id="pod-ep-title">Episode 20: Hvem har vakta i romjula?</span></p>
+        <p class="pod-guest" id="pod-guest">Med Kristian og en vaktliste uten navn</p>
         <div class="pod-track" aria-hidden="true"><span id="pod-bar"></span></div>
-        <div class="pod-times"><span id="pod-pos">0:00</span><span id="pod-dur">26:00</span></div>
+        <div class="pod-times"><span id="pod-pos">0:00</span><span id="pod-dur">28:00</span></div>
       </div>
       <button type="button" class="pod-speed" id="pod-speed" aria-label="Avspillingshastighet: 1×">1×</button>
     </div>
     <div class="pod-cap-wrap">
       <p class="pod-cap" id="pod-cap">[Kaffemaskinen kverner]</p>
-      <button type="button" class="paid pod-more" id="pod-more" hidden><span class="plus" aria-hidden="true">+</span>Hør resten av episoden<span class="hl" id="pod-more-hl" hidden>Kø ved kaffemaskinen, episode 19: Elleve centimeter på trappa</span></button>
+      <button type="button" class="paid pod-more" id="pod-more" hidden><span class="plus" aria-hidden="true">+</span>Hør resten av episoden<span class="hl" id="pod-more-hl" hidden>Kø ved kaffemaskinen, episode 20: Hvem har vakta i romjula?</span></button>
     </div>
     <div class="pod-list">
       <h3>Episoder</h3>
       <ol>
-          <li aria-current="true"><button type="button" class="pod-item" data-ep="0"><span class="t">19. Elleve centimeter på trappa</span><span class="d">26:00</span><span class="g">Med Hilde og en bøtte strøsand</span></button></li>
-          <li aria-current="false"><button type="button" class="pod-item" data-ep="1"><span class="t">18. Mandagsmøtet uten agenda</span><span class="d">29:00</span><span class="g">Med Nushin og en tom kanelbolleskål</span></button></li>
-          <li aria-current="false"><button type="button" class="pod-item" data-ep="2"><span class="t">17. Ett brett, to meninger</span><span class="d">27:00</span><span class="g">Med fullmektigen og telefonen hans</span></button></li>
-          <li aria-current="false"><button type="button" class="pod-item" data-ep="3"><span class="t">16. Dagen etter Borgarting</span><span class="d">33:00</span><span class="g">Med Nicolay Skarning, uten stemme</span></button></li>
+          <li aria-current="true"><button type="button" class="pod-item" data-ep="0"><span class="t">20. Hvem har vakta i romjula?</span><span class="d">28:00</span><span class="g">Med Kristian og en vaktliste uten navn</span></button></li>
+          <li aria-current="false"><button type="button" class="pod-item" data-ep="1"><span class="t">19. Elleve centimeter på trappa</span><span class="d">26:00</span><span class="g">Med Hilde og en bøtte strøsand</span></button></li>
+          <li aria-current="false"><button type="button" class="pod-item" data-ep="2"><span class="t">18. Mandagsmøtet uten agenda</span><span class="d">29:00</span><span class="g">Med Nushin og en tom kanelbolleskål</span></button></li>
+          <li aria-current="false"><button type="button" class="pod-item" data-ep="3"><span class="t">17. Ett brett, to meninger</span><span class="d">27:00</span><span class="g">Med fullmektigen og telefonen hans</span></button></li>
       </ol>
       <p class="pod-where">Tilgjengelig ved kaffemaskinen, i kopirommet og i heisen. Ikke i kjelleren.</p>
     </div>
@@ -2141,38 +2141,36 @@
     <section class="mostread" aria-labelledby="mr-title">
       <h2 id="mr-title">Sladderredaksjonens favoritter</h2>
       <ol>
-        <li><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Fotnote 47 viser til fotnote 46: Fotnote 46 viser til fotnote&nbsp;47</span></button></li>
-        <li><a href="linkedin.html">Partner felt i Advokatnemnda for «uhemmet og overdreven bruk av LinkedIn»: <span class="nw">–&nbsp;Ydmyk</span> og takknemlig</a></li>
-        <li><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Lyset i gangen slukker etter 30 sekunder: Trainee har vinket hvert halvminutt siden 19:00</span></button></li>
-        <li><a href="samme-person.html">Kristian og Markus kan være samme person: <span class="nw">–&nbsp;Ingen</span> har sett dem på samme&nbsp;bilde</a></li>
-        <li><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Partner skrev «Ring meg» uten tegnsetting: Fullmektigen har tolket tonen i to timer</span></button></li>
-        <li><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Senioradvokat ba om «en&nbsp;kort oppsummering»: Fikk 31 sider og en innholdsfortegnelse</span></button></li>
-        <li><a href="dd.html">Fullmektig trodde DD var Dungeons &amp;&nbsp;Dragons: <span class="nw">–&nbsp;Jeg</span> hadde med egne terninger</a></li>
+        <li><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Fullmektig ble lagt til på listen «Alle Norge» ved en feil: Har fått 212 kakevarsler siden fredag</span></button></li>
+        <li><a href="reklame.html">Kristian har mistet oversikten over traineene: <span class="nw">–&nbsp;Det</span> er så irriterende med&nbsp;reklame</a></li>
+        <li><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Kopp med «Verdens beste partner» funnet i oppvaskmaskinen: Tre partnere krever den&nbsp;tilbake</span></button></li>
+        <li><a href="ma.html">Kollega fikk Ma-reritt etter Ma-kaber&nbsp;filmkveld</a></li>
+        <li><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Trainee spurte hva dresskoden på julebordet betyr: Svaret var «pent, men ikke for&nbsp;pent»</span></button></li>
+        <li><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Juletreet i resepsjonen har mistet halvparten av nålene: Hilde tar imot vitneforklaringer</span></button></li>
+        <li><a href="vaffelkorrupsjon.html">Nicolay går i strupen på LO: <span class="nw">–&nbsp;Klassisk</span>&nbsp;vaffelkorrupsjon</a></li>
       </ol>
     </section>
   </div>
 
   <aside class="oppslag" aria-labelledby="op-m1">
     <p class="op-merke" id="op-m1">Annonse</p>
-    <div class="op-flate alibi">
+    <div class="op-flate autosvar">
       <svg class="op-ikon" viewBox="0 0 64 64" aria-hidden="true">
-        <path d="M18 8h20l-2 18a8 8 0 0 1-16 0z" fill="#f2c14e"/>
-        <path d="M21 14h14" stroke="#5a1a36" stroke-width="2" stroke-linecap="round" opacity=".5"/>
-        <path d="M28 34v14M20 50h16" stroke="#f8eef2" stroke-width="3" stroke-linecap="round"/>
-        <circle cx="25" cy="20" r="1.4" fill="#fff8e1"/><circle cx="31" cy="24" r="1.1" fill="#fff8e1"/>
-        <rect x="36" y="30" width="22" height="28" rx="2" fill="#f8eef2"/>
-        <path d="M40 37h14M40 42h14M40 47h9" stroke="#5a1a36" stroke-width="2" stroke-linecap="round" opacity=".55"/>
-        <path d="M44 52l3 3 7-8" fill="none" stroke="#2e8b57" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="6" y="18" width="40" height="28" rx="3" fill="#eaf6f7"/>
+        <path d="M7 20l19 14 19-14" fill="none" stroke="#0e4f5c" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="46" cy="44" r="13" fill="#ffc857"/>
+        <path d="M46 37v7l5 3" fill="none" stroke="#062a31" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <g fill="#eaf6f7" font-family="Schibsted Grotesk, Helvetica Neue, Arial, sans-serif" font-weight="800"><text x="44" y="12" font-size="7">z</text><text x="50" y="8" font-size="9">z</text><text x="57" y="5" font-size="11">z</text></g>
       </svg>
       <div class="op-tekstdel">
-        <p class="op-firma">Julebordsalibiet AS</p>
-        <p class="op-tittel">Vi husker julebordet for deg: Du gikk hjem kl. 22:15 og drakk vann</p>
-        <p class="op-tekst">Påmeldingen til julebordet er åpnet. Det er også vår. Vi sender tre edru vitner, en ferdig utfylt Taxi-kvittering og et bilde av deg med en sitronbrus. Alt du må gjøre, er å ikke holde tale.</p>
-        <p class="op-smaa">Pris: to kanelboller og taushet. Dekker ikke karaoke. Karaoke er alltid filmet.</p>
+        <p class="op-firma">Autosvar &amp; Sønner</p>
+        <p class="op-tittel">Vi er borte fra kontoret, så du kan være det også</p>
+        <p class="op-tekst">Vi skriver fraværsmeldingen din for jula, setter Teams-statusen til gul og sender én e-post fra deg kl. 23:47 den 27. desember. Partneren tror du jobber i romjula. Du ligger på sofaen med kald pinnekjøtt.</p>
+        <p class="op-smaa">Pris: én kanelbolle per fridag. Gjelder ikke hvis du svarer på e-post fra hytta. Det gjør du alltid.</p>
       </div>
       <div class="op-handling">
-        <button type="button" class="op-knapp" id="mappe-bestill">Bestill alibi</button>
-        <p class="mappe-svar" id="mappe-svar" aria-live="polite"></p>
+        <button type="button" class="op-knapp" id="autosvar-knapp">Skru på autosvar</button>
+        <p class="mappe-svar" id="autosvar-svar" aria-live="polite"></p>
       </div>
     </div>
   </aside>
@@ -2244,39 +2242,40 @@
   <div class="oppslag-rad">
     <aside class="oppslag" aria-labelledby="op-m2">
       <p class="op-merke" id="op-m2">Annonse</p>
-      <div class="op-flate kjol">
-        <span class="op-stempel" aria-hidden="true">IKKE RØR!</span>
-        <p class="op-firma">Kjøleskapsvakta</p>
-        <p class="op-tittel">Matboksen din er trygg hos oss: Vi spiser den før noen andre rekker det</p>
-        <p class="op-tekst">Fellesskjøleskapet er en krigssone. Våre folk står vakt fra 08:00 og tømmer boksen din i god tid før lunsj. Ingen kan stjele det som allerede er spist.</p>
-        <p class="op-slagord">Tom boks, ingen mistanke.</p>
+      <div class="op-flate pepper">
+        <span class="op-stempel" aria-hidden="true">SKADEMELDT</span>
+        <p class="op-firma">Pepperkakeforsikringen</p>
+        <p class="op-tittel">Pepperkakehuset ditt i resepsjonen er forsikret mot kollegaer</p>
+        <p class="op-tekst">Mangler det en takstein etter lunsj? Vi erstatter den samme ettermiddag med en fra huset til regnskapsavdelingen. Du merker ingenting. De merker alt.</p>
+        <p class="op-slagord">Vi bygger på andres tak.</p>
       </div>
     </aside>
     <aside class="oppslag" aria-labelledby="op-m3">
       <p class="op-merke" id="op-m3">Annonse</p>
-      <div class="op-flate svar">
-        <span class="op-stempel" aria-hidden="true">SENDT</span>
-        <p class="op-firma">Svar alle-forsikringen</p>
-        <p class="op-tittel">Trykket du «Svar alle»? Vi sender noe verre</p>
-        <p class="op-tekst">Innen tre minutter går det en e-post fra oss til hele huset med emnefeltet «Bursdagskake?» og fire vedlegg som ikke åpner seg. Ingen husker din. Alle husker oss.</p>
-        <p class="op-slagord">Vi tar skammen. Til alle.</p>
+      <div class="op-flate mote">
+        <span class="op-stempel" aria-hidden="true">OPPTATT</span>
+        <p class="op-firma">Møteromsmegleren</p>
+        <p class="op-tittel">Vi har booket alle møterommene fram til mars. Vil du ha ett, må du by</p>
+        <p class="op-tekst">Store sal går for tre kanelboller og et løfte om at du ikke tar med fisk. Lille sal er gratis, men har verken vindu, stoler eller dør som går opp fra innsiden.</p>
+        <p class="op-slagord">Vi har tid. Dere har ikke rom.</p>
       </div>
     </aside>
     <aside class="oppslag" aria-labelledby="op-m4">
       <p class="op-merke" id="op-m4">Annonse</p>
-      <div class="op-flate lys">
-        <svg class="lys-ikon" viewBox="0 0 64 64" aria-hidden="true">
-          <circle cx="26" cy="26" r="11" fill="#ffd666"/>
-          <g stroke="#ffd666" stroke-width="3" stroke-linecap="round"><path d="M26 6v5M26 41v5M6 26h5M41 26h5M12 12l3.5 3.5M36.5 36.5 40 40M12 40l3.5-3.5M36.5 15.5 40 12"/></g>
-          <rect x="40" y="44" width="18" height="12" rx="2" fill="#e9ecf6"/>
-          <path d="M44 56v6M54 56v6" stroke="#e9ecf6" stroke-width="2.5" stroke-linecap="round"/>
-          <path d="M40 48l-6-3" stroke="#ffd666" stroke-width="2.5" stroke-linecap="round"/>
+      <div class="op-flate julekort">
+        <svg class="jk-ikon" viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="6" y="10" width="34" height="44" rx="2" fill="#fbf4e6" transform="rotate(-6 23 32)"/>
+          <path d="M23 18l7 12h-4l6 10H14l6-10h-4z" fill="#2f7d4f" transform="rotate(-6 23 32)"/>
+          <circle cx="23" cy="17" r="2" fill="#e9b949"/>
+          <path d="M14 46c4-3 6 2 9-1s5 1 8-1" fill="none" stroke="#c0392b" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M44 52 58 20l4 2-14 32-5 3z" fill="#e9b949"/>
+          <path d="M43 55l1-4 4 2z" fill="#14452f"/>
         </svg>
         <div>
-          <p class="op-firma">Lyskasteriet</p>
-          <p class="op-tittel">Dagslys levert på døra fra 15:30</p>
-          <p class="op-tekst">Solen går ned før du har fått spist lunsj. Vi står utenfor vinduet ditt med en byggelyskaster og peker den rett på deg til timelisten er ført. Skyggene på veggen er inkludert.</p>
-          <p class="op-slagord">Ingen mørketid, ingen unnskyldning.</p>
+          <p class="op-firma">Julekortsentralen</p>
+          <p class="op-tittel">Vi signerer 400 julekort med navnet ditt, i tre ulike håndskrifter</p>
+          <p class="op-tekst">Klientene merker ikke forskjell. Det gjør ikke du heller, for du ser aldri kortene. Hjertelig hilsen er inkludert, varme kan bestilles som tillegg.</p>
+          <p class="op-slagord">Personlig hilsen, upersonlig levert.</p>
         </div>
       </div>
     </aside>
@@ -2286,34 +2285,34 @@
     <h2 class="sr-only" id="more-title">Flere saker</h2>
     <div class="stubs">
       <article class="stub">
-        <h3><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">E-posten om snus i panten er ulest hos 41 ansatte: Alle mener den gjaldt noen andre</span></button></h3>
-        <p class="desk-s">Krimredaksjonen</p>
-      </article>
-      <article class="stub">
-        <h3><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Meldte hjemmekontor på grunn av snø: Kollegaen bor i etasjen over kontoret</span></button></h3>
-        <p class="desk-s">Trafikkredaksjonen</p>
-      </article>
-      <article class="stub">
-        <h3><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Kollega trakk sitt eget navn i Secret Santa: Kjøper gave til seg selv for femte år på rad</span></button></h3>
-        <p class="desk-s">Julebordsredaksjonen</p>
-      </article>
-      <article class="stub">
-        <h3><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Ny kollega spurte hvem som eier melken i kjøleskapet: Tvisten er sendt til voldgift</span></button></h3>
-        <p class="desk-s">Arbeidslivsredaksjonen</p>
-      </article>
-      <article class="stub">
-        <h3><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Fullmektig satte Teams-status til «Opptatt» i 2024: Har ikke blitt forstyrret siden</span></button></h3>
+        <h3><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Printeren ba om A4 i skuff 2: Fullmektigen fylte på, og printeren ba om A4 i skuff&nbsp;2</span></button></h3>
         <p class="desk-s">Teknologiredaksjonen</p>
       </article>
       <article class="stub">
-        <h3><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Adventskalenderen på kjøkkenet er tom 12.&nbsp;november: Ingen vil vitne</span></button></h3>
-        <p class="desk-s">HMS-redaksjonen</p>
+        <h3><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">En kjegle har stått på parkeringsplass nr.&nbsp;7 siden 2019: Nå krever den ansiennitet</span></button></h3>
+        <p class="desk-s">Trafikkredaksjonen</p>
+      </article>
+      <article class="stub">
+        <h3><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Julebordets fotograf har levert 1&nbsp;400 bilder: Alle er tatt før forretten</span></button></h3>
+        <p class="desk-s">Julebordsredaksjonen</p>
+      </article>
+      <article class="stub">
+        <h3><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Kollega har sagt «god jul» siden 1.&nbsp;desember: Ingen vet hvor lenge det er greit å svare</span></button></h3>
+        <p class="desk-s">Høflighetsredaksjonen</p>
+      </article>
+      <article class="stub">
+        <h3><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">Ny kaffemaskin har 34 valg: Alle trykker fortsatt på den øverste</span></button></h3>
+        <p class="desk-s">Kantineredaksjonen</p>
+      </article>
+      <article class="stub">
+        <h3><button type="button" class="paid"><span class="plus" aria-hidden="true">+</span><span class="sr-only">Lunsj+: </span><span class="hl">E-posten med emnet «Kort spørsmål» var fem avsnitt lang: Spørsmålet stod i&nbsp;P.S.</span></button></h3>
+        <p class="desk-s">Arbeidslivsredaksjonen</p>
       </article>
     </div>
   </section>
 
   <div class="bunn-rad">
-    <p class="fix"><strong>Rettelse:</strong> I saken <a class="ref" href="karma.html"><span class="u">«Karmaen var på jobb før Markus»</span></a> stod det at journalisten var på plass kl.&nbsp;07:14. Riktig tidspunkt er 07:13. Ingen har spurt, men journalisten mener det er viktig at det kommer fram. Lunsjbordet beklager.</p>
+    <p class="fix"><strong>Rettelse:</strong> I saken <a class="ref" href="ballongene.html"><span class="u">«Lunsjbordet fikk konkurranse: Hilde punkterte den»</span></a> stod det at konkurrenten ble punktert og kastet. Riktig er at den ble punktert, kastet i restavfall og hentet ut igjen av kildesorteringsansvarlig, som har sortert den som plast. Konkurrenten er dermed gjenvunnet. Lunsjbordet beklager.</p>
 
     <aside class="tipslapp" aria-labelledby="tl-title">
       <div class="tl-tekst">
@@ -2619,14 +2618,14 @@
     brMal.scrollIntoView();
   }
 
-  // Annonsen for Julebordsalibiet AS
-  var adBtn = document.getElementById("mappe-bestill");
-  var adReply = document.getElementById("mappe-svar");
+  // Annonsen for Autosvar & Sønner
+  var adBtn = document.getElementById("autosvar-knapp");
+  var adReply = document.getElementById("autosvar-svar");
   adBtn.addEventListener("click", function () {
     if (adBtn.getAttribute("aria-disabled") === "true") return;
     adBtn.setAttribute("aria-disabled", "true");
-    adBtn.textContent = "Alibi bekreftet";
-    adReply.textContent = "Alibi mottatt. Du var hjemme kl. 22:15. Vitnene møter i resepsjonen dagen etter med Bris.";
+    adBtn.textContent = "Autosvar på";
+    adReply.textContent = "Du er borte til 4. januar. Den 27. desember kl. 23:47 sender du «Re: Re: Kort oppdatering» til partneren. Den er allerede skrevet.";
   });
 
   // Arkivskuffen: knappen trekker ut skuffen med saker som ikke står på forsiden
@@ -2983,6 +2982,18 @@
 
   // Podkasten: avspilleren later som den spiller, med teksting linje for linje
   var EPISODES = [
+    { no: 20, title: "Hvem har vakta i romjula?", guest: "Med Kristian og en vaktliste uten navn", dur: 1680, lines: [
+      ["", "[Kaffemaskinen kverner, en julesang spiller svakt fra noens PC]"],
+      ["Programleder", "Velkommen til Kø ved kaffemaskinen. I dag har vi Kristian, som har ansvaret for vaktlisten i romjula."],
+      ["Programleder", "Kristian, hvor mange har meldt seg?"],
+      ["Kristian", "Listen er helt frivillig. Foreløpig står det ett navn på den. Det er mitt, og jeg har ikke skrevet det."],
+      ["Programleder", "Hvem skrev det, da?"],
+      ["Kristian", "Håndskriften ligner på Markus sin. Markus sier at den ligner på min."],
+      ["Markus", "Kan jeg ringe inn? Jeg er på hytta fra 22. desember. Der er det ikke dekning, bortsett fra når jeg legger ut bilder."],
+      ["Kristian", "Det er notert. Bildene også."],
+      ["", "[Noen river ned et ark fra oppslagstavla]"],
+      ["Programleder", "Vaktlisten er borte. Neste episode kommer 4. januar, hvis noen låser opp."]
+    ] },
     { no: 19, title: "Elleve centimeter på trappa", guest: "Med Hilde og en bøtte strøsand", dur: 1560, lines: [
       ["", "[Kaffemaskinen kverner, noen tramper snø av skoene]"],
       ["Programleder", "Velkommen til Kø ved kaffemaskinen. I dag har vi Hilde, som har satt ut en bøtte strøsand ved inngangen."],
@@ -3018,17 +3029,6 @@
       ["Fullmektigen", "[Brettet sammen] Da blir det en kort samtale."],
       ["", "[En skjerm klikker forsiktig på plass]"],
       ["Programleder", "Telefonen har fått ti prosent av sendetiden. Resten gikk til å finne ladekabelen."]
-    ] },
-    { no: 16, title: "Dagen etter Borgarting", guest: "Med Nicolay Skarning, uten stemme", dur: 1980, lines: [
-      ["", "[Kaffemaskinen kverner]"],
-      ["Programleder", "Velkommen til Kø ved kaffemaskinen. I dag har vi Nicolay, som har vært i Borgarting lagmannsrett i tre dager."],
-      ["Programleder", "Nicolay, hvordan føles det å være tilbake?"],
-      ["Nicolay", "[Hvisker] Fotnote 1. Stemmen er til behandling."],
-      ["Programleder", "Vi tolker det som et godt tegn."],
-      ["Nushin", "Kan jeg ringe inn? Jeg har holdt av en kanelbolle siden mandag."],
-      ["Nicolay", "[Hvisker] Den er et bevis."],
-      ["", "[En bingobrikke legges forsiktig på bordet]"],
-      ["Programleder", "Dommen foreligger ikke ennå. Det gjør heller ikke kaffen."]
     ] }
   ];
   var SPEEDS = [{ label: "1×", f: 1 }, { label: "1,5×", f: 1.5 }, { label: "2×", f: 2 }, { label: "Haster litt", f: 3 }];
