@@ -6303,7 +6303,96 @@
      "svar": "Mark Zuckerberg. Han startet det som student ved Harvard."
     }
    ]
+  },
+  {
+   "dato": "2026-12-14",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Norges håndballkvinner slo Danmark 34–28 i EM-hovedrunden i Cluj-Napoca lørdag kveld. Hvilken norsk spiller scoret 13 av målene?",
+     "fasit": "Henny Reistad",
+     "svar": "Henny Reistad. Seieren sendte Norge til topps i hovedrundegruppen, og det var Danmarks første tap i mesterskapet."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hvilken baltisk hovedstad ligger ved elva Daugava, like før den munner ut i Rigabukta?",
+     "fasit": "Riga",
+     "svar": "Riga. Byen er den største i Baltikum og har en gamleby på UNESCOs verdensarvliste."
+    },
+    {
+     "tema": "Vitenskap",
+     "sporsmal": "Hva heter måleenheten for elektrisk effekt, oppkalt etter en skotsk oppfinner?",
+     "fasit": "Watt",
+     "svar": "Watt. Den er oppkalt etter James Watt, som forbedret dampmaskinen på 1700-tallet."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilket irsk band, med Dolores O'Riordan som vokalist, ga ut låta «Zombie» i 1994?",
+     "fasit": "The Cranberries",
+     "svar": "The Cranberries. Bandet kom fra Limerick. Låta ble skrevet som en reaksjon på et IRA-bombeangrep i England."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "G20-toppmøtet holdes i dag og i morgen på en golfresort som eies av USAs president. I hvilken amerikansk delstat ligger den?",
+     "fasit": "Florida",
+     "svar": "Florida. Møtet holdes på Trump National Doral like ved Miami, og om lag 35 statsledere er ventet."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken svensk skuespiller spilte Lisbeth Salander i den svenske filmatiseringen av «Menn som hater kvinner» fra 2009?",
+     "fasit": "Noomi Rapace",
+     "svar": "Noomi Rapace. I den amerikanske versjonen fra 2011 ble rollen spilt av Rooney Mara."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvilken by var hovedstad i Vest-Tyskland fram til gjenforeningen i 1990?",
+     "fasit": "Bonn",
+     "svar": "Bonn. Bonn ligger ved Rhinen og er også Beethovens fødeby. Regjeringen flyttet til Berlin i 1999."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvilken svensk forfatter skrev krimromanene om politimannen Kurt Wallander fra Ystad?",
+     "fasit": "Henning Mankell",
+     "svar": "Henning Mankell. Den første boka i serien, «Mördare utan ansikte», kom i 1991."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "I hvilken engelsk by ligger fotballstadionet Anfield?",
+     "fasit": "Liverpool",
+     "svar": "Liverpool. Stadionet har vært hjemmebanen til Liverpool FC siden klubben ble stiftet i 1892."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den norskfødte alpinisten Lucas Pinheiro Braathen vant både storslalåm og slalåm i verdenscupen i helgen. I hvilket fransk skisted?",
+     "fasit": "Val d'Isère",
+     "svar": "Val d'Isère. Han kjører for Brasil, og søndagens seier var hans femte i verdenscupen denne sesongen."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva heter den sveitsiske retten av revet potet som stekes sprø i panne?",
+     "fasit": "Rösti",
+     "svar": "Rösti. Retten var opprinnelig frokostmat for bønder i kantonen Bern."
+    },
+    {
+     "tema": "Språk",
+     "sporsmal": "Hva er den norske oversettelsen av det tyske ordet «Schadenfreude»?",
+     "fasit": "Skadefryd",
+     "svar": "Skadefryd. Ordet brukes ofte direkte også på engelsk, fordi engelsk mangler et eget ord for det."
+    },
+    {
+     "tema": "Teknologi",
+     "sporsmal": "Hvilket programmeringsspråk, som i dag kjører i nesten alle nettlesere, laget Brendan Eich på bare ti dager i 1995?",
+     "fasit": "JavaScript",
+     "svar": "JavaScript. Det het først Mocha og LiveScript, og har lite med Java å gjøre utover navnet."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Hvilken italiensk renessansemaler laget «Venus' fødsel», der gudinnen står på et skjell?",
+     "fasit": "Sandro Botticelli",
+     "svar": "Sandro Botticelli. Maleriet er fra 1480-årene og henger i Uffizi-galleriet i Firenze."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 994
+ "antall_sporsmal": 1008
 }
