@@ -104,6 +104,12 @@ python3 -I quiz/sjekk.py arkiver   # legger dagens spørsmål til i arkivet (com
 
 `kontakt.html` poster skjemaet til FormSubmit (`https://formsubmit.co/...`), som sender lappen videre på e-post med eventuelle vedlegg (til sammen maks 10 MB). Etter innsending sender FormSubmit leseren tilbake til `kontakt.html?sendt=1`, som viser kvitteringen. Mottakeradressen står i `MOTTAKER` i skriptet nederst i `kontakt.html`, og skjemaet sender bare når siden åpnes på `marev-svw.github.io` (eller lokalt); andre steder, som artefakt-kopien, vises en lenke til nettsiden. Adressen er den tilfeldige strengen FormSubmit ga ved aktiveringen, så e-postadressen ikke står i kildekoden.
 
+## Nyhetsbrevet «Ukas rester»
+
+Påmeldingsskjemaet ligger nederst i hovedspalten på forsiden (`<section class="nyb" id="nyhetsbrev">` i `index.html`), over arkivet. Skjemaet poster adressen til Buttondown (`https://buttondown.com/api/emails/embed-subscribe/lunsjbordet`) i en ny fane, og forsiden viser en takk i stedet for skjemaet. Buttondown lagrer abonnentlisten, sender bekreftelse på e-post (dobbel opt-in) og legger en avmeldingslenke i hvert brev. Byttes brukernavnet hos Buttondown, må adressen i `action` endres.
+
+En planlagt oppgave skriver og sender brevet hver fredag morgen gjennom Buttondowns API: ukas saker, quizvinnerne fra ledertavla i Firestore, ukas dikt og ukas stripe. API-nøkkelen ligger aldri i repoet.
+
 ## Lenkeforhåndsvisning
 
 Sidene har Open Graph-tagger med full adresse til `og-image.png` på `https://marev-svw.github.io/Lunsjbordet/`. Flyttes avisen til en annen adresse, må `og:url`, `og:image` og `canonical` oppdateres i alle HTML-filene.
