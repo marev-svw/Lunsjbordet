@@ -881,6 +881,34 @@
   .bl-note { position: absolute; top: -2.2em; right: -1.6em; z-index: 1; width: 5.2em; height: 4.5em; display: grid; place-items: center; padding: .2em; text-align: center; transform: rotate(6deg); background: linear-gradient(to bottom, #f9e27a, var(--postit) 30%); color: #1c2226; font: 400 .95em/1.05 var(--marker); box-shadow: 0 8px 12px -7px var(--drop); }
   .bl-note::before { content: ""; position: absolute; top: -.55rem; left: 50%; width: 2.1rem; height: .85rem; transform: translateX(-50%) rotate(-3deg); background: var(--tape); }
 
+  /* Gåtidsstriden: forskningsredaksjonens måleskjema med stoppeklokka, den målte tiden, skalaen fra 0 til 10 minutter
+     med Markus' fem og Kristian og Nushins ti, tre rader, stempel og lapp. Arket er lyst i begge temaer. Alle mål i em, så illustrasjonen vokser med spalten. */
+  .fig.gt { background: var(--wall); }
+  .gt-scene { position: relative; width: min(100%, 18.5em); margin: 1.6em 0 .6em; font-family: var(--sans); font-size: clamp(14px, .6rem + 1.05cqi, 18px); }
+  .gt-ark { position: relative; padding: 0 0 3em; border-radius: 4px; background: var(--sheet); color: #1c2226; box-shadow: 0 2px 4px -2px var(--drop), 0 16px 22px -16px var(--drop); overflow: hidden; transform: rotate(-1.2deg); }
+  .gt-ark p { margin: 0; }
+  .gt-ark .gt-topp { padding: .65em 1.1em; background: #23466b; color: #ffffff; font-size: .625em; font-weight: 800; line-height: 1.2; letter-spacing: .12em; text-transform: uppercase; }
+  .gt-ark .gt-tittel { margin: .55em 1.1em .2em; padding-bottom: .45em; border-bottom: 1px solid var(--sheet-rule); font-size: 1.05em; font-weight: 800; line-height: 1.15; }
+  .gt-hode { display: flex; align-items: center; gap: .55em; margin: .4em 1.1em .1em; }
+  .gt-ur { flex: none; width: 2.7em; height: 2.7em; }
+  .gt-ark .gt-tid { font-size: 2.4em; font-weight: 900; line-height: 1; letter-spacing: -.03em; white-space: nowrap; }
+  .gt-tid small { margin-left: .2em; font-size: .36em; font-weight: 700; letter-spacing: 0; color: var(--sheet-muted); }
+  .gt-skala { position: relative; height: .5em; margin: .55em 1.1em .3em; border-radius: 99px; background: rgba(28, 34, 38, .14); }
+  .gt-skala span { display: block; width: 88.2%; height: 100%; border-radius: 99px; background: #23466b; }
+  .gt-skala i { position: absolute; top: -.3em; width: .2em; height: 1.1em; border-radius: 1px; transform: translateX(-50%); }
+  .gt-skala .gt-fem { left: 50%; background: var(--stamp); }
+  .gt-skala .gt-ti { left: 100%; background: #1f5e57; }
+  .gt-ark .gt-merker { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); margin: 0 1.1em .35em; font-size: .625em; font-weight: 800; line-height: 1.2; letter-spacing: .04em; color: var(--sheet-muted); }
+  .gt-merker span:nth-child(2) { color: var(--stamp); }
+  .gt-merker span:last-child { text-align: right; color: #1f5e57; }
+  .gt-ark .gt-rad { display: flex; justify-content: space-between; align-items: baseline; gap: .6em; margin: 0 1.1em; padding: .3em 0; border-top: 1px dashed var(--sheet-rule); font-size: .75em; line-height: 1.3; }
+  .gt-rad span { font-weight: 600; color: var(--sheet-muted); }
+  .gt-rad b { font-weight: 800; }
+  .gt-rad .gt-rod { color: var(--stamp); }
+  .gt-ark .gt-stempel { position: absolute; right: .9em; bottom: .7em; padding: .25em .5em .2em; border: 3px solid var(--stamp); border-radius: 5px; color: var(--stamp); font-size: .95em; font-weight: 900; line-height: 1; letter-spacing: .08em; text-transform: uppercase; transform: rotate(-7deg); opacity: .88; }
+  .gt-note { position: absolute; top: -2.2em; right: -1.6em; z-index: 1; width: 5.2em; height: 4.5em; display: grid; place-items: center; padding: .2em; text-align: center; transform: rotate(6deg); background: linear-gradient(to bottom, #f9e27a, var(--postit) 30%); color: #1c2226; font: 400 .95em/1.05 var(--marker); box-shadow: 0 8px 12px -7px var(--drop); }
+  .gt-note::before { content: ""; position: absolute; top: -.55rem; left: 50%; width: 2.1rem; height: .85rem; transform: translateX(-50%) rotate(-3deg); background: var(--tape); }
+
   /* Dikterens hjørne, uke 51: timelisten for desember med fire poster, julebordet avvist, budsjettstolpen og lappen.
      Arket er lyst i begge temaer. Alle mål i em, så illustrasjonen vokser med spalten. */
   .fig.d51 { background: var(--wall); }
@@ -2041,6 +2069,47 @@
 
   <article class="card top">
     <div class="top-text">
+      <p class="kicker">Forskning</p>
+      <h2 class="hl-xl"><a class="stretch" href="gatidsstriden.html">Gjennombrudd i gåtidsstriden: Turen fra National tar 8&nbsp;minutter og 49&nbsp;sekunder</a></h2>
+      <p class="lead">Det var ti minutter til 81-bussen tirsdag morgen. Kristian startet stoppeklokka på Nationaltheatret og gikk. Ved inngangsdøra viste den 8 minutter og 49 sekunder. Markus har i lengre tid hevdet at turen tar fem.</p>
+      <div class="meta">
+        <p class="desk">Lunsjbordets forskningsredaksjon</p>
+        <p>Målt sekund for sekund</p>
+      </div>
+    </div>
+    <div class="fig gt" aria-hidden="true">
+      <div class="gt-scene">
+        <div class="gt-ark">
+          <p class="gt-topp">Forskningsredaksjonen · Måling</p>
+          <p class="gt-tittel">National til inngangsdøra</p>
+          <div class="gt-hode">
+            <svg class="gt-ur" viewBox="0 0 40 40">
+              <rect x="16.5" y="1.5" width="7" height="4" rx="1.2" fill="#1c2226"/>
+              <rect x="18.6" y="4.5" width="2.8" height="3.5" fill="#1c2226"/>
+              <path d="M30.5 8.5l2.8 2.8" stroke="#1c2226" stroke-width="2.6" stroke-linecap="round"/>
+              <circle cx="20" cy="23" r="15.5" fill="#1c2226"/>
+              <circle cx="20" cy="23" r="12.5" fill="#fdfdfb"/>
+              <path d="M20 12.5v2.2M30.5 23h-2.2M20 33.5v-2.2M9.5 23h2.2" stroke="#59646a" stroke-width="1.4" stroke-linecap="round"/>
+              <path d="M20 23 11.8 19.3" stroke="#b3261e" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="20" cy="23" r="1.7" fill="#1c2226"/>
+            </svg>
+            <p class="gt-tid">8:49<small>min</small></p>
+          </div>
+          <div class="gt-skala"><span></span><i class="gt-fem"></i><i class="gt-ti"></i></div>
+          <p class="gt-merker"><span>0:00</span><span>5:00</span><span>10:00</span></p>
+          <p class="gt-rad"><span>Markus</span><b class="gt-rod">5:00 · bom 3:49</b></p>
+          <p class="gt-rad"><span>Kristian og Nushin</span><b>10:00 · bom 1:11</b></p>
+          <p class="gt-rad"><span>Føre</span><b>Snø og slaps</b></p>
+          <p class="gt-stempel">Part i saken</p>
+        </div>
+        <div class="gt-note">FEM ELLER TI?</div>
+      </div>
+    </div>
+  </article>
+
+  <div class="duo">
+  <article class="card top">
+    <div class="top-text">
       <p class="kicker">Dikterens hjørne</p>
       <h2 class="hl-xl"><a class="stretch" href="timeprognosen.html">Timeprognosen</a></h2>
       <p class="lead">Dikteren har fri denne uka, og dublanten har fått slippe til. Ukens dikt handler om timebudsjettet i desember, og om hvor langt det er igjen.</p>
@@ -2067,7 +2136,6 @@
     </div>
   </article>
 
-  <div class="duo">
   <article class="card top">
     <div class="top-text">
       <p class="kicker">Mediekrigen</p>
@@ -2105,36 +2173,6 @@
           <p class="bl-stempel">Punktert</p>
         </div>
         <div class="bl-note">ALLE SAMMEN.</div>
-      </div>
-    </div>
-  </article>
-
-  <article class="card top">
-    <div class="top-text">
-      <p class="kicker">Julebordet</p>
-      <h2 class="hl-xl"><a class="stretch" href="pasient-null.html">Halve firmaet sykt etter julebordet: <span class="nw">–&nbsp;Fyllesyke</span> varer ikke til&nbsp;torsdag</a></h2>
-      <p class="lead">Seks dager etter julebordet på Festningen er 56 av 112 gjester fortsatt syke. I helgen het det fyllesyke, og mandag het det forsinket fyllesyke. Torsdag har Lunsjbordets granskingsgruppe begynt jakten på pasient null.</p>
-      <div class="meta">
-        <p class="desk">Lunsjbordets granskingsgruppe</p>
-        <p>Fulgt tråd for tråd</p>
-      </div>
-    </div>
-    <div class="fig pz" aria-hidden="true">
-      <div class="pz-scene">
-        <div class="pz-ark">
-          <p class="pz-topp">Granskingsgruppen</p>
-          <p class="pz-tittel">Hvem er pasient null?</p>
-          <div class="pz-hode">
-            <p class="pz-tall">56<small>/112</small></p>
-            <p class="pz-tekst">sykemeldt seks dager etter julebordet</p>
-          </div>
-          <div class="pz-spor"><span></span></div>
-          <p class="pz-rad"><span>Fyllesyke</span><b>Avskrevet</b></p>
-          <p class="pz-rad"><span>GTA VI</span><b>Avskrevet</b></p>
-          <p class="pz-rad"><span>Karaokemikrofonen</span><b class="pz-blaa">Hittegods</b></p>
-          <p class="pz-rad"><span>Bord 1</span><b class="pz-aapen">Ikke avhørt</b></p>
-        </div>
-        <div class="pz-note">PASIENT NULL?</div>
       </div>
     </div>
   </article>
@@ -2178,67 +2216,62 @@
 
   <article class="card top flip">
     <div class="top-text">
-      <p class="kicker">Innleiesaken</p>
-      <h2 class="hl-xl"><a class="stretch" href="dansk-mor.html">Delvis medhold i innleiesaken: <span class="nw">–&nbsp;Det</span> hjelper å ha en dansk&nbsp;mor</a></h2>
-      <p class="lead">Borgarting lagmannsrett har avsagt dom i innleiesaken. Ett av ti bemanningsforetak fikk medhold, og det har et dansk morselskap. På LinkedIn er det ett av ett.</p>
+      <p class="kicker">Julebordet</p>
+      <h2 class="hl-xl"><a class="stretch" href="pasient-null.html">Halve firmaet sykt etter julebordet: <span class="nw">–&nbsp;Fyllesyke</span> varer ikke til&nbsp;torsdag</a></h2>
+      <p class="lead">Seks dager etter julebordet på Festningen er 56 av 112 gjester fortsatt syke. I helgen het det fyllesyke, og mandag het det forsinket fyllesyke. Torsdag har Lunsjbordets granskingsgruppe begynt jakten på pasient null.</p>
       <div class="meta">
-        <p class="desk">Lunsjbordets EØS-redaksjon</p>
-        <p>Lest til og med punkt 2</p>
+        <p class="desk">Lunsjbordets granskingsgruppe</p>
+        <p>Fulgt tråd for tråd</p>
       </div>
     </div>
-    <div class="fig rs" aria-hidden="true">
-      <div class="rs-scene">
-        <div class="rs-tavle">
-          <p class="rs-topp">Borgarting · Sluttresultat</p>
-          <div class="rs-score">
-            <div class="rs-lag"><p class="rs-navn">Staten</p><p class="rs-siffer">9</p></div>
-            <p class="rs-strek">–</p>
-            <div class="rs-lag"><p class="rs-navn">Bemanning</p><p class="rs-siffer">1</p></div>
+    <div class="fig pz" aria-hidden="true">
+      <div class="pz-scene">
+        <div class="pz-ark">
+          <p class="pz-topp">Granskingsgruppen</p>
+          <p class="pz-tittel">Hvem er pasient null?</p>
+          <div class="pz-hode">
+            <p class="pz-tall">56<small>/112</small></p>
+            <p class="pz-tekst">sykemeldt seks dager etter julebordet</p>
           </div>
-          <div class="rs-logg">
-            <p class="rs-rad rs-nei"><span class="rs-ikon">✕</span>EØS art. 28 · Arbeidstakere</p>
-            <p class="rs-rad rs-nei"><span class="rs-ikon">✕</span>EØS art. 36 · Tjenester</p>
-            <p class="rs-rad rs-nei"><span class="rs-ikon">✕</span>Arbeidsmiljøloven § 14-12</p>
-            <p class="rs-rad rs-ja"><span class="rs-ikon">✓</span>EØS art. 31 · Dansk mor</p>
-          </div>
+          <div class="pz-spor"><span></span></div>
+          <p class="pz-rad"><span>Fyllesyke</span><b>Avskrevet</b></p>
+          <p class="pz-rad"><span>GTA VI</span><b>Avskrevet</b></p>
+          <p class="pz-rad"><span>Karaokemikrofonen</span><b class="pz-blaa">Hittegods</b></p>
+          <p class="pz-rad"><span>Bord 1</span><b class="pz-aapen">Ikke avhørt</b></p>
         </div>
-        <div class="rs-note">1 AV 10.</div>
+        <div class="pz-note">PASIENT NULL?</div>
       </div>
     </div>
   </article>
 
   <div class="row">
-    <article class="card md col">
-      <div class="fig md banner" aria-hidden="true">
-        <div class="md-scene">
-          <div class="md-ark">
-            <p class="md-topp">Markedsavgrensning</p>
-            <p class="md-tittel">Partnerens markedsandel</p>
-            <div class="md-hode">
-              <svg class="md-frukt" viewBox="0 0 40 40">
-                <ellipse cx="20" cy="23.5" rx="15.5" ry="13.5" fill="#e5801f"/>
-                <ellipse cx="14.5" cy="19" rx="4.5" ry="2.6" fill="#f6b25e" transform="rotate(-25 14.5 19)"/>
-                <g fill="#c4620f" opacity=".45"><circle cx="24" cy="28" r=".9"/><circle cx="28" cy="23" r=".8"/><circle cx="19" cy="31" r=".8"/><circle cx="29.5" cy="29" r=".7"/><circle cx="11" cy="27" r=".7"/></g>
-                <path d="M20 10.5v-3" stroke="#6b4a2e" stroke-width="1.8" stroke-linecap="round"/>
-                <path d="M20.5 8.5c3-4 9-4.5 11.5-2.5-3 3.5-8.5 4.2-11.5 2.5z" fill="#3f7d3a"/>
-              </svg>
-              <p class="md-andel">100<small>&nbsp;%</small></p>
+    <article class="card rs col">
+      <div class="fig rs banner" aria-hidden="true">
+        <div class="rs-scene">
+          <div class="rs-tavle">
+            <p class="rs-topp">Borgarting · Sluttresultat</p>
+            <div class="rs-score">
+              <div class="rs-lag"><p class="rs-navn">Staten</p><p class="rs-siffer">9</p></div>
+              <p class="rs-strek">–</p>
+              <div class="rs-lag"><p class="rs-navn">Bemanning</p><p class="rs-siffer">1</p></div>
             </div>
-            <p class="md-marked">Relevant marked: <b>Den plukkede mandarinen</b></p>
-            <div class="md-spor"></div>
-            <p class="md-rad"><span>Igjen i kurven</span><b>14 mandariner</b></p>
-            <p class="md-stempel">Dominerende</p>
+            <div class="rs-logg">
+              <p class="rs-rad rs-nei"><span class="rs-ikon">✕</span>EØS art. 28 · Arbeidstakere</p>
+              <p class="rs-rad rs-nei"><span class="rs-ikon">✕</span>EØS art. 36 · Tjenester</p>
+              <p class="rs-rad rs-nei"><span class="rs-ikon">✕</span>Arbeidsmiljøloven § 14-12</p>
+              <p class="rs-rad rs-ja"><span class="rs-ikon">✓</span>EØS art. 31 · Dansk mor</p>
+            </div>
           </div>
-          <div class="md-note">KURVEN VAR FULL.</div>
+          <div class="rs-note">1 AV 10.</div>
         </div>
       </div>
       <div class="card-body">
-        <p class="kicker">Sosial sone</p>
-        <h2 class="hl-lg"><a class="stretch" href="mandarin.html">Partner på EU/konkurranse mistenkt for mandarintyveri: <span class="nw">–&nbsp;Kurven</span> var&nbsp;full</a></h2>
-        <p class="lead-sm">To ansatte så en partner fra EU/konkurranse gå rett forbi en full fruktkurv i sosial sone tirsdag morgen. Han stanset først ved en kollega som nettopp hadde plukket en mandarin til frokost. Sekundet etter var mandarinen hans.</p>
+        <p class="kicker">Innleiesaken</p>
+        <h2 class="hl-lg"><a class="stretch" href="dansk-mor.html">Delvis medhold i innleiesaken: <span class="nw">–&nbsp;Det</span> hjelper å ha en dansk&nbsp;mor</a></h2>
+        <p class="lead-sm">Borgarting lagmannsrett har avsagt dom i innleiesaken. Ett av ti bemanningsforetak fikk medhold, og det har et dansk morselskap. På LinkedIn er det ett av ett.</p>
         <div class="meta">
-          <p class="desk">Lunsjbordets krimredaksjon</p>
-          <p>Talt mandarin for mandarin</p>
+          <p class="desk">Lunsjbordets EØS-redaksjon</p>
+          <p>Lest til og med punkt 2</p>
         </div>
       </div>
     </article>
@@ -2281,6 +2314,41 @@
   </aside>
 
   <div class="pair">
+    <article class="card md col">
+      <div class="fig md banner" aria-hidden="true">
+        <div class="md-scene">
+          <div class="md-ark">
+            <p class="md-topp">Markedsavgrensning</p>
+            <p class="md-tittel">Partnerens markedsandel</p>
+            <div class="md-hode">
+              <svg class="md-frukt" viewBox="0 0 40 40">
+                <ellipse cx="20" cy="23.5" rx="15.5" ry="13.5" fill="#e5801f"/>
+                <ellipse cx="14.5" cy="19" rx="4.5" ry="2.6" fill="#f6b25e" transform="rotate(-25 14.5 19)"/>
+                <g fill="#c4620f" opacity=".45"><circle cx="24" cy="28" r=".9"/><circle cx="28" cy="23" r=".8"/><circle cx="19" cy="31" r=".8"/><circle cx="29.5" cy="29" r=".7"/><circle cx="11" cy="27" r=".7"/></g>
+                <path d="M20 10.5v-3" stroke="#6b4a2e" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M20.5 8.5c3-4 9-4.5 11.5-2.5-3 3.5-8.5 4.2-11.5 2.5z" fill="#3f7d3a"/>
+              </svg>
+              <p class="md-andel">100<small>&nbsp;%</small></p>
+            </div>
+            <p class="md-marked">Relevant marked: <b>Den plukkede mandarinen</b></p>
+            <div class="md-spor"></div>
+            <p class="md-rad"><span>Igjen i kurven</span><b>14 mandariner</b></p>
+            <p class="md-stempel">Dominerende</p>
+          </div>
+          <div class="md-note">KURVEN VAR FULL.</div>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="kicker">Sosial sone</p>
+        <h2 class="hl-lg"><a class="stretch" href="mandarin.html">Partner på EU/konkurranse mistenkt for mandarintyveri: <span class="nw">–&nbsp;Kurven</span> var&nbsp;full</a></h2>
+        <p class="lead-sm">To ansatte så en partner fra EU/konkurranse gå rett forbi en full fruktkurv i sosial sone tirsdag morgen. Han stanset først ved en kollega som nettopp hadde plukket en mandarin til frokost. Sekundet etter var mandarinen hans.</p>
+        <div class="meta">
+          <p class="desk">Lunsjbordets krimredaksjon</p>
+          <p>Talt mandarin for mandarin</p>
+        </div>
+      </div>
+    </article>
+
     <article class="card lt col">
       <div class="fig lt banner" aria-hidden="true">
         <div class="lt-scene">
@@ -2310,35 +2378,6 @@
         <div class="meta">
           <p class="desk">Lunsjbordets sportsredaksjon</p>
           <p>Talt runde for runde</p>
-        </div>
-      </div>
-    </article>
-
-    <article class="card pp col">
-      <div class="fig pp banner" aria-hidden="true">
-        <div class="pp-scene">
-          <div class="pp-term">
-            <p class="pp-bar"><span class="pp-dot"></span><span class="pp-dot"></span><span class="pp-dot"></span><span class="pp-bar-t">logg · fredag 13.11</span></p>
-            <div class="pp-body">
-              <p class="pp-cmd">$ hent-logg partypan</p>
-              <p class="pp-l"><b>19:31</b> «bare én til»</p>
-              <p class="pp-l"><b>19:40</b> Serverrommet ×3</p>
-              <p class="pp-l"><b>20:14</b> Wi-Fi: Partypan_5G</p>
-              <p class="pp-l"><b>21:12</b> 40 × Partypan.jpg</p>
-              <p class="pp-l"><b>23:05</b> «Elsker dere alle»</p>
-              <p class="pp-l pp-slutt"><b>--:--</b> Ingen flere oppføringer.</p>
-            </div>
-          </div>
-          <div class="pp-note">IKKE PANIKK.</div>
-        </div>
-      </div>
-      <div class="card-body">
-        <p class="kicker">Afterwork</p>
-        <h2 class="hl-lg"><a class="stretch" href="partypan.html">«Partypan» går gjennom loggene for å finne ut hva han gjorde på&nbsp;afterworken</a></h2>
-        <p class="lead-sm">En IT-medarbeider husker ingenting etter halv åtte på fredagens afterwork. Fylleangsten er ekstrem, så han har gjort det eneste han kan: hentet ut loggene.</p>
-        <div class="meta">
-          <p class="desk">Lunsjbordets teknologiredaksjon</p>
-          <p>Loggført minutt for minutt</p>
         </div>
       </div>
     </article>
@@ -2442,6 +2481,11 @@
     </button>
     <div class="ark-innhold" id="ark-innhold" hidden>
       <ol class="ark-liste">
+        <li class="mappe" data-fane="16. november">
+          <p class="m-desk">Afterwork</p>
+          <h3 class="m-hl"><a class="stretch" href="partypan.html">«Partypan» går gjennom loggene for å finne ut hva han gjorde på&nbsp;afterworken</a></h3>
+          <p class="m-tekst">En IT-medarbeider husker ingenting etter halv åtte på fredagens afterwork. Fylleangsten er ekstrem, så han har gjort det eneste han kan: hentet ut loggene.</p>
+        </li>
         <li class="mappe" data-fane="16. november">
           <p class="m-desk">Dikterens hjørne</p>
           <h3 class="m-hl"><a class="stretch" href="selvsagt-jeg-er-jo-claude.html">Selvsagt, jeg er jo Claude</a></h3>

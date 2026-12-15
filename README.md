@@ -7,6 +7,7 @@ Lokale nyheter fra kaffemaskinen. Intern satire- og kulturavis.
 | Fil | Innhold |
 | --- | --- |
 | `index.html` | Forsiden |
+| `gatidsstriden.html` | Gjennombrudd i gåtidsstriden: Turen fra National tar 8 minutter og 49 sekunder, med gata fra Nationaltheatret til kontoret der leseren tar tiden selv, steg for steg, mens 81-bussen teller ned |
 | `ballongene.html` | Lunsjbordet fikk konkurranse: Hilde punkterte den, med ballongbuketten på kjøkkenet der leseren sprekker én ballong om gangen og Hilde klipper opp vektballongen over vasken |
 | `pasient-null.html` | Halve firmaet sykt etter julebordet: «Fyllesyke varer ikke til torsdag», med granskingsgruppens tavle der leseren følger den røde tråden spor for spor mot pasient null |
 | `dansk-mor.html` | Delvis medhold i innleiesaken: «Det hjelper å ha en dansk mor», med resultattavla fra Borgarting der leseren bytter mellom domsslutningen og LinkedIn-versjonen |
