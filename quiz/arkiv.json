@@ -6392,7 +6392,96 @@
      "svar": "Sandro Botticelli. Maleriet er fra 1480-årene og henger i Uffizi-galleriet i Firenze."
     }
    ]
+  },
+  {
+   "dato": "2026-12-15",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Streiken i private barnehager ble trappet opp mandag, og over 600 ansatte er nå tatt ut. NHO Geneo tilbyr innskuddspensjon. Hvilken pensjonsordning vil fagforeningene beholde?",
+     "fasit": "Hybridpensjon",
+     "svar": "Hybridpensjon. Striden gjelder blant annet de ansatte i FUS-barnehagene, og partene har ikke hatt formelle møter siden meklingen brøt sammen."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hvilket smalt sund deler Istanbul i en europeisk og en asiatisk del?",
+     "fasit": "Bosporus",
+     "svar": "Bosporus. Sundet forbinder Svartehavet med Marmarahavet og er rundt 30 kilometer langt."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken tsjekkisk komponist skrev symfonidiktet «Moldau», om elva som renner gjennom Praha?",
+     "fasit": "Bedřich Smetana",
+     "svar": "Bedřich Smetana. «Moldau» er del av syklusen «Mitt fedreland», og Smetana var nesten helt døv da han skrev den."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvilken britisk forfatter, født i Nagasaki, skrev romanen «Resten av dagen» om butleren Stevens?",
+     "fasit": "Kazuo Ishiguro",
+     "svar": "Kazuo Ishiguro. Romanen fikk Bookerprisen i 1989 og ble filmatisert med Anthony Hopkins i hovedrollen."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken regissør laget science fiction-filmen «2001: En romodyssé» fra 1968?",
+     "fasit": "Stanley Kubrick",
+     "svar": "Stanley Kubrick. Manuset ble skrevet sammen med Arthur C. Clarke, og datamaskinen HAL 9000 ble en av filmhistoriens mest kjente skurker."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Hvilken nederlandsk maler skapte det fantasifulle triptyket «Lystens hage» rundt år 1500?",
+     "fasit": "Hieronymus Bosch",
+     "svar": "Hieronymus Bosch. Maleriet henger i Prado-museet i Madrid og er fullt av merkelige skapninger og gåtefulle detaljer."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "EU-landene ble mandag enige om en ny sanksjonspakke mot Russland, som blant annet skal holde russiske lag borte fra internasjonal idrett. Hvilket nummer i rekken er denne sanksjonspakken siden fullskalainvasjonen i 2022?",
+     "fasit": "22",
+     "svar": "22. Pakken skal ifølge EU blant annet hindre Russland i å delta i ishockey-VM i Tyskland i mai."
+    },
+    {
+     "tema": "Arkitektur",
+     "sporsmal": "Hvilket tempelanlegg, regnet som verdens største religiøse byggverk, er avbildet på Kambodsjas flagg?",
+     "fasit": "Angkor Wat",
+     "svar": "Angkor Wat. Anlegget ble bygd på 1100-tallet som et hindutempel og ble senere buddhistisk."
+    },
+    {
+     "tema": "Astronomi",
+     "sporsmal": "Hvilken planet i solsystemet ligger nesten på siden, med en aksehelning på rundt 98 grader?",
+     "fasit": "Uranus",
+     "svar": "Uranus. En kollisjon med et stort himmellegeme for lenge siden er den vanligste forklaringen på helningen."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hvilket skogsdyr fra Kongo, med zebrastriper på beina, er sjiraffens nærmeste nålevende slektning?",
+     "fasit": "Okapi",
+     "svar": "Okapi. Okapien ble ikke kjent for vitenskapen i Europa før i 1901."
+    },
+    {
+     "tema": "Kroppen",
+     "sporsmal": "Hvilket organ, øverst til venstre i buken, bryter ned gamle røde blodlegemer?",
+     "fasit": "Milten",
+     "svar": "Milten. Man kan leve uten milt, men blir da litt mer utsatt for enkelte infeksjoner."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "På hvilket britisk skip gjorde mannskapet mytteri mot kaptein William Bligh i 1789?",
+     "fasit": "Bounty",
+     "svar": "Bounty. Mytteristene slo seg til slutt ned på den avsidesliggende øya Pitcairn i Stillehavet."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva heter den italienske desserten av fløte som stivnes med gelatin og ofte serveres med bærsaus?",
+     "fasit": "Panna cotta",
+     "svar": "Panna cotta. Navnet betyr «kokt fløte», og desserten kommer fra Piemonte nord i Italia."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hvilken kanadisk by arrangerte vinter-OL i 1988?",
+     "fasit": "Calgary",
+     "svar": "Calgary. Lekene er blant annet kjent for det jamaicanske bobslaglaget og den britiske skihopperen «Eddie the Eagle»."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 1008
+ "antall_sporsmal": 1022
 }
