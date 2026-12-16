@@ -6481,7 +6481,96 @@
      "svar": "Calgary. Lekene er blant annet kjent for det jamaicanske bobslaglaget og den britiske skihopperen «Eddie the Eagle»."
     }
    ]
+  },
+  {
+   "dato": "2026-12-16",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Senterpartiet ba tirsdag Stortinget fryse nettleien før jul, men forslaget manglet fire stemmer på flertall. Med hvor mange prosent ventes nettleien i snitt å øke fra 1. januar?",
+     "fasit": "13",
+     "svar": "13. Økningen på 13 prosent gjelder i snitt på landsbasis. Forslaget fikk støtte fra SV, Rødt, KrF og Frp."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken amerikansk komponist skrev «Rhapsody in Blue», som hadde urpremiere i New York i 1924?",
+     "fasit": "George Gershwin",
+     "svar": "George Gershwin. Verket åpner med en berømt klarinettglissando, og Gershwin spilte selv pianosoloen på urpremieren."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hvilken innsjø i Andesfjellene, delt mellom Peru og Bolivia, regnes som verdens høyestliggende farbare innsjø?",
+     "fasit": "Titicacasjøen",
+     "svar": "Titicacasjøen. Innsjøen ligger rundt 3800 meter over havet, og flere folkegrupper bor på flytende øyer av siv."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvilken chilensk dikter skrev samlingen «Tjue kjærlighetsdikt og en fortvilet sang» fra 1924?",
+     "fasit": "Pablo Neruda",
+     "svar": "Pablo Neruda. Neruda var bare 19 år da samlingen kom, og den er blant de mest solgte diktsamlingene på spansk."
+    },
+    {
+     "tema": "Fysikk",
+     "sporsmal": "Hvilken SI-enhet brukes for elektrisk ladning?",
+     "fasit": "Coulomb",
+     "svar": "Coulomb. Enheten er oppkalt etter franskmannen Charles-Augustin de Coulomb, og én coulomb tilsvarer én ampere i ett sekund."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvilket kinesisk dynasti fikk bygd Den forbudte by i Beijing tidlig på 1400-tallet?",
+     "fasit": "Ming",
+     "svar": "Ming. Palassområdet var keiserens bolig i nesten 500 år og er i dag museum."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hvilken slangeformet fisk gyter i Sargassohavet og vandrer derfra helt til europeiske elver og bekker?",
+     "fasit": "Ål",
+     "svar": "Ål. Larvene driver med Golfstrømmen i opptil tre år før de når kysten av Europa."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Cristian Mungius film «Fjord», spilt inn i Norge med Renate Reinsve i en av hovedrollene, kom tirsdag på Oscar-kortlisten for beste internasjonale film. Hvilket land har sendt inn filmen?",
+     "fasit": "Romania",
+     "svar": "Romania. Filmen vant Gullpalmen i Cannes i år. Nominasjonene kunngjøres 21. januar."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva kalles den japanske retten av sjømat og grønnsaker som friteres i en lett og luftig røre?",
+     "fasit": "Tempura",
+     "svar": "Tempura. Teknikken kom trolig til Japan med portugisiske misjonærer og handelsmenn på 1500-tallet."
+    },
+    {
+     "tema": "Teknologi",
+     "sporsmal": "Hva står filformatet PDF for?",
+     "fasit": "Portable Document Format",
+     "svar": "Portable Document Format. Formatet ble utviklet av Adobe tidlig på 1990-tallet og ble en åpen standard i 2008."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken skuespiller spilte Holly Golightly i «Frokost hos Tiffany» fra 1961?",
+     "fasit": "Audrey Hepburn",
+     "svar": "Audrey Hepburn. Den svarte kjolen hun bærer i åpningsscenen, regnes som en av filmhistoriens mest kjente kostymer."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Hvilken fransk postimpresjonist reiste til Tahiti i 1891 og malte fargesterke bilder derfra?",
+     "fasit": "Paul Gauguin",
+     "svar": "Paul Gauguin. Gauguin bodde en periode sammen med Vincent van Gogh i Arles, et samarbeid som endte brått."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hvilken amerikansk by arrangerer verdens eldste årlige maraton, løpt første gang i 1897?",
+     "fasit": "Boston",
+     "svar": "Boston. Løpet går alltid på Patriots' Day i april, og man må som regel kvalifisere seg med en raskt nok tid."
+    },
+    {
+     "tema": "Språk",
+     "sporsmal": "Hva kalles et ord som er laget av forbokstavene i flere ord og uttales som ett ord, som NATO og laser?",
+     "fasit": "Akronym",
+     "svar": "Akronym. Uttales forbokstavene hver for seg, som i NRK, kalles det gjerne en initialforkortelse."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 1022
+ "antall_sporsmal": 1036
 }
