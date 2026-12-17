@@ -6570,7 +6570,96 @@
      "svar": "Akronym. Uttales forbokstavene hver for seg, som i NRK, kalles det gjerne en initialforkortelse."
     }
    ]
+  },
+  {
+   "dato": "2026-12-17",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Russland og Ukraina startet tirsdag den største fangeutvekslingen hittil i krigen, med 500 krigsfanger fra hver side. Hvilket land meklet fram utvekslingen sammen med USA?",
+     "fasit": "De forente arabiske emirater",
+     "svar": "De forente arabiske emirater. Emiratene har meklet i en lang rekke fangeutvekslinger mellom de to landene, og møtene har ofte foregått i Abu Dhabi."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Usbekistans hovedstad regnes som den største byen i Sentral-Asia. Hva heter den?",
+     "fasit": "Tasjkent",
+     "svar": "Tasjkent. Byen ble nesten jevnet med jorden av et jordskjelv i 1966 og ble gjenoppbygd i sovjetisk stil."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken østerriksk komponist, kalt «valsekongen», skrev «An der schönen blauen Donau»?",
+     "fasit": "Johann Strauss den yngre",
+     "svar": "Johann Strauss den yngre. Valsen fra 1867 er nærmest uoffisiell nasjonalmelodi i Østerrike og spilles hvert år på nyttårskonserten i Wien."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvilken forfatter fra Alabama skrev «Drep ikke en sangfugl», om advokaten Atticus Finch?",
+     "fasit": "Harper Lee",
+     "svar": "Harper Lee. Romanen fra 1960 vant Pulitzerprisen, og Lee ga ikke ut en ny roman før «Go Set a Watchman» kom i 2015."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvilken fransk bondejente ledet hæren som brøt beleiringen av Orléans, og ble brent på bålet i Rouen i 1431?",
+     "fasit": "Jeanne d'Arc",
+     "svar": "Jeanne d'Arc. Hun var bare rundt 19 år da hun ble henrettet, og ble helligkåret av den katolske kirken i 1920."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hvilken bardehval er kjent for lange luftsprang, svært lange luffer og hannenes kompliserte sang?",
+     "fasit": "Knølhval",
+     "svar": "Knølhval. Luffene kan bli rundt fem meter lange, og sangen kan vare i over 20 minutter før den gjentas."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Store deler av Trondheim Spektrum ble ødelagt i en storbrann torsdag 10. desember. Hvilken stor internasjonal havbruksmesse, som holdes i hallen, vurderer nå andre lokaler?",
+     "fasit": "Aqua Nor",
+     "svar": "Aqua Nor. Messen arrangeres annethvert år, og arrangøren sier den blir gjennomført neste år uansett. Brannen startet i hall F, som er totalskadet."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvem skrev manuset til og spilte hovedrollen i bokserfilmen «Rocky» fra 1976?",
+     "fasit": "Sylvester Stallone",
+     "svar": "Sylvester Stallone. Filmen vant Oscar for beste film, og scenen der Rocky løper opp trappene til kunstmuseet i Philadelphia er blitt en turistattraksjon."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva heter den grønne sausen fra Genova som lages av basilikum, pinjekjerner, hvitløk, olivenolje og ost?",
+     "fasit": "Pesto",
+     "svar": "Pesto. Navnet kommer av det italienske verbet «pestare», som betyr å knuse eller støte, slik man gjør i en morter."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "G20-landenes toppmøte ble holdt mandag og tirsdag på Donald Trumps golfresort Doral. I hvilken amerikansk by ligger resortet?",
+     "fasit": "Miami",
+     "svar": "Miami. Forhandlingene om en felles slutterklæring var preget av strid om handel, og Brasil truet med å ikke stille seg bak teksten."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hvilken serbisk tennisspiller har vunnet flest Grand Slam-titler i herresingle?",
+     "fasit": "Novak Djokovic",
+     "svar": "Novak Djokovic. Djokovic har vunnet Australian Open flere ganger enn noen annen mann."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Hvilken engelsk maler er kjent for stormfulle hav- og lysmalerier som «Det kjempende Téméraire»?",
+     "fasit": "William Turner",
+     "svar": "William Turner. J.M.W. Turner regnes som en forløper for impresjonismen, og Storbritannias viktigste kunstpris for samtidskunst er oppkalt etter ham."
+    },
+    {
+     "tema": "Mytologi",
+     "sporsmal": "Hvilken helt i gresk mytologi drepte Minotauren i labyrinten på Kreta?",
+     "fasit": "Theseus",
+     "svar": "Theseus. Han fant veien ut ved hjelp av en tråd fra kong Minos' datter Ariadne."
+    },
+    {
+     "tema": "Vitenskap",
+     "sporsmal": "Hvilken partikkel i atomkjernen har ingen elektrisk ladning?",
+     "fasit": "Nøytron",
+     "svar": "Nøytron. Nøytronet ble påvist av britiske James Chadwick i 1932, og sammen med protonene utgjør nøytronene nesten all massen i et atom."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 1036
+ "antall_sporsmal": 1050
 }
