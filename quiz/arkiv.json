@@ -6748,7 +6748,96 @@
      "svar": "Piksel. Ordet er en sammentrekning av det engelske «picture element». En vanlig 4K-skjerm har over åtte millioner av dem."
     }
    ]
+  },
+  {
+   "dato": "2026-12-19",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Senterpartiets leder siden 2014 kunngjorde fredag at han går av på partiets landsmøte i april neste år. Hvem er det?",
+     "fasit": "Trygve Slagsvold Vedum",
+     "svar": "Trygve Slagsvold Vedum. Han tok over etter Liv Signe Navarsete. Han har ikke pekt ut noen etterfølger, men Emilie Enger Mehl blir trukket fram som en mulig kandidat."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hvilken australsk øydelstat har gitt navn til et lite, kjøttetende pungdyr som kalles «djevel»?",
+     "fasit": "Tasmania",
+     "svar": "Tasmania. Øya ligger sør for fastlandet, på den andre siden av Bass-stredet. Pungdjevelen finnes i dag bare der."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken fransk sangerinne, med kallenavnet «Spurven», er kjent for «La Vie en rose» og «Non, je ne regrette rien»?",
+     "fasit": "Edith Piaf",
+     "svar": "Edith Piaf. Kallenavnet kommer av «piaf», et slangord for spurv i Paris. Hun vokste opp under svært fattige kår i Paris."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvilken hærfører fra Karthago krysset Alpene med krigselefanter i 218 f.Kr. for å angripe Romerriket?",
+     "fasit": "Hannibal",
+     "svar": "Hannibal. De fleste elefantene døde underveis eller kort tid etter, men Hannibal vant flere store slag i Italia, blant dem slaget ved Cannae."
+    },
+    {
+     "tema": "Kjemi",
+     "sporsmal": "Hvilken edelgass er den tredje vanligste gassen i luften vi puster inn, etter nitrogen og oksygen?",
+     "fasit": "Argon",
+     "svar": "Argon. Argon utgjør nesten én prosent av atmosfæren. Navnet kommer fra gresk og betyr «lat», fordi gassen nesten ikke reagerer med andre stoffer."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken britisk stumfilmstjerne skapte figuren «the Tramp», med bowlerhatt, spaserstokk og liten bart?",
+     "fasit": "Charlie Chaplin",
+     "svar": "Charlie Chaplin. Figuren dukket opp første gang i 1914 og var med i klassikere som «Gullfeber» og «Moderne tider»."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hvilket skjellkledd pattedyr fra Afrika og Asia regnes som verdens mest smuglede pattedyr?",
+     "fasit": "Skjelldyr",
+     "svar": "Skjelldyr. Dyret kalles også pangolin. Skjellene er laget av keratin, samme stoff som negler, men brukes likevel i tradisjonell medisin."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Storbritannias statsminister la denne uka fram en plan om å erstatte det over 700 år gamle overhuset, House of Lords, med et nytt senat. Hva heter statsministeren?",
+     "fasit": "Andy Burnham",
+     "svar": "Andy Burnham. Det nye kammeret skal etter planen hete «Senate of the Nations and Regions». Underhuset skal fortsatt ha det siste ordet."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvilken amerikansk forfatter skrev «Vredens druer», om en familie som flykter fra tørken i Oklahoma til California?",
+     "fasit": "John Steinbeck",
+     "svar": "John Steinbeck. Romanen kom ut i 1939, midt i tiden med støvstormer i det amerikanske midtvesten, og vant Pulitzerprisen året etter."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva heter den røde rødbetsuppen som har status som ukrainsk kulturarv på en egen UNESCO-liste?",
+     "fasit": "Borsjtsj",
+     "svar": "Borsjtsj. Suppen spises i mange land i Øst-Europa. UNESCO førte den ukrainske tradisjonen opp på listen over truet kulturarv i 2022."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "I hvilken fransk alpeby ble de aller første olympiske vinterlekene arrangert i 1924?",
+     "fasit": "Chamonix",
+     "svar": "Chamonix. Norge vant flest medaljer, og Thorleif Haug tok tre gullmedaljer i langrenn og kombinert."
+    },
+    {
+     "tema": "Matematikk",
+     "sporsmal": "Hvilken italiensk matematiker har gitt navn til tallrekken 0, 1, 1, 2, 3, 5, 8, 13, der hvert tall er summen av de to foregående?",
+     "fasit": "Fibonacci",
+     "svar": "Fibonacci. Leonardo fra Pisa, kalt Fibonacci, beskrev rekken i boka «Liber Abaci» fra 1202, med et regnestykke om hvordan kaniner formerer seg."
+    },
+    {
+     "tema": "Biologi",
+     "sporsmal": "Hvilken munk fra 1800-tallet regnes som genetikkens far, etter forsøk med tusenvis av erteplanter i en klosterhage?",
+     "fasit": "Gregor Mendel",
+     "svar": "Gregor Mendel. Arbeidet hans fikk lite oppmerksomhet mens han levde, og ble gjenoppdaget av andre forskere rundt år 1900."
+    },
+    {
+     "tema": "Arkitektur",
+     "sporsmal": "Hvilken engelsk arkitekt tegnet St Paul's Cathedral i London etter den store bybrannen i 1666?",
+     "fasit": "Christopher Wren",
+     "svar": "Christopher Wren. Wren er gravlagt i katedralen. Innskriften på graven hans sier på latin at den som søker et minnesmerke over ham, bare kan se seg rundt."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 1064
+ "antall_sporsmal": 1078
 }
