@@ -6837,7 +6837,96 @@
      "svar": "Christopher Wren. Wren er gravlagt i katedralen. Innskriften på graven hans sier på latin at den som søker et minnesmerke over ham, bare kan se seg rundt."
     }
    ]
+  },
+  {
+   "dato": "2026-12-20",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Stortingspresident Masud Gharahkhani fikk torsdag en julegave levert på Stortinget fra bassisten Gene Simmons, som takk for at han nevnte bandet i en tale. Hvilket band?",
+     "fasit": "Kiss",
+     "svar": "Kiss. Gaven besto av en hilsen, en autograf og åtte flasker brus fra Simmons’ egen drikkeserie. Gharahkhani har satt flaskene på kontoret sitt."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Windhoek er hovedstaden i hvilket land i det sørvestlige Afrika?",
+     "fasit": "Namibia",
+     "svar": "Namibia. Landet ble selvstendig fra Sør-Afrika i 1990, og er et av de tynnest befolkede landene i verden, med store deler dekket av ørken."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hva kalles fredsavtalene fra 1648 som avsluttet trettiårskrigen i Europa?",
+     "fasit": "Den westfalske fred",
+     "svar": "Den westfalske fred. Avtalene ble forhandlet fram i byene Münster og Osnabrück, og regnes ofte som starten på det moderne systemet av suverene stater."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken østerriksk komponist skrev oratoriet «Skapelsen» og blir ofte kalt «symfoniens far»?",
+     "fasit": "Joseph Haydn",
+     "svar": "Joseph Haydn. Han skrev over hundre symfonier, og var i en periode lærer for den unge Ludwig van Beethoven."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvilken italiensk forfatter skrev historien om trefiguren Pinocchio, hvis nese vokser når han lyver?",
+     "fasit": "Carlo Collodi",
+     "svar": "Carlo Collodi. Forfatternavnet er et pseudonym, tatt fra landsbyen der moren vokste opp. Fortellingen kom først som føljetong i et barneblad i 1881."
+    },
+    {
+     "tema": "Fysikk",
+     "sporsmal": "Hva heter SI-enheten for frekvens, oppkalt etter en tysk fysiker som påviste elektromagnetiske bølger?",
+     "fasit": "Hertz",
+     "svar": "Hertz. Én hertz betyr én svingning i sekundet. Heinrich Hertz døde i 1894, bare 36 år gammel."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hva heter verdens største gnager, som lever i flokker ved elver og sumper i Sør-Amerika?",
+     "fasit": "Kapybara",
+     "svar": "Kapybara. Den kan veie over 60 kilo, har svømmehud mellom tærne og er kjent for å tåle selskap med nesten alle andre dyr."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva heter den nordafrikanske leirgryta med kjegleformet lokk, som også har gitt navn til retten som lages i den?",
+     "fasit": "Tagine",
+     "svar": "Tagine. Det spisse lokket fanger dampen og lar den renne tilbake i gryta, så maten holder seg saftig selv med lite vann."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Den europeiske sentralbanken satte torsdag opp styringsrenten for tredje gang i år, med henvisning til høye energipriser. Hva heter ECB-sjefen?",
+     "fasit": "Christine Lagarde",
+     "svar": "Christine Lagarde. Innskuddsrenten ble hevet med 0,25 prosentpoeng til 2,75 prosent. De nye rentene gjelder fra 23. desember."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hvilken amerikansk friidrettsutøver vant fire gullmedaljer i sommer-OL i Berlin i 1936?",
+     "fasit": "Jesse Owens",
+     "svar": "Jesse Owens. Han vant 100 meter, 200 meter, lengde og stafett, foran øynene på et naziregime som ville vise fram «arisk overlegenhet»."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Fresken «Skolen i Athen» i Vatikanet ble malt av hvilken italiensk renessansekunstner?",
+     "fasit": "Rafael",
+     "svar": "Rafael. Fresken viser Platon og Aristoteles i midten. Rafael skal ha gitt Platon ansiktstrekkene til Leonardo da Vinci."
+    },
+    {
+     "tema": "Astronomi",
+     "sporsmal": "Stjernebildet Orion har en rød superkjempe i den ene skulderen. Hva heter stjernen?",
+     "fasit": "Betelgeuse",
+     "svar": "Betelgeuse. Stjernen er så stor at den ville nådd forbi Mars’ bane om den lå der sola er. Den ventes å eksplodere som supernova en gang i løpet av de neste hundre tusen årene."
+    },
+    {
+     "tema": "Språk",
+     "sporsmal": "Hva kalles ord som skrives og uttales likt, men har ulik betydning, som «tak» på et hus og «tak» i et tau?",
+     "fasit": "Homonym",
+     "svar": "Homonym. Ordet kommer fra gresk og betyr «samme navn». Ord som bare uttales likt, men skrives ulikt, kalles homofoner."
+    },
+    {
+     "tema": "Medisin",
+     "sporsmal": "Hvilken liten kjertel dypt inne i hjernen produserer søvnhormonet melatonin?",
+     "fasit": "Konglekjertelen",
+     "svar": "Konglekjertelen. Den har form som en liten kongle. Filosofen René Descartes mente den var stedet der sjelen møter kroppen."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 1078
+ "antall_sporsmal": 1092
 }
