@@ -6926,7 +6926,96 @@
      "svar": "Konglekjertelen. Den har form som en liten kongle. Filosofen René Descartes mente den var stedet der sjelen møter kroppen."
     }
    ]
+  },
+  {
+   "dato": "2026-12-21",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Norges håndballkvinner tapte søndag bronsefinalen i EM i Katowice etter to ekstraomganger, og endte på fjerdeplass. Hvilket land tok bronsen?",
+     "fasit": "Ungarn",
+     "svar": "Ungarn. Kampen endte 41–38 etter 33–33 i ordinær tid. Henny Reistad avsluttet mesterskapet med 77 mål, som er ny EM-rekord."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Suva er hovedstaden i hvilken øystat i Stillehavet?",
+     "fasit": "Fiji",
+     "svar": "Fiji. Landet består av over 300 øyer, og rundt 110 av dem er bebodd. Fiji er blant verdens beste nasjoner i rugby sevens."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvilken bysantinsk keiser lot Hagia Sofia i Konstantinopel bygge i sin nåværende form på 500-tallet?",
+     "fasit": "Justinian",
+     "svar": "Justinian. Kirken sto ferdig i 537 og var i nesten tusen år verdens største katedral. Justinian samlet også romerretten i et stort lovverk."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken tysk barokkomponist skrev de seks «Brandenburgkonsertene»?",
+     "fasit": "Johann Sebastian Bach",
+     "svar": "Johann Sebastian Bach. Konsertene ble tilegnet markgreven av Brandenburg i 1721. Det er ikke kjent at markgreven noen gang fikk dem framført."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Romanen «Middlemarch» fra 1870-årene ble skrevet av en britisk kvinne under et mannlig pseudonym. Hvilket?",
+     "fasit": "George Eliot",
+     "svar": "George Eliot. Hennes egentlige navn var Mary Ann Evans. Hun valgte et mannsnavn for å bli tatt på alvor som forfatter."
+    },
+    {
+     "tema": "Kjemi",
+     "sporsmal": "Et lett metall som ble oppdaget av en svensk kjemiker i 1879, har fått navnet sitt fra Skandinavia. Hva heter det?",
+     "fasit": "Scandium",
+     "svar": "Scandium. Kjemikeren het Lars Fredrik Nilson, og han fant det i mineraler fra Skandinavia. Atomnummeret er 21. Det brukes blant annet i lette aluminiumslegeringer."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Ved filmfestivalen i hvilken italiensk by er hovedprisen en gullløve?",
+     "fasit": "Venezia",
+     "svar": "Venezia. Festivalen ble arrangert første gang i 1932, og regnes som verdens eldste filmfestival. Løven er byens gamle symbol."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hos hvilket hjortedyr har både hanner og hunner gevir?",
+     "fasit": "Reinen",
+     "svar": "Reinen. Hunnene beholder geviret gjennom vinteren, mens hannene feller sitt etter brunsten om høsten. Julenissens reinsdyr med gevir i desember er derfor trolig hunner."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hvilken nordisk hovedstad arrangerte sommer-OL i 1952, samme år som Oslo hadde vinterlekene?",
+     "fasit": "Helsinki",
+     "svar": "Helsinki. Den tsjekkiske løperen Emil Zátopek vant 5000 meter, 10 000 meter og maraton under lekene, en bragd ingen har gjentatt."
+    },
+    {
+     "tema": "Astronomi",
+     "sporsmal": "Hva kalles punktet i en planets bane der den er nærmest sola?",
+     "fasit": "Perihel",
+     "svar": "Perihel. Det motsatte punktet kalles aphel. Jorda er faktisk nærmest sola i begynnelsen av januar, midt i den nordlige vinteren."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva heter den indonesiske risretten der navnet rett og slett betyr «stekt ris»?",
+     "fasit": "Nasi goreng",
+     "svar": "Nasi goreng. Retten serveres ofte med et speilegg på toppen, og regnes som en av Indonesias nasjonalretter."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Hvilken fransk romantiker malte «Friheten leder folket», med en kvinne som bærer trikoloren over en barrikade?",
+     "fasit": "Eugène Delacroix",
+     "svar": "Eugène Delacroix. Maleriet viser julirevolusjonen i 1830 og henger i Louvre. Kvinnen, Marianne, har blitt et symbol på den franske republikken."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Ukraina angrep i helgen, for andre gang på tre dager, broen som forbinder Russland med Krim-halvøya. Over hvilket sund går broen?",
+     "fasit": "Kertsjstredet",
+     "svar": "Kertsjstredet. Broen åpnet i 2018 og er rundt 19 kilometer lang. Ifølge AP stanset angrepet søndag all gjenværende trafikk over broen."
+    },
+    {
+     "tema": "Teknologi",
+     "sporsmal": "Hva står forkortelsen CPU for, om den sentrale brikken i en datamaskin?",
+     "fasit": "Central Processing Unit",
+     "svar": "Central Processing Unit. På norsk kalles den prosessor. Den utfører instruksjonene i programmene, mens minne og lagring holder på dataene."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 1092
+ "antall_sporsmal": 1106
 }
