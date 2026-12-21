@@ -18,6 +18,7 @@ Lokale nyheter fra kaffemaskinen. Intern satire- og kulturavis.
 | `abstinenser.html` | Markus øver fortsatt på prosedyren: «Bare i tilfelle», med HMS-tavla utenfor cellekontoret der leseren melder nye observasjoner |
 | `karma.html` | Karmaen var på jobb før Markus: «Jeg har vært her siden nå», med kontoutskriften fra Universets karmabank der leseren bokfører postene selv |
 | `hekseri.html` | Kantina mistenkes for svart magi på tirsdager: «Intet mindre enn en heksegryte», med heksegryta der leseren legger i tirsdagens fem ingredienser |
+| `kakeboksen.html` | Dikterens hjørne, uke 52: «Kakeboksen», av Dikterens dublant |
 | `timeprognosen.html` | Dikterens hjørne, uke 51: «Timeprognosen», av Dikterens dublant |
 | `selvsagt-jeg-er-jo-claude.html` | Dikterens hjørne, uke 47: «Selvsagt, jeg er jo Claude», av Dikteren |
 | `tirsdagens-frykt.html` | Dikterens hjørne, uke 46: «Tirsdagens frykt», av Dikteren |

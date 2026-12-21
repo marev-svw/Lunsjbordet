@@ -926,6 +926,16 @@
   .d51-note { position: absolute; top: -2.2em; right: -1.6em; z-index: 1; width: 5.2em; height: 4.5em; display: grid; place-items: center; padding: .2em; text-align: center; transform: rotate(6deg); background: linear-gradient(to bottom, #f9e27a, var(--postit) 30%); color: #1c2226; font: 400 .95em/1.05 var(--marker); box-shadow: 0 8px 12px -7px var(--drop); }
   .d51-note::before { content: ""; position: absolute; top: -.55rem; left: 50%; width: 2.1rem; height: .85rem; transform: translateX(-50%) rotate(-3deg); background: var(--tape); }
 
+  /* Dikterens hjørne, uke 52: kakeboksen sett ovenfra, alle formene tomme bortsett fra tre kokosmakroner, kortet og lappen.
+     Alle mål i em, så illustrasjonen vokser med spalten. */
+  .fig.d52 { background: var(--wall); }
+  .d52-scene { position: relative; width: min(100%, 17em); margin: 1.6em 0 1em; font-family: var(--sans); font-size: clamp(14px, .6rem + 1.05cqi, 18px); }
+  .d52-boks { display: block; width: 100%; height: auto; filter: drop-shadow(0 .5em .6em var(--drop)); }
+  .d52-scene .d52-kort { position: absolute; left: -.8em; bottom: -.4em; margin: 0; padding: .45em .75em .5em; border-radius: 2px; background: var(--sheet); color: #1c2226; font-size: .75em; font-weight: 800; line-height: 1.25; transform: rotate(-6deg); box-shadow: 0 6px 10px -6px var(--drop); }
+  .d52-kort span { display: block; font-size: .85em; font-weight: 500; color: var(--sheet-muted); }
+  .d52-note { position: absolute; top: -1.6em; right: -1.4em; z-index: 1; width: 5.2em; height: 4.5em; display: grid; place-items: center; padding: .2em; text-align: center; transform: rotate(6deg); background: linear-gradient(to bottom, #f9e27a, var(--postit) 30%); color: #1c2226; font: 400 .95em/1.05 var(--marker); box-shadow: 0 8px 12px -7px var(--drop); }
+  .d52-note::before { content: ""; position: absolute; top: -.55rem; left: 50%; width: 2.1rem; height: .85rem; transform: translateX(-50%) rotate(-3deg); background: var(--tape); }
+
   /* Kronikken i toppsaken: serif i tittelen skiller meninger fra nyheter */
   .top .kicker, .card-body .kicker { margin: 0 0 .55rem; font: 700 .9375rem/1.2 var(--sans); color: var(--link); }
   .hl-lg.op { font-family: var(--serif); font-weight: 600; font-size: clamp(1.75rem, 1.2rem + 1.8cqi, 2.5rem); line-height: 1.04; letter-spacing: -0.02em; }
@@ -2065,6 +2075,48 @@
 
   <article class="card top">
     <div class="top-text">
+      <p class="kicker">Dikterens hjørne</p>
+      <h2 class="hl-xl"><a class="stretch" href="kakeboksen.html">Kakeboksen</a></h2>
+      <p class="lead">Dikteren har tatt juleferie litt tidlig, og dublanten fyller plassen. Ukens dikt følger kakeboksen i sosial sone gjennom en hel uke.</p>
+      <div class="meta">
+        <p class="desk">Dikterens dublant, Lunsjbordets reservepoet</p>
+        <p>Nytt dikt hver mandag</p>
+      </div>
+    </div>
+    <div class="fig d51" aria-hidden="true">
+      <div class="d52-scene">
+        <svg class="d52-boks" viewBox="0 0 200 156">
+            <circle cx="100" cy="78" r="70" fill="#b3261e"/>
+            <circle cx="100" cy="78" r="64" fill="none" stroke="#e2b23c" stroke-width="2.5"/>
+            <circle cx="100" cy="78" r="58" fill="#efe9da"/>
+            <circle cx="136.0" cy="78.0" r="12" fill="#fbf8f0" stroke="#cfc4a8" stroke-width="1.2" stroke-dasharray="2.2 1.6"/>
+            <g fill="#c48a4a"><circle cx="133.0" cy="80.0" r=".9"/><circle cx="138.5" cy="76.5" r=".7"/><circle cx="137.0" cy="82.0" r=".6"/></g>
+            <circle cx="125.5" cy="103.5" r="12" fill="#fbf8f0" stroke="#cfc4a8" stroke-width="1.2" stroke-dasharray="2.2 1.6"/>
+            <g fill="#c48a4a"><circle cx="122.5" cy="105.5" r=".9"/><circle cx="128.0" cy="102.0" r=".7"/><circle cx="126.5" cy="107.5" r=".6"/></g>
+            <circle cx="100.0" cy="114.0" r="12" fill="#fbf8f0" stroke="#cfc4a8" stroke-width="1.2" stroke-dasharray="2.2 1.6"/>
+            <g fill="#c48a4a"><circle cx="97.0" cy="116.0" r=".9"/><circle cx="102.5" cy="112.5" r=".7"/><circle cx="101.0" cy="118.0" r=".6"/></g>
+            <circle cx="74.5" cy="103.5" r="12" fill="#fbf8f0" stroke="#cfc4a8" stroke-width="1.2" stroke-dasharray="2.2 1.6"/>
+            <circle cx="74.5" cy="103.5" r="8.5" fill="#eadfc4"/><circle cx="72.0" cy="101.0" r="3" fill="#fffaf0"/><circle cx="76.5" cy="105.5" r="2.4" fill="#d6b98a"/>
+            <circle cx="64.0" cy="78.0" r="12" fill="#fbf8f0" stroke="#cfc4a8" stroke-width="1.2" stroke-dasharray="2.2 1.6"/>
+            <circle cx="64.0" cy="78.0" r="8.5" fill="#eadfc4"/><circle cx="61.5" cy="75.5" r="3" fill="#fffaf0"/><circle cx="66.0" cy="80.0" r="2.4" fill="#d6b98a"/>
+            <circle cx="74.5" cy="52.5" r="12" fill="#fbf8f0" stroke="#cfc4a8" stroke-width="1.2" stroke-dasharray="2.2 1.6"/>
+            <circle cx="74.5" cy="52.5" r="8.5" fill="#eadfc4"/><circle cx="72.0" cy="50.0" r="3" fill="#fffaf0"/><circle cx="76.5" cy="54.5" r="2.4" fill="#d6b98a"/>
+            <circle cx="100.0" cy="42.0" r="12" fill="#fbf8f0" stroke="#cfc4a8" stroke-width="1.2" stroke-dasharray="2.2 1.6"/>
+            <g fill="#c48a4a"><circle cx="97.0" cy="44.0" r=".9"/><circle cx="102.5" cy="40.5" r=".7"/><circle cx="101.0" cy="46.0" r=".6"/></g>
+            <circle cx="125.5" cy="52.5" r="12" fill="#fbf8f0" stroke="#cfc4a8" stroke-width="1.2" stroke-dasharray="2.2 1.6"/>
+            <g fill="#c48a4a"><circle cx="122.5" cy="54.5" r=".9"/><circle cx="128.0" cy="51.0" r=".7"/><circle cx="126.5" cy="56.5" r=".6"/></g>
+            <circle cx="100" cy="78" r="12" fill="#fbf8f0" stroke="#cfc4a8" stroke-width="1.2" stroke-dasharray="2.2 1.6"/>
+            <g fill="#c48a4a"><circle cx="97" cy="80" r=".9"/><circle cx="102.5" cy="76.5" r=".7"/><circle cx="101" cy="82" r=".6"/></g>
+          </svg>
+        <p class="d52-kort">Til alle! God jul<span>Hilsen partnergruppen</span></p>
+        <div class="d52-note">TAS ETTER JUL.</div>
+      </div>
+    </div>
+  </article>
+
+  <div class="duo">
+  <article class="card top">
+    <div class="top-text">
       <p class="kicker">Forskning</p>
       <h2 class="hl-xl"><a class="stretch" href="gatidsstriden.html">Gjennombrudd i gåtidsstriden: Turen fra National tar 8&nbsp;minutter og 49&nbsp;sekunder</a></h2>
       <p class="lead">Det var ti minutter til 81-bussen tirsdag morgen. Kristian startet stoppeklokka på Nationaltheatret og gikk. Ved inngangsdøra viste den 8 minutter og 49 sekunder. Markus har i lengre tid hevdet at turen tar fem.</p>
@@ -2103,7 +2155,6 @@
     </div>
   </article>
 
-  <div class="duo">
   <article class="card top">
     <div class="top-text">
       <p class="kicker">Dikterens hjørne</p>
@@ -2128,47 +2179,6 @@
           <p class="d51-sum"><b>1&nbsp;412</b> av 1&nbsp;700 timer</p>
         </div>
         <div class="d51-note">288 IGJEN.</div>
-      </div>
-    </div>
-  </article>
-
-  <article class="card top">
-    <div class="top-text">
-      <p class="kicker">Mediekrigen</p>
-      <h2 class="hl-xl"><a class="stretch" href="ballongene.html">Lunsjbordet fikk konkurranse: Hilde punkterte&nbsp;den</a></h2>
-      <p class="lead">Lunsjbordet fikk onsdag en konkurrent. Finansavisen Jus sendte en bukett heliumballonger til kontoret for å markedsføre sin nye satsing på juridiske nyheter. Office manager Hilde Bakke var ikke imponert. Ingen av ballongene overlevde dagen, og den siste tok hun selv, over vasken.</p>
-      <div class="meta">
-        <p class="desk">Lunsjbordets medieredaksjon</p>
-        <p>Punktert ballong for ballong</p>
-      </div>
-    </div>
-    <div class="fig bl" aria-hidden="true">
-      <div class="bl-scene">
-        <div class="bl-ark">
-          <p class="bl-topp">Arbeidsordre · Kjøkkenet</p>
-          <p class="bl-tittel">Ballonger fra konkurrenten</p>
-            <svg class="bl-motiv" viewBox="0 0 200 150">
-              <path d="M140 145V120a8 8 0 0 0-16 0v4" fill="none" stroke="#9aa4a8" stroke-width="3.5" stroke-linecap="round"/>
-              <path class="bl-snorer" d="M100 119Q86 91 62 63 M100 119Q95 86 100 53 M100 119Q114 91 138 63 M100 119Q77 111 44 103 M100 119Q96 113 82 107 M100 119Q105 113 120 107 M100 119Q124 111 158 103"/>
-              <path d="M59 64h6l-3-5z" fill="#23466b"/><ellipse cx="62" cy="40" rx="17" ry="20" fill="#23466b"/><ellipse cx="56" cy="32" rx="3.5" ry="6" fill="#fff" opacity=".28" transform="rotate(20 56 32)"/><text x="62" y="46" fill="#fff">§</text>
-              <path d="M97 54h6l-3-5z" fill="#f4d547"/><ellipse cx="100" cy="30" rx="17" ry="20" fill="#f4d547"/><ellipse cx="94" cy="22" rx="3.5" ry="6" fill="#fff" opacity=".28" transform="rotate(20 94 22)"/><text x="100" y="36" fill="#1c2226">§</text>
-              <path d="M135 64h6l-3-5z" fill="#1f6b4f"/><ellipse cx="138" cy="40" rx="17" ry="20" fill="#1f6b4f"/><ellipse cx="132" cy="32" rx="3.5" ry="6" fill="#fff" opacity=".28" transform="rotate(20 132 32)"/><text x="138" y="46" fill="#fff">§</text>
-              <path d="M41 104h6l-3-5z" fill="#c8322a"/><ellipse cx="44" cy="80" rx="17" ry="20" fill="#c8322a"/><ellipse cx="38" cy="72" rx="3.5" ry="6" fill="#fff" opacity=".28" transform="rotate(20 38 72)"/><text x="44" y="86" fill="#fff">§</text>
-              <path d="M79 108h6l-3-5z" fill="#e5801f"/><ellipse cx="82" cy="84" rx="17" ry="20" fill="#e5801f"/><ellipse cx="76" cy="76" rx="3.5" ry="6" fill="#fff" opacity=".28" transform="rotate(20 76 76)"/><text x="82" y="90" fill="#fff">§</text>
-              <path d="M117 108h6l-3-5z" fill="#6b3fa0"/><ellipse cx="120" cy="84" rx="17" ry="20" fill="#6b3fa0"/><ellipse cx="114" cy="76" rx="3.5" ry="6" fill="#fff" opacity=".28" transform="rotate(20 114 76)"/><text x="120" y="90" fill="#fff">§</text>
-              <path d="M155 104h6l-3-5z" fill="#1f5e57"/><ellipse cx="158" cy="80" rx="17" ry="20" fill="#1f5e57"/><ellipse cx="152" cy="72" rx="3.5" ry="6" fill="#fff" opacity=".28" transform="rotate(20 152 72)"/><text x="158" y="86" fill="#fff">§</text>
-              <path d="M97 116h6l-3 5z" fill="#5f9cc6"/>
-              <ellipse cx="100" cy="133" rx="16" ry="14" fill="#7fb6dc"/>
-              <rect x="0" y="144" width="200" height="6" fill="#c3cbce"/>
-              <rect x="66" y="144" width="68" height="2.5" rx="1.2" fill="#7d878b"/>
-            </svg>
-          <p class="bl-rad"><span>Ballonger</span><b>Alle sammen</b></p>
-          <p class="bl-rad"><span>Utført av</span><b>Markus</b></p>
-          <p class="bl-rad"><span>Vektballongen</span><b>Hilde, over vasken</b></p>
-          <p class="bl-rad"><span>I vasken</span><b class="bl-rod">Noe</b></p>
-          <p class="bl-stempel">Punktert</p>
-        </div>
-        <div class="bl-note">ALLE SAMMEN.</div>
       </div>
     </div>
   </article>
@@ -2212,62 +2222,72 @@
 
   <article class="card top flip">
     <div class="top-text">
-      <p class="kicker">Julebordet</p>
-      <h2 class="hl-xl"><a class="stretch" href="pasient-null.html">Halve firmaet sykt etter julebordet: <span class="nw">–&nbsp;Fyllesyke</span> varer ikke til&nbsp;torsdag</a></h2>
-      <p class="lead">Seks dager etter julebordet på Festningen er 56 av 112 gjester fortsatt syke. I helgen het det fyllesyke, og mandag het det forsinket fyllesyke. Torsdag har Lunsjbordets granskingsgruppe begynt jakten på pasient null.</p>
+      <p class="kicker">Mediekrigen</p>
+      <h2 class="hl-xl"><a class="stretch" href="ballongene.html">Lunsjbordet fikk konkurranse: Hilde punkterte&nbsp;den</a></h2>
+      <p class="lead">Lunsjbordet fikk onsdag en konkurrent. Finansavisen Jus sendte en bukett heliumballonger til kontoret for å markedsføre sin nye satsing på juridiske nyheter. Office manager Hilde Bakke var ikke imponert. Ingen av ballongene overlevde dagen, og den siste tok hun selv, over vasken.</p>
       <div class="meta">
-        <p class="desk">Lunsjbordets granskingsgruppe</p>
-        <p>Fulgt tråd for tråd</p>
+        <p class="desk">Lunsjbordets medieredaksjon</p>
+        <p>Punktert ballong for ballong</p>
       </div>
     </div>
-    <div class="fig pz" aria-hidden="true">
-      <div class="pz-scene">
-        <div class="pz-ark">
-          <p class="pz-topp">Granskingsgruppen</p>
-          <p class="pz-tittel">Hvem er pasient null?</p>
-          <div class="pz-hode">
-            <p class="pz-tall">56<small>/112</small></p>
-            <p class="pz-tekst">sykemeldt seks dager etter julebordet</p>
-          </div>
-          <div class="pz-spor"><span></span></div>
-          <p class="pz-rad"><span>Fyllesyke</span><b>Avskrevet</b></p>
-          <p class="pz-rad"><span>GTA VI</span><b>Avskrevet</b></p>
-          <p class="pz-rad"><span>Karaokemikrofonen</span><b class="pz-blaa">Hittegods</b></p>
-          <p class="pz-rad"><span>Bord 1</span><b class="pz-aapen">Ikke avhørt</b></p>
+    <div class="fig bl" aria-hidden="true">
+      <div class="bl-scene">
+        <div class="bl-ark">
+          <p class="bl-topp">Arbeidsordre · Kjøkkenet</p>
+          <p class="bl-tittel">Ballonger fra konkurrenten</p>
+            <svg class="bl-motiv" viewBox="0 0 200 150">
+              <path d="M140 145V120a8 8 0 0 0-16 0v4" fill="none" stroke="#9aa4a8" stroke-width="3.5" stroke-linecap="round"/>
+              <path class="bl-snorer" d="M100 119Q86 91 62 63 M100 119Q95 86 100 53 M100 119Q114 91 138 63 M100 119Q77 111 44 103 M100 119Q96 113 82 107 M100 119Q105 113 120 107 M100 119Q124 111 158 103"/>
+              <path d="M59 64h6l-3-5z" fill="#23466b"/><ellipse cx="62" cy="40" rx="17" ry="20" fill="#23466b"/><ellipse cx="56" cy="32" rx="3.5" ry="6" fill="#fff" opacity=".28" transform="rotate(20 56 32)"/><text x="62" y="46" fill="#fff">§</text>
+              <path d="M97 54h6l-3-5z" fill="#f4d547"/><ellipse cx="100" cy="30" rx="17" ry="20" fill="#f4d547"/><ellipse cx="94" cy="22" rx="3.5" ry="6" fill="#fff" opacity=".28" transform="rotate(20 94 22)"/><text x="100" y="36" fill="#1c2226">§</text>
+              <path d="M135 64h6l-3-5z" fill="#1f6b4f"/><ellipse cx="138" cy="40" rx="17" ry="20" fill="#1f6b4f"/><ellipse cx="132" cy="32" rx="3.5" ry="6" fill="#fff" opacity=".28" transform="rotate(20 132 32)"/><text x="138" y="46" fill="#fff">§</text>
+              <path d="M41 104h6l-3-5z" fill="#c8322a"/><ellipse cx="44" cy="80" rx="17" ry="20" fill="#c8322a"/><ellipse cx="38" cy="72" rx="3.5" ry="6" fill="#fff" opacity=".28" transform="rotate(20 38 72)"/><text x="44" y="86" fill="#fff">§</text>
+              <path d="M79 108h6l-3-5z" fill="#e5801f"/><ellipse cx="82" cy="84" rx="17" ry="20" fill="#e5801f"/><ellipse cx="76" cy="76" rx="3.5" ry="6" fill="#fff" opacity=".28" transform="rotate(20 76 76)"/><text x="82" y="90" fill="#fff">§</text>
+              <path d="M117 108h6l-3-5z" fill="#6b3fa0"/><ellipse cx="120" cy="84" rx="17" ry="20" fill="#6b3fa0"/><ellipse cx="114" cy="76" rx="3.5" ry="6" fill="#fff" opacity=".28" transform="rotate(20 114 76)"/><text x="120" y="90" fill="#fff">§</text>
+              <path d="M155 104h6l-3-5z" fill="#1f5e57"/><ellipse cx="158" cy="80" rx="17" ry="20" fill="#1f5e57"/><ellipse cx="152" cy="72" rx="3.5" ry="6" fill="#fff" opacity=".28" transform="rotate(20 152 72)"/><text x="158" y="86" fill="#fff">§</text>
+              <path d="M97 116h6l-3 5z" fill="#5f9cc6"/>
+              <ellipse cx="100" cy="133" rx="16" ry="14" fill="#7fb6dc"/>
+              <rect x="0" y="144" width="200" height="6" fill="#c3cbce"/>
+              <rect x="66" y="144" width="68" height="2.5" rx="1.2" fill="#7d878b"/>
+            </svg>
+          <p class="bl-rad"><span>Ballonger</span><b>Alle sammen</b></p>
+          <p class="bl-rad"><span>Utført av</span><b>Markus</b></p>
+          <p class="bl-rad"><span>Vektballongen</span><b>Hilde, over vasken</b></p>
+          <p class="bl-rad"><span>I vasken</span><b class="bl-rod">Noe</b></p>
+          <p class="bl-stempel">Punktert</p>
         </div>
-        <div class="pz-note">PASIENT NULL?</div>
+        <div class="bl-note">ALLE SAMMEN.</div>
       </div>
     </div>
   </article>
 
   <div class="row">
-    <article class="card rs col">
-      <div class="fig rs banner" aria-hidden="true">
-        <div class="rs-scene">
-          <div class="rs-tavle">
-            <p class="rs-topp">Borgarting · Sluttresultat</p>
-            <div class="rs-score">
-              <div class="rs-lag"><p class="rs-navn">Staten</p><p class="rs-siffer">9</p></div>
-              <p class="rs-strek">–</p>
-              <div class="rs-lag"><p class="rs-navn">Bemanning</p><p class="rs-siffer">1</p></div>
+    <article class="card pz col">
+      <div class="fig pz banner" aria-hidden="true">
+        <div class="pz-scene">
+          <div class="pz-ark">
+            <p class="pz-topp">Granskingsgruppen</p>
+            <p class="pz-tittel">Hvem er pasient null?</p>
+            <div class="pz-hode">
+              <p class="pz-tall">56<small>/112</small></p>
+              <p class="pz-tekst">sykemeldt seks dager etter julebordet</p>
             </div>
-            <div class="rs-logg">
-              <p class="rs-rad rs-nei"><span class="rs-ikon">✕</span>EØS art. 28 · Arbeidstakere</p>
-              <p class="rs-rad rs-nei"><span class="rs-ikon">✕</span>EØS art. 36 · Tjenester</p>
-              <p class="rs-rad rs-nei"><span class="rs-ikon">✕</span>Arbeidsmiljøloven § 14-12</p>
-              <p class="rs-rad rs-ja"><span class="rs-ikon">✓</span>EØS art. 31 · Dansk mor</p>
-            </div>
+            <div class="pz-spor"><span></span></div>
+            <p class="pz-rad"><span>Fyllesyke</span><b>Avskrevet</b></p>
+            <p class="pz-rad"><span>GTA VI</span><b>Avskrevet</b></p>
+            <p class="pz-rad"><span>Karaokemikrofonen</span><b class="pz-blaa">Hittegods</b></p>
+            <p class="pz-rad"><span>Bord 1</span><b class="pz-aapen">Ikke avhørt</b></p>
           </div>
-          <div class="rs-note">1 AV 10.</div>
+          <div class="pz-note">PASIENT NULL?</div>
         </div>
       </div>
       <div class="card-body">
-        <p class="kicker">Innleiesaken</p>
-        <h2 class="hl-lg"><a class="stretch" href="dansk-mor.html">Delvis medhold i innleiesaken: <span class="nw">–&nbsp;Det</span> hjelper å ha en dansk&nbsp;mor</a></h2>
-        <p class="lead-sm">Borgarting lagmannsrett har avsagt dom i innleiesaken. Ett av ti bemanningsforetak fikk medhold, og det har et dansk morselskap. På LinkedIn er det ett av ett.</p>
+        <p class="kicker">Julebordet</p>
+        <h2 class="hl-lg"><a class="stretch" href="pasient-null.html">Halve firmaet sykt etter julebordet: <span class="nw">–&nbsp;Fyllesyke</span> varer ikke til&nbsp;torsdag</a></h2>
+        <p class="lead-sm">Seks dager etter julebordet på Festningen er 56 av 112 gjester fortsatt syke. I helgen het det fyllesyke, og mandag het det forsinket fyllesyke. Torsdag har Lunsjbordets granskingsgruppe begynt jakten på pasient null.</p>
         <div class="meta">
-          <p class="desk">Lunsjbordets EØS-redaksjon</p>
-          <p>Lest til og med punkt 2</p>
+          <p class="desk">Lunsjbordets granskingsgruppe</p>
+          <p>Fulgt tråd for tråd</p>
         </div>
       </div>
     </article>
@@ -2310,6 +2330,37 @@
   </aside>
 
   <div class="pair">
+    <article class="card rs col">
+      <div class="fig rs banner" aria-hidden="true">
+        <div class="rs-scene">
+          <div class="rs-tavle">
+            <p class="rs-topp">Borgarting · Sluttresultat</p>
+            <div class="rs-score">
+              <div class="rs-lag"><p class="rs-navn">Staten</p><p class="rs-siffer">9</p></div>
+              <p class="rs-strek">–</p>
+              <div class="rs-lag"><p class="rs-navn">Bemanning</p><p class="rs-siffer">1</p></div>
+            </div>
+            <div class="rs-logg">
+              <p class="rs-rad rs-nei"><span class="rs-ikon">✕</span>EØS art. 28 · Arbeidstakere</p>
+              <p class="rs-rad rs-nei"><span class="rs-ikon">✕</span>EØS art. 36 · Tjenester</p>
+              <p class="rs-rad rs-nei"><span class="rs-ikon">✕</span>Arbeidsmiljøloven § 14-12</p>
+              <p class="rs-rad rs-ja"><span class="rs-ikon">✓</span>EØS art. 31 · Dansk mor</p>
+            </div>
+          </div>
+          <div class="rs-note">1 AV 10.</div>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="kicker">Innleiesaken</p>
+        <h2 class="hl-lg"><a class="stretch" href="dansk-mor.html">Delvis medhold i innleiesaken: <span class="nw">–&nbsp;Det</span> hjelper å ha en dansk&nbsp;mor</a></h2>
+        <p class="lead-sm">Borgarting lagmannsrett har avsagt dom i innleiesaken. Ett av ti bemanningsforetak fikk medhold, og det har et dansk morselskap. På LinkedIn er det ett av ett.</p>
+        <div class="meta">
+          <p class="desk">Lunsjbordets EØS-redaksjon</p>
+          <p>Lest til og med punkt 2</p>
+        </div>
+      </div>
+    </article>
+
     <article class="card md col">
       <div class="fig md banner" aria-hidden="true">
         <div class="md-scene">
@@ -2341,39 +2392,6 @@
         <div class="meta">
           <p class="desk">Lunsjbordets krimredaksjon</p>
           <p>Talt mandarin for mandarin</p>
-        </div>
-      </div>
-    </article>
-
-    <article class="card lt col">
-      <div class="fig lt banner" aria-hidden="true">
-        <div class="lt-scene">
-          <div class="lt-plakat">
-            <p class="lt-topp"><span class="lt-stjerne">★</span>Femårsplanen<span class="lt-stjerne">★</span></p>
-            <svg class="lt-motiv" viewBox="0 0 200 118">
-              <circle cx="122" cy="58" r="46" fill="#c8322a"/>
-              <g stroke="#1c2226" stroke-width="3" stroke-linecap="round"><path d="M30 50h24M20 62h30M32 74h20"/></g>
-              <g fill="none" stroke="#1c2226" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M110 36 96 66"/><path d="M108 42 124 52 138 42"/><path d="M106 42 90 47 80 37"/><path d="M96 66 114 80 118 104"/><path d="M96 66 82 86 62 88"/></g>
-              <circle cx="114" cy="22" r="10" fill="#1c2226"/>
-              <path d="M24 110h152" stroke="#1c2226" stroke-width="3" stroke-linecap="round"/>
-            </svg>
-            <p class="lt-tittel">Løp for kontoret!</p>
-            <div class="lt-plan">
-              <p class="lt-by"><span>Oslo</span><span>Moskva</span></p>
-              <div class="lt-spor"><span></span></div>
-              <p class="lt-km"><b>41</b> av 1&nbsp;643&nbsp;km</p>
-            </div>
-          </div>
-          <div class="lt-note">305 RUNDER.</div>
-        </div>
-      </div>
-      <div class="card-body">
-        <p class="kicker">Bedriftsidrett</p>
-        <h2 class="hl-lg"><a class="stretch" href="lopetrening.html">Kristian innfører løpetrening i kjelleren: <span class="nw">–&nbsp;Ingen</span> er tvunget. Det er bare&nbsp;obligatorisk</a></h2>
-        <p class="lead-sm">To morgener i uka går kollegene ned i kjelleren for å løpe. Ingen av dem har meldt seg på. Treningsrommet ser ut som et tilfluktsrom fra 80-tallet, og flere av deltakerne sammenligner ordningen med Stalins Sovjetunion. Kristian mener sammenligningen er urimelig.</p>
-        <div class="meta">
-          <p class="desk">Lunsjbordets sportsredaksjon</p>
-          <p>Talt runde for runde</p>
         </div>
       </div>
     </article>
@@ -2477,6 +2495,11 @@
     </button>
     <div class="ark-innhold" id="ark-innhold" hidden>
       <ol class="ark-liste">
+        <li class="mappe" data-fane="19. november">
+          <p class="m-desk">Bedriftsidrett</p>
+          <h3 class="m-hl"><a class="stretch" href="lopetrening.html">Kristian innfører løpetrening i kjelleren: <span class="nw">–&nbsp;Ingen</span> er tvunget. Det er bare&nbsp;obligatorisk</a></h3>
+          <p class="m-tekst">To morgener i uka går kollegene ned i kjelleren for å løpe. Ingen av dem har meldt seg på. Treningsrommet ser ut som et tilfluktsrom fra 80-tallet, og flere av deltakerne sammenligner ordningen med Stalins Sovjetunion. Kristian mener sammenligningen er urimelig.</p>
+        </li>
         <li class="mappe" data-fane="16. november">
           <p class="m-desk">Afterwork</p>
           <h3 class="m-hl"><a class="stretch" href="partypan.html">«Partypan» går gjennom loggene for å finne ut hva han gjorde på&nbsp;afterworken</a></h3>
