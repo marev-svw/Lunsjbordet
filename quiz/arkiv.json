@@ -7015,7 +7015,96 @@
      "svar": "Central Processing Unit. På norsk kalles den prosessor. Den utfører instruksjonene i programmene, mens minne og lagring holder på dataene."
     }
    ]
+  },
+  {
+   "dato": "2026-12-22",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Arbeiderpartiets stortingsrepresentant fra Oppland, tidligere ordfører i Nord-Fron, ble mandag utnevnt til ny landbruks- og matminister etter Nils Kristen Sandtrøen. Hva heter han?",
+     "fasit": "Rune Støstad",
+     "svar": "Rune Støstad. Han har ledet næringskomiteen på Stortinget siden 2025. Statsminister Jonas Gahr Støre kalte skiftet «veldig planlagt og omforent»."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hva heter det berømte fjellpasset mellom Afghanistan og Pakistan, som i århundrer har vært en viktig rute for både handel og invasjonshærer?",
+     "fasit": "Khyberpasset",
+     "svar": "Khyberpasset. Passet går gjennom Hindukush-fjellene. Både Aleksander den stores hær og britiske kolonistyrker har tatt seg gjennom det."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hva het kongen av Makedonia som var far til Aleksander den store?",
+     "fasit": "Filip II",
+     "svar": "Filip II. Han gjorde Makedonia til stormakt og la planene for felttoget mot Persia. Han ble drept i 336 f.Kr., og sønnen overtok bare 20 år gammel."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken italiensk komponist skrev operaene «Tosca», «La Bohème» og «Madama Butterfly»?",
+     "fasit": "Giacomo Puccini",
+     "svar": "Giacomo Puccini. Hans siste opera, «Turandot», var uferdig da han døde i 1924. Den inneholder arien «Nessun dorma»."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Romanen «Fedre og sønner» fra 1862 gjorde ordet «nihilist» kjent. Hvilken russisk forfatter skrev den?",
+     "fasit": "Ivan Turgenjev",
+     "svar": "Ivan Turgenjev. Hovedpersonen Bazarov avviser alle autoriteter. Turgenjev bodde store deler av livet i Frankrike og Tyskland."
+    },
+    {
+     "tema": "Medisin",
+     "sporsmal": "Hvilken gresk lege fra antikken regnes som legekunstens far, og har gitt navn til legeløftet?",
+     "fasit": "Hippokrates",
+     "svar": "Hippokrates. Han levde på øya Kos rundt 400 f.Kr. Han mente sykdom hadde naturlige årsaker, ikke at den var straff fra gudene."
+    },
+    {
+     "tema": "Matematikk",
+     "sporsmal": "Hva kalles en vinkel som er større enn 90 grader, men mindre enn 180 grader?",
+     "fasit": "En stump vinkel",
+     "svar": "En stump vinkel. En vinkel under 90 grader kalles spiss, og en på nøyaktig 90 grader kalles rett."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken britisk regissør laget filmene «Lawrence of Arabia» og «Broen over Kwai»?",
+     "fasit": "David Lean",
+     "svar": "David Lean. Begge filmene vant Oscar for beste film. «Lawrence of Arabia» varer i nesten fire timer, med pause."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hvilken norsk skøyteløper vant tre gullmedaljer, alle på verdensrekordtid, i OL på Lillehammer i 1994?",
+     "fasit": "Johann Olav Koss",
+     "svar": "Johann Olav Koss. Han vant 1500, 5000 og 10 000 meter. Han ga bort mye av premiepengene og grunnla senere organisasjonen Right To Play."
+    },
+    {
+     "tema": "Romfart",
+     "sporsmal": "Hva het den sovjetiske kosmonauten som i 1963 ble den første kvinnen i verdensrommet?",
+     "fasit": "Valentina Teresjkova",
+     "svar": "Valentina Teresjkova. Hun gikk 48 ganger rundt jorda i romkapselen Vostok 6. Kallesignalet hennes var «Tsjajka», som betyr måke."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva heter den franske sausen av eggeplommer, smør og sitronsaft som hører med på egg Benedict?",
+     "fasit": "Hollandaisesaus",
+     "svar": "Hollandaisesaus. Den regnes som en av det franske kjøkkenets fem «modersauser». Tilsetter man estragon og sjalottløk, får man bearnaise."
+    },
+    {
+     "tema": "Arkitektur",
+     "sporsmal": "Hva heter det romerske tempelet i Roma som fortsatt har verdens største kuppel av uarmert betong?",
+     "fasit": "Pantheon",
+     "svar": "Pantheon. Kuppelen har en åpning på toppen, kalt oculus, på nesten ni meter i diameter. Bygget har vært i bruk som kirke siden 600-tallet."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Frankrikes president Emmanuel Macron feirer jul med franske FN-soldater på et besøk som startet mandag. I hvilket land er soldatene utplassert?",
+     "fasit": "Libanon",
+     "svar": "Libanon. Soldatene er en del av FN-styrken UNIFIL, som har mandat ut året. Macron tok til orde for et nytt flernasjonalt oppdrag sør i landet."
+    },
+    {
+     "tema": "Mytologi",
+     "sporsmal": "Hvilken norrøn gud ofret det ene øyet sitt for å få drikke av Mimes brønn og få visdom?",
+     "fasit": "Odin",
+     "svar": "Odin. Han har også to ravner, Hugin og Munin, som flyr ut over verden og kommer tilbake med nyheter. Onsdag er oppkalt etter ham."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 1106
+ "antall_sporsmal": 1120
 }
