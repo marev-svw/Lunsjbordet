@@ -7193,7 +7193,96 @@
      "svar": "Macaulay Culkin. Filmen var lenge tidenes mest innbringende komedie. Oppfølgeren kom i 1992, og da ble Kevin glemt i New York."
     }
    ]
+  },
+  {
+   "dato": "2026-12-24",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Rundt én million kunder av Obs og Obs Bygg fikk lille julaften beskjed om at navn, e-postadresser og kjøpshistorikk kan være på avveie etter et datainnbrudd hos en underleverandør. Hvilket dagligvarekonsern står bak de to kjedene?",
+     "fasit": "Coop",
+     "svar": "Coop. Innbruddet skjedde hos Yotpo, som håndterer produktanmeldelser for kjedene. Passord og betalingskort er ikke berørt, men kundene bes passe seg for svindelforsøk."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hvilken øystat i Indiahavet, øst for Madagaskar, har hovedstaden Port Louis?",
+     "fasit": "Mauritius",
+     "svar": "Mauritius. Dronten, eller dodoen, levde bare på denne øya, og var utryddet før slutten av 1600-tallet."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hva het sluppen som seilte fra Stavanger i 1825 med de første organiserte norske utvandrerne til Amerika?",
+     "fasit": "Restauration",
+     "svar": "Restauration. Skuta la ut med 52 mennesker om bord, og kom fram til New York i oktober samme år. Reisen regnes som starten på den norske utvandringen til Amerika."
+    },
+    {
+     "tema": "Kjemi",
+     "sporsmal": "Hvilken skala brukes for å måle surhetsgrad, der 7 er nøytralt og lavere tall betyr surere?",
+     "fasit": "pH-skalaen",
+     "svar": "pH-skalaen. Sitronsaft ligger rundt 2, mens vanlig såpe gjerne ligger rundt 9 til 10."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken britisk duo ga ut julelåten «Last Christmas» i 1984?",
+     "fasit": "Wham!",
+     "svar": "Wham! Duoen besto av George Michael og Andrew Ridgeley. Låten nådde ikke førsteplassen på den britiske singellista før nyttårsdag 2021."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvilken tysk forfatter skrev romanene «Buddenbrooks» og «Trolldomsfjellet»?",
+     "fasit": "Thomas Mann",
+     "svar": "Thomas Mann. «Buddenbrooks» handler om en kjøpmannsfamilie i Lübeck. «Trolldomsfjellet» foregår på et sanatorium i Davos i de sveitsiske Alpene."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hvilket havpattedyr i det nordlige Stillehavet sover flytende på ryggen, og holder ofte hverandre i potene for ikke å drive fra hverandre?",
+     "fasit": "Havoter, også kalt sjøoter",
+     "svar": "Havoter, også kalt sjøoter. Den har tettere pels enn noe annet dyr, og bruker steiner som verktøy for å knuse skjell."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken amerikansk regissør laget filmene «Edward Scissorhands» og «Beetlejuice»?",
+     "fasit": "Tim Burton",
+     "svar": "Tim Burton. Han sto også bak historien til animasjonsfilmen «The Nightmare Before Christmas» fra 1993, men den ble regissert av Henry Selick."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hvilken amerikansk golfspiller hadde kallenavnet «The Golden Bear», og vant 18 majorturneringer?",
+     "fasit": "Jack Nicklaus",
+     "svar": "Jack Nicklaus. Det er fortsatt rekord for herrer. Tiger Woods står med 15."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva heter den tradisjonelle franske julekaken som er formet og pyntet som en vedkubbe?",
+     "fasit": "Bûche de Noël",
+     "svar": "Bûche de Noël. Den lages gjerne som en rullekake med sjokoladekrem, og «barken» tegnes inn med en gaffel."
+    },
+    {
+     "tema": "Astronomi",
+     "sporsmal": "Planeten Venus får et eget kallenavn når den lyser sterkt på himmelen før soloppgang. Hva?",
+     "fasit": "Morgenstjernen",
+     "svar": "Morgenstjernen. Om kvelden kalles den aftenstjernen. Etter månen er Venus det klareste objektet på nattehimmelen."
+    },
+    {
+     "tema": "Teknologi",
+     "sporsmal": "Hva het nettleseren fra 1993 som gjorde verdensveven populær ved å vise bilder og tekst på samme side, og som ble utviklet ved University of Illinois?",
+     "fasit": "Mosaic",
+     "svar": "Mosaic. Flere av utviklerne startet året etter selskapet Netscape, som lagde nettleseren Netscape Navigator."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "FNs generalforsamling godkjente onsdag en diplomat fra Guyana som midlertidig generalsekretær fra nyttår, etter at Sikkerhetsrådet ikke ble enige om hvem som skal etterfølge António Guterres. Hva heter hun?",
+     "fasit": "Catherine Pollard",
+     "svar": "Catherine Pollard. Hun skal lede FN i to måneder, fram til 28. februar 2027. Sikkerhetsrådet har gjort det klart at hun ikke skal regnes som kandidat til jobben på fast basis."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Maleriet «Brudeferden i Hardanger» fra 1848 ble malt av to kunstnere sammen. Hans Gude malte landskapet. Hvem malte menneskene i båten?",
+     "fasit": "Adolph Tidemand",
+     "svar": "Adolph Tidemand. Begge var knyttet til kunstakademiet i Düsseldorf. Maleriet henger i Nasjonalmuseet i Oslo."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 1134
+ "antall_sporsmal": 1148
 }
