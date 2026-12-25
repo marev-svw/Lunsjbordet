@@ -7282,7 +7282,96 @@
      "svar": "Adolph Tidemand. Begge var knyttet til kunstakademiet i Düsseldorf. Maleriet henger i Nasjonalmuseet i Oslo."
     }
    ]
+  },
+  {
+   "dato": "2026-12-25",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Libyas østlige hærfører Khalifa Haftar kunngjorde torsdag, i en tale på landets uavhengighetsdag, at han overlater kommandoen over styrkene sine til en av sønnene. Hva heter sønnen?",
+     "fasit": "Saddam Haftar",
+     "svar": "Saddam Haftar. Han er utnevnt til øverstkommanderende av parlamentet i Øst-Libya. Den rivaliserende nasjonalforsamlingen i Tripoli har avvist utnevnelsen."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hvilken portugisisk øygruppe midt i Atlanterhavet har byen Ponta Delgada som største by?",
+     "fasit": "Asorene",
+     "svar": "Asorene. Øygruppen består av ni vulkanske øyer, rundt 1400 kilometer vest for fastlands-Portugal. Det kjente høytrykket som styrer været i Europa har fått navn etter den."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hva het den østerriksk-ungarske tronarvingen som ble skutt i Sarajevo sommeren 1914?",
+     "fasit": "Franz Ferdinand",
+     "svar": "Franz Ferdinand. Han og kona Sophie ble drept av Gavrilo Princip. Attentatet utløste kjeden av krigserklæringer som ble til første verdenskrig."
+    },
+    {
+     "tema": "Biologi",
+     "sporsmal": "Hva er fellesbetegnelsen på kjemiske budbringere som dopamin og serotonin, som overfører signaler mellom nerveceller?",
+     "fasit": "Nevrotransmittere, også kalt signalstoffer",
+     "svar": "Nevrotransmittere, også kalt signalstoffer. De slippes ut i den lille spalten mellom to nerveceller, synapsen. Mange legemidler mot depresjon virker ved å påvirke serotoninet."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvem var vokalist i a-ha, bandet bak «Take On Me»?",
+     "fasit": "Morten Harket",
+     "svar": "Morten Harket. Musikkvideoen, med blyanttegnet animasjon, vant seks priser under MTV Video Music Awards i 1986."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvilken britisk forfatter skrev romanen «Rebecca» fra 1938, om herregården Manderley?",
+     "fasit": "Daphne du Maurier",
+     "svar": "Daphne du Maurier. Romanen åpner med den kjente setningen «Last night I dreamt I went to Manderley again». Alfred Hitchcock filmatiserte den i 1940."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Hvilken fransk maler laget «En søndag ettermiddag på øya La Grande Jatte», bygget opp av tusenvis av små prikker?",
+     "fasit": "Georges Seurat",
+     "svar": "Georges Seurat. Teknikken kalles pointillisme. Maleriet tok rundt to år å fullføre og henger i Art Institute of Chicago."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hvilken nasjon har vunnet herrenes verdensmesterskap i ishockey flest ganger?",
+     "fasit": "Canada",
+     "svar": "Canada. Canada har 28 VM-titler. Sovjetunionen vant 22 ganger før landet gikk i oppløsning."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Den aromatiske nudelsuppen pho, ofte med oksekjøtt, stjerneanis og friske urter, kommer opprinnelig fra hvilket land?",
+     "fasit": "Vietnam",
+     "svar": "Vietnam. Suppen oppsto i nord, rundt Hanoi, tidlig på 1900-tallet. Den spises gjerne til frokost."
+    },
+    {
+     "tema": "Språk",
+     "sporsmal": "Hvilket språk har norsk lånt ordene «kiosk» og «yoghurt» fra?",
+     "fasit": "Tyrkisk",
+     "svar": "Tyrkisk. «Kiosk» kommer fra et ord for paviljong eller lysthus. Mange slike ord kom til Europa via fransk."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken fransk regissør laget filmen «Den fabelaktige Amélie fra Montmartre» fra 2001?",
+     "fasit": "Jean-Pierre Jeunet",
+     "svar": "Jean-Pierre Jeunet. Audrey Tautou spilte hovedrollen som den sjenerte servitøren. Filmen ble nominert til fem Oscar-priser."
+    },
+    {
+     "tema": "Astronomi",
+     "sporsmal": "Hvilket himmellegeme ble omklassifisert fra planet til dvergplanet av Den internasjonale astronomiske union i 2006?",
+     "fasit": "Pluto",
+     "svar": "Pluto. Den ble oppdaget i 1930 av Clyde Tombaugh. Romsonden New Horizons fløy forbi i 2015 og fant et stort hjerteformet slettelandskap."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Eiendom Norge la denne uka fram prognosen for boligmarkedet i 2027, med to prosent prisvekst på landsbasis og null i Oslo. Hvilken by venter de at får størst prisvekst?",
+     "fasit": "Tromsø",
+     "svar": "Tromsø. Organisasjonen spår en oppgang på 6,5 prosent der. Bergen følger på andreplass, med 4,5 prosent."
+    },
+    {
+     "tema": "Arkitektur",
+     "sporsmal": "Hvilken mogulkeiser lot Taj Mahal i Agra bygge til minne om kona Mumtaz Mahal?",
+     "fasit": "Shah Jahan",
+     "svar": "Shah Jahan. Byggingen tok over 20 år og var stort sett ferdig rundt 1653. Mausoleet er laget av hvit marmor med innlagte edelsteiner."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 1148
+ "antall_sporsmal": 1162
 }
