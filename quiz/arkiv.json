@@ -7371,7 +7371,96 @@
      "svar": "Shah Jahan. Byggingen tok over 20 år og var stort sett ferdig rundt 1653. Mausoleet er laget av hvit marmor med innlagte edelsteiner."
     }
    ]
+  },
+  {
+   "dato": "2026-12-26",
+   "sporsmal": [
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Mange fikk ikke betalt for julegavene da en norsk betalingsapp fikk tekniske problemer på julaften, med flere hundre feilmeldinger på Downdetector. Hvilken app var det?",
+     "fasit": "Vipps",
+     "svar": "Vipps. Selskapet sa at de jobbet på spreng med å rette feilen, og første juledag fungerte tjenesten som normalt igjen."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hva heter det smale havstykket som skiller Sicilia fra fastlands-Italia?",
+     "fasit": "Messinastredet",
+     "svar": "Messinastredet. På det smaleste er det rundt tre kilometer bredt. Planene om en bro over sundet har vært diskutert i over 50 år."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvilken mongolsk hersker, barnebarn av Djengis Khan, grunnla Yuan-dynastiet i Kina?",
+     "fasit": "Kublai Khan",
+     "svar": "Kublai Khan. Han utropte dynastiet i 1271 og gjorde byen som i dag heter Beijing til hovedstad. Marco Polo skal ha besøkt hoffet hans."
+    },
+    {
+     "tema": "Kjemi",
+     "sporsmal": "Hvilket grunnstoff, nummer 77 i periodesystemet, har fått navn etter den greske regnbuegudinnen fordi saltene har så mange farger?",
+     "fasit": "Iridium",
+     "svar": "Iridium. Det er et av de tetteste og mest korrosjonsbestandige metallene som finnes. Et lag rikt på iridium i jordskorpen knyttes til asteroiden som utryddet dinosaurene."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken russisk komponist skrev både balletten «Romeo og Julie» og det musikalske eventyret «Peter og ulven»?",
+     "fasit": "Sergej Prokofjev",
+     "svar": "Sergej Prokofjev. «Peter og ulven» fra 1936 lar hvert instrument spille en figur: fløyten er fuglen og fagotten er bestefar."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvem skrev romanen «Onkel Toms hytte» fra 1852, som fikk stor betydning for kampen mot slaveriet i USA?",
+     "fasit": "Harriet Beecher Stowe",
+     "svar": "Harriet Beecher Stowe. Boken var 1800-tallets bestselgende roman i USA, etter Bibelen. Den kom først som føljetong i en avis."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken fransk regissør står bak filmene «Léon» og «Det femte element»?",
+     "fasit": "Luc Besson",
+     "svar": "Luc Besson. «Léon» fra 1994 var Natalie Portmans første filmrolle. Hun var tolv år gammel."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hva heter Englands nasjonalstadion for fotball, som ble gjenåpnet i ny drakt i 2007?",
+     "fasit": "Wembley",
+     "svar": "Wembley. Det nye stadionet har plass til 90 000 tilskuere. Buen over taket er 133 meter høy og synes over store deler av London."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Finske kampfly skjøt 23. desember ned et ukjent flyobjekt over Midt-Finland, som hadde kommet inn fra Russland. Det beskrives som første gang finsk luftvåpen skjøt ned en inntrenger over eget land siden hvilket år?",
+     "fasit": "1944",
+     "svar": "1944. Det var mot slutten av fortsettelseskrigen mot Sovjetunionen. Myndighetene har ennå ikke slått fast om objektet var en drone eller et missil."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hvilken by i Burgund har gitt navn til en kjent fransk sennep?",
+     "fasit": "Dijon",
+     "svar": "Dijon. Den klassiske oppskriften bruker sur druesaft, verjus, eller hvitvin i stedet for eddik. Byen er også hovedstad i regionen."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hvilken insektgruppe hører marihøna til?",
+     "fasit": "Biller",
+     "svar": "Biller. Billene er den største ordenen av alle dyr, med rundt 400 000 kjente arter. Marihøna spiser bladlus og er derfor populær blant hageeiere."
+    },
+    {
+     "tema": "Språk",
+     "sporsmal": "Hva kalles stilfiguren der man bevisst underdriver ved å benekte det motsatte, som «ikke verst» om noe som er svært bra?",
+     "fasit": "Litotes",
+     "svar": "Litotes. Ordet kommer fra gresk og betyr enkelhet. Figuren er særlig populær i nordiske og britiske samtaler."
+    },
+    {
+     "tema": "Mytologi",
+     "sporsmal": "Hva heter ekornet i norrøn mytologi som løper opp og ned verdenstreet Yggdrasil med fornærmelser mellom ørnen i toppen og dragen ved roten?",
+     "fasit": "Ratatosk",
+     "svar": "Ratatosk. Dragen ved roten heter Nidhogg. Navnet på ekornet tolkes ofte som «bortetann»."
+    },
+    {
+     "tema": "Teknologi",
+     "sporsmal": "Hva kalles den minste enheten for digital informasjon, som bare kan ha én av to verdier, 0 og 1?",
+     "fasit": "Bit",
+     "svar": "Bit. Ordet er en sammentrekning av «binary digit». Åtte av dem utgjør en byte."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 1162
+ "antall_sporsmal": 1176
 }
