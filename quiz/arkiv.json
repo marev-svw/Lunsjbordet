@@ -7460,7 +7460,96 @@
      "svar": "Bit. Ordet er en sammentrekning av «binary digit». Åtte av dem utgjør en byte."
     }
    ]
+  },
+  {
+   "dato": "2026-12-27",
+   "sporsmal": [
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hva heter hovedstaden i Paraguay, som ligger ved elva med samme navn som landet?",
+     "fasit": "Asunción",
+     "svar": "Asunción. Byen ble grunnlagt av spanjolene i 1537 og er en av de eldste i Sør-Amerika. Paraguay og Bolivia er de eneste innlandsstatene på kontinentet."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hva het skipet som Charles Darwin seilte jorda rundt med på 1830-tallet?",
+     "fasit": "HMS Beagle",
+     "svar": "HMS Beagle. Reisen varte i nesten fem år, fra 1831 til 1836. Observasjonene fra blant annet Galápagosøyene la grunnlaget for evolusjonsteorien hans."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Norges U20-landslag i ishockey åpnet junior-VM i Canada andre juledag med tap 3–8 for Tsjekkia. I hvilken by spiller Norge alle gruppekampene sine?",
+     "fasit": "Edmonton",
+     "svar": "Edmonton. Kampene går i Rogers Place, hjemmebanen til NHL-laget Edmonton Oilers. Den andre vertsbyen er Red Deer, også i provinsen Alberta."
+    },
+    {
+     "tema": "Fysikk",
+     "sporsmal": "Hva kalles lysets minste enhet, den lille energipakken som elektromagnetisk stråling består av?",
+     "fasit": "Foton",
+     "svar": "Foton. Fotoner har ingen hvilemasse og beveger seg alltid med lysets hastighet i tomt rom. Ordet kommer fra gresk «phōs», som betyr lys."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken svensk popduo sto bak hitene «The Look» og «Joyride»?",
+     "fasit": "Roxette",
+     "svar": "Roxette. Duoen besto av Per Gessle og Marie Fredriksson. «The Look» gikk helt til topps på den amerikanske Billboard-listen i 1989."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvilken irsk forfatter skrev romanen om Dorian Gray, som holder seg ung mens portrettet hans eldes?",
+     "fasit": "Oscar Wilde",
+     "svar": "Oscar Wilde. Romanen kom første gang i 1890 og vakte skandale for sin umoral. Wilde døde i Paris i 1900, bare 46 år gammel."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Hvilken amerikansk maler laget «American Gothic» fra 1930, med en alvorlig bonde med høygaffel foran et gårdshus?",
+     "fasit": "Grant Wood",
+     "svar": "Grant Wood. Modellene var malerens søster og tannlegen hans. Bildet henger i Art Institute of Chicago og er et av de mest parodierte maleriene i USA."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken meksikansk regissør vant Oscar for beste regi for både «Gravity» og «Roma»?",
+     "fasit": "Alfonso Cuarón",
+     "svar": "Alfonso Cuarón. «Roma» fra 2018 er filmet i svart-hvitt og bygger på regissørens egen barndom i Mexico by."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hvem har vunnet flest Grand Slam-titler i damesingle i tennisens åpne æra?",
+     "fasit": "Serena Williams",
+     "svar": "Serena Williams. Hun vant 23 titler. Den siste kom i Australian Open i 2017, mens hun var gravid."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva heter det fint malte, grønne tepulveret som brukes i den japanske teseremonien?",
+     "fasit": "Matcha",
+     "svar": "Matcha. Fordi hele bladet males opp, drikker man selve bladet og ikke bare et uttrekk. Teseremonien heter chanoyu på japansk."
+    },
+    {
+     "tema": "Dyr",
+     "sporsmal": "Hvilket krypdyr regnes som verdens største nålevende reptil?",
+     "fasit": "Saltvannskrokodille",
+     "svar": "Saltvannskrokodille. Store hanner kan bli over seks meter lange og veie mer enn ett tonn. Arten lever fra Sørøst-Asia til Nord-Australia."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Et land på Balkan velger ny president søndag, to uker etter at eksplosjoner la en sprengstoffabrikk utenfor hovedstaden i ruiner. Hvilket land?",
+     "fasit": "Serbia",
+     "svar": "Serbia. Fabrikken Prva Iskra ligger i Barič, like utenfor Beograd. Bare tre kandidater stiller, det laveste antallet på nesten 25 år."
+    },
+    {
+     "tema": "Astronomi",
+     "sporsmal": "Hva kalles grensen rundt et svart hull der ikke engang lys kan slippe ut?",
+     "fasit": "Hendelseshorisonten",
+     "svar": "Hendelseshorisonten. Det første bildet av et svart hull, i galaksen M87, ble offentliggjort i 2019. Det viser en lysende ring rundt en mørk skygge."
+    },
+    {
+     "tema": "Språk",
+     "sporsmal": "Fra hvilket språk har norsk, via engelsk, fått ordet «sjampo»?",
+     "fasit": "Hindi",
+     "svar": "Hindi. Det kommer av et verb som betyr å trykke eller massere. Ordet kom til engelsk på 1700-tallet, da britene ble kjent med hodemassasje i India."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 1176
+ "antall_sporsmal": 1190
 }
