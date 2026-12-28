@@ -7549,7 +7549,96 @@
      "svar": "Hindi. Det kommer av et verb som betyr å trykke eller massere. Ordet kom til engelsk på 1700-tallet, da britene ble kjent med hodemassasje i India."
     }
    ]
+  },
+  {
+   "dato": "2026-12-28",
+   "sporsmal": [
+    {
+     "tema": "Biologi",
+     "sporsmal": "Hvilket protein er hovedbestanddelen i hår, negler og fuglefjær?",
+     "fasit": "Keratin",
+     "svar": "Keratin. Det samme proteinet finnes i horn, hover og klør. Keratin er sterkt og vannavstøtende, og det er derfor hår ikke løses opp i vann."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Magnus Carlsen forsvarer i romjulen VM-titlene i hurtigsjakk og lynsjakk, i et mesterskap som spilles i Istanbul fra 26. til 30. desember. Hvilket internasjonalt forbund arrangerer det?",
+     "fasit": "FIDE",
+     "svar": "FIDE. Forkortelsen står for Fédération Internationale des Échecs. Forbundet ble stiftet i Paris i 1924."
+    },
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hvilken by er hovedstad i Kirgisistan, og het Frunze i sovjettiden?",
+     "fasit": "Bisjkek",
+     "svar": "Bisjkek. Byen fikk tilbake det gamle navnet sitt i 1991, samme år som landet ble selvstendig. Den ligger ved foten av fjellkjeden Tian Shan."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hva heter den melankolske portugisiske sangtradisjonen som særlig forbindes med Lisboa og Coimbra?",
+     "fasit": "Fado",
+     "svar": "Fado. Ordet betyr skjebne. Amália Rodrigues kalles fadoens dronning, og sjangeren kom på UNESCOs liste over immateriell kulturarv i 2011."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hvilken britisk sykepleier ble kjent som «damen med lampen» under Krimkrigen på 1850-tallet?",
+     "fasit": "Florence Nightingale",
+     "svar": "Florence Nightingale. Hun gikk runder blant de sårede soldatene om natta. I 1860 grunnla hun en sykepleierskole ved St Thomas’ Hospital i London."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvilken tsjekkiskfødt forfatter skrev romanen «Tilværelsens uutholdelige letthet»?",
+     "fasit": "Milan Kundera",
+     "svar": "Milan Kundera. Romanen kom i 1984 og ble filmatisert fire år senere. Kundera bodde i Frankrike fra 1975 og døde i Paris i 2023."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Clint Eastwood døde 22. desember, 96 år gammel, hjemme i en liten kystby i California der han en gang også var ordfører. Hvilken by?",
+     "fasit": "Carmel",
+     "svar": "Carmel. Byens fulle navn er Carmel-by-the-Sea. Eastwood var ordfører der fra 1986 til 1988."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva heter den søte italienske likøren laget av sitronskall, særlig kjent fra Amalfikysten og Sorrento?",
+     "fasit": "Limoncello",
+     "svar": "Limoncello. Den serveres iskald, gjerne i små glass etter maten. Bare det gule ytterskallet brukes, fordi den hvite hinnen er bitter."
+    },
+    {
+     "tema": "Kjemi",
+     "sporsmal": "Hvilket grunnstoff, nummer 14 i periodesystemet, er grunnlaget for de fleste databrikker?",
+     "fasit": "Silisium",
+     "svar": "Silisium. Det er det nest vanligste grunnstoffet i jordskorpen, etter oksygen. Silicon Valley i California har fått navnet sitt etter det."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "I hvilken sport kalles det en «spare» når alle ti kjeglene er felt etter to kast?",
+     "fasit": "Bowling",
+     "svar": "Bowling. Feller man alle kjeglene på første kast, heter det en strike. En perfekt serie, tolv strikes på rad, gir 300 poeng."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken film fra 1999 har Keanu Reeves i rollen som hackeren Neo?",
+     "fasit": "«The Matrix»",
+     "svar": "«The Matrix». Filmen ble skrevet og regissert av søsknene Wachowski. Den gjorde slowmotion-effekten «bullet time» berømt."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Manchester United lå sist i Premier League ved jul, etter tap 2–3 for Arsenal 20. desember. Ifølge Opta var det første gang klubben lå sist i øverste divisjon ved jul siden en sesong som endte med nedrykk. Hvilket år var forrige gang?",
+     "fasit": "1936",
+     "svar": "1936. Sesongen 1936–37 endte med nedrykk. Av de 34 forrige lagene som har ligget sist i Premier League ved jul, har 30 rykket ned."
+    },
+    {
+     "tema": "Dyreliv",
+     "sporsmal": "Hvilket lite australsk pungdyr, kjent for å se ut som det smiler, lever særlig på Rottnest Island utenfor Perth?",
+     "fasit": "Quokka",
+     "svar": "Quokka. Øya har fått navnet sitt av en nederlandsk sjøfarer som i 1696 trodde dyrene var store rotter. «Rottenest» betyr rottereir."
+    },
+    {
+     "tema": "Mytologi",
+     "sporsmal": "Hva heter den enøyde kyklopen som Odyssevs blinder i Homers «Odysseen»?",
+     "fasit": "Polyfem",
+     "svar": "Polyfem. Odyssevs sa at han het «Ingen». Da kyklopen ropte på hjelp og sa at Ingen prøvde å drepe ham, kom ingen av de andre kyklopene."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 1190
+ "antall_sporsmal": 1204
 }
