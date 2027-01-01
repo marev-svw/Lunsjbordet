@@ -7905,7 +7905,96 @@
      "svar": "Georgia O’Keeffe. Hun var gift med fotografen Alfred Stieglitz. Maleriet «Jimson Weed/White Flower No. 1» ble solgt for over 44 millioner dollar i 2014, rekord for en kvinnelig kunstner da."
     }
    ]
+  },
+  {
+   "dato": "2027-01-01",
+   "sporsmal": [
+    {
+     "tema": "Geografi",
+     "sporsmal": "Hva heter Europas høyeste fjell, en utdødd vulkan i Kaukasus i Russland?",
+     "fasit": "Elbrus",
+     "svar": "Elbrus. Fjellet har to topper, og den vestlige er 5642 meter høy. Elbrus er et av de sju toppene i «Seven Summits», den høyeste på hvert kontinent."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "Kong Haakon holdt nyttårsaften sin første nyttårstale som konge, etter at kong Harald døde i august. Hvilket ordenstall har han som konge?",
+     "fasit": "Den åttende",
+     "svar": "Den åttende. Han heter offisielt kong Haakon VIII. Talen ble sendt på NRK1 klokken 19:30, og den handlet blant annet om takknemlighet etter et krevende år for kongefamilien."
+    },
+    {
+     "tema": "Historie",
+     "sporsmal": "Hva kalles det amerikanske hjelpeprogrammet som finansierte gjenoppbyggingen av Vest-Europa etter andre verdenskrig?",
+     "fasit": "Marshallplanen",
+     "svar": "Marshallplanen. Den er oppkalt etter utenriksminister George C. Marshall, som la fram ideen i en tale ved Harvard i 1947. Norge mottok også støtte, og Marshall fikk Nobels fredspris i 1953."
+    },
+    {
+     "tema": "Litteratur",
+     "sporsmal": "Hvilken svensk journalist skrev krimtrilogien om hackeren Lisbeth Salander, men døde før den første boka kom ut?",
+     "fasit": "Stieg Larsson",
+     "svar": "Stieg Larsson. Den første boka, «Menn som hater kvinner», kom i 2005. Serien er senere videreført av andre forfattere."
+    },
+    {
+     "tema": "Musikk",
+     "sporsmal": "Hvilken svensk popgruppe fra Göteborg hadde store hits på 1990-tallet med «All That She Wants» og «The Sign»?",
+     "fasit": "Ace of Base",
+     "svar": "Ace of Base. Debutalbumet deres er blant de mest solgte debutalbumene noensinne. «The Sign» var den mest solgte singelen i USA i 1994."
+    },
+    {
+     "tema": "Biologi",
+     "sporsmal": "Hva kalles celledelingen som gir kjønnsceller med halvparten så mange kromosomer som vanlige kroppsceller?",
+     "fasit": "Meiose",
+     "svar": "Meiose. Den kalles også reduksjonsdeling. Når en eggcelle og en sædcelle smelter sammen, får det befruktede egget igjen det fulle antallet kromosomer."
+    },
+    {
+     "tema": "Sport",
+     "sporsmal": "Hvilken italiensk fotballklubb fra Torino har kallenavnet «La Vecchia Signora», den gamle damen?",
+     "fasit": "Juventus",
+     "svar": "Juventus. Klubben spiller i svarte og hvite striper, en drakt som etter sigende ble hentet fra Notts County i England i 1903."
+    },
+    {
+     "tema": "Nyheter",
+     "sporsmal": "USA innførte på nyttårsdag en toll på 15 prosent på import av et raffinert metall, og prisen på metallet steg kraftig på råvarebørsene. Hvilket metall?",
+     "fasit": "Kobber",
+     "svar": "Kobber. Tollen skal økes til 30 prosent fra 2028. Chile er den største leverandøren av raffinert kobber til USA, etterfulgt av blant andre Canada og Peru."
+    },
+    {
+     "tema": "Film",
+     "sporsmal": "Hvilken dansk regissør står bak filmene «Festen» og «Druk», der den siste vant Oscar for beste internasjonale film?",
+     "fasit": "Thomas Vinterberg",
+     "svar": "Thomas Vinterberg. Han var med på å grunnlegge filmbevegelsen Dogme 95 sammen med Lars von Trier. «Festen» var den første Dogme-filmen."
+    },
+    {
+     "tema": "Mat",
+     "sporsmal": "Hva heter den franske sausen som lages av eggeplommer, smør, estragon og eddikredusert sjalottløk, og som ofte serveres til biff?",
+     "fasit": "Bearnaise",
+     "svar": "Bearnaise. Navnet viser til regionen Béarn i Sør-Frankrike, men sausen ble trolig laget første gang i nærheten av Paris på 1830-tallet."
+    },
+    {
+     "tema": "Språk",
+     "sporsmal": "Hva kalles læren om ordenes opprinnelse og historie?",
+     "fasit": "Etymologi",
+     "svar": "Etymologi. Ordet kommer fra gresk «etymon», som betyr «den sanne betydningen». Norsk etymologisk ordbok kom første gang i 1919."
+    },
+    {
+     "tema": "Astronomi",
+     "sporsmal": "Hva heter det største legemet i asteroidebeltet mellom Mars og Jupiter, som i dag regnes som en dvergplanet?",
+     "fasit": "Ceres",
+     "svar": "Ceres. Den ble oppdaget av italieneren Giuseppe Piazzi i 1801. Romsonden Dawn gikk i bane rundt Ceres fra 2015 til 2018."
+    },
+    {
+     "tema": "Kunst",
+     "sporsmal": "Hvilken norsk maler malte landskapet i «Brudeferd i Hardanger» fra 1848, mens Adolph Tidemand malte menneskene?",
+     "fasit": "Hans Gude",
+     "svar": "Hans Gude. Gude var professor ved kunstakademiet i Düsseldorf og senere i Karlsruhe og Berlin. Maleriet henger i Nasjonalmuseet i Oslo."
+    },
+    {
+     "tema": "Dyreliv",
+     "sporsmal": "Hvilket arktisk pattedyr bruker de lange støttennene sine til å dra seg opp på isflak?",
+     "fasit": "Hvalross",
+     "svar": "Hvalross. Støttennene kan bli rundt en meter lange hos hannene. Det vitenskapelige slektsnavnet Odobenus betyr omtrent «den som går med tennene»."
+    }
+   ]
   }
  ],
- "antall_sporsmal": 1246
+ "antall_sporsmal": 1260
 }
